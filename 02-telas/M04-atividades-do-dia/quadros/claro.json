@@ -1,0 +1,191 @@
+[
+ {
+  "ref": "M04-00",
+  "kind": "tela",
+  "desc": "06:32, a R-014 não iniciada",
+  "file": "00-tela-atividades-do-dia-06-32-a-r-014-nao-iniciada",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-01",
+  "kind": "momento",
+  "desc": "11:21, em andamento",
+  "file": "01-momento-11-21-em-andamento",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-02",
+  "kind": "momento",
+  "desc": "12:51, concluída",
+  "file": "02-momento-12-51-concluida",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-03",
+  "kind": "tela",
+  "desc": "12:51, a rota concluída",
+  "file": "03-tela-perfil-12-51-a-rota-concluida",
+  "uses_map": false,
+  "tela": "M04-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-04",
+  "kind": "momento",
+  "desc": "Escuro escolhido",
+  "file": "04-momento-escuro-escolhido",
+  "uses_map": false,
+  "tela": "M04-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-05",
+  "kind": "momento",
+  "desc": "sair, confirmar",
+  "file": "05-momento-sair-confirmar",
+  "uses_map": false,
+  "tela": "M04-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-06",
+  "kind": "estado",
+  "desc": "sem rede, 2 na fila",
+  "file": "06-estado-sem-rede-2-na-fila",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-07",
+  "kind": "estado",
+  "desc": "sem rota hoje",
+  "file": "07-estado-sem-rota-hoje",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-08",
+  "kind": "estado",
+  "desc": "carregando",
+  "file": "08-estado-carregando",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-09",
+  "kind": "estado",
+  "desc": "viagem já assumida",
+  "file": "09-estado-viagem-ja-assumida",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-10",
+  "kind": "estado",
+  "desc": "três rotas no dia",
+  "file": "10-estado-tres-rotas-no-dia",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-11",
+  "kind": "estado",
+  "desc": "cinco rotas, nenhuma iniciada",
+  "file": "11-estado-cinco-rotas-nenhuma-iniciada",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-12",
+  "kind": "estado",
+  "desc": "cinco rotas, o fim da lista",
+  "file": "12-estado-cinco-rotas-o-fim-da-lista",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-13",
+  "kind": "estado",
+  "desc": "cinco rotas, com o filtro",
+  "file": "13-estado-cinco-rotas-com-o-filtro",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-14",
+  "kind": "estado",
+  "desc": "reprogramada",
+  "file": "14-estado-reprogramada",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-15",
+  "kind": "estado",
+  "desc": "rota cancelada",
+  "file": "15-estado-rota-cancelada",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-16",
+  "kind": "estado",
+  "desc": "sem a localização",
+  "file": "16-estado-sem-a-localizacao",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-17",
+  "kind": "estado",
+  "desc": "a agenda não carrega",
+  "file": "17-estado-a-agenda-nao-carrega",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-18",
+  "kind": "estado",
+  "desc": "rota em andamento",
+  "file": "18-estado-rota-em-andamento",
+  "uses_map": false,
+  "tela": "M04-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-19",
+  "kind": "estado",
+  "desc": "registros no aparelho",
+  "file": "19-estado-registros-no-aparelho",
+  "uses_map": false,
+  "tela": "M04-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M04-20",
+  "kind": "estado",
+  "desc": "rota com coleta pelo embarcado",
+  "file": "20-estado-rota-com-coleta-pelo-embarcado",
+  "uses_map": false,
+  "tela": "M04",
+  "contra_o_canvas_px": 0
+ }
+]

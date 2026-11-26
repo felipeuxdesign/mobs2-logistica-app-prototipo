@@ -1,0 +1,723 @@
+{
+ "_sobre": "O de-para das numerações. A organização de 19/11/2026: as 34 telas (M01 a M34) viraram 17 linhas (M01 a M17), e as folhas do design system mudaram de número; os quadros eram os mesmos (telas, quadros, provisorio e folhas levam os códigos de antes aos da versão 1.5). A rodada de 23/11/2026 (versão 1.6, rodada_1_6): o Início das entregas saiu, a Na parada passou a abrir a linha M09, e as linhas M09 e M10 renumeraram; o caminho de um código da 1.5 até hoje está ali. As linhas (linhas) são as de hoje.",
+ "linhas": {
+  "M01": {
+   "nome": "Login",
+   "pasta": "M01-login",
+   "telas": [
+    {
+     "tela": "Login",
+     "codigo": "M01",
+     "quadro": "M01-00"
+    }
+   ]
+  },
+  "M02": {
+   "nome": "Login · o primeiro acesso",
+   "pasta": "M02-login-o-primeiro-acesso",
+   "telas": [
+    {
+     "tela": "Telefone",
+     "codigo": "M02",
+     "quadro": "M02-00"
+    },
+    {
+     "tela": "Código",
+     "codigo": "M02-02",
+     "quadro": "M02-02"
+    },
+    {
+     "tela": "Senha",
+     "codigo": "M02-06",
+     "quadro": "M02-06"
+    }
+   ]
+  },
+  "M03": {
+   "nome": "Login · recuperar a senha",
+   "pasta": "M03-login-recuperar-a-senha",
+   "telas": [
+    {
+     "tela": "Identificação",
+     "codigo": "M03",
+     "quadro": "M03-00"
+    },
+    {
+     "tela": "Código",
+     "codigo": "M03-01",
+     "quadro": "M03-01"
+    },
+    {
+     "tela": "Nova senha",
+     "codigo": "M03-02",
+     "quadro": "M03-02"
+    }
+   ]
+  },
+  "M04": {
+   "nome": "Atividades do dia",
+   "pasta": "M04-atividades-do-dia",
+   "telas": [
+    {
+     "tela": "Atividades do dia",
+     "codigo": "M04",
+     "quadro": "M04-00"
+    },
+    {
+     "tela": "Perfil",
+     "codigo": "M04-03",
+     "quadro": "M04-03"
+    }
+   ]
+  },
+  "M05": {
+   "nome": "Pré-rota",
+   "pasta": "M05-pre-rota",
+   "telas": [
+    {
+     "tela": "Preview da rota",
+     "codigo": "M05",
+     "quadro": "M05-00"
+    },
+    {
+     "tela": "Selecionar veículo",
+     "codigo": "M05-02",
+     "quadro": "M05-02"
+    },
+    {
+     "tela": "Selecionar equipe",
+     "codigo": "M05-05",
+     "quadro": "M05-05"
+    }
+   ]
+  },
+  "M06": {
+   "nome": "Saída da UO",
+   "pasta": "M06-saida-da-uo",
+   "telas": [
+    {
+     "tela": "Saída da UO",
+     "codigo": "M06",
+     "quadro": "M06-00"
+    }
+   ]
+  },
+  "M07": {
+   "nome": "Em deslocamento",
+   "pasta": "M07-em-deslocamento",
+   "telas": [
+    {
+     "tela": "Em deslocamento",
+     "codigo": "M07",
+     "quadro": "M07-00"
+    },
+    {
+     "tela": "Acompanhamento",
+     "codigo": "M07-02",
+     "quadro": "M07-02"
+    }
+   ]
+  },
+  "M08": {
+   "nome": "Em deslocamento · a navegação",
+   "pasta": "M08-em-deslocamento-a-navegacao",
+   "telas": [
+    {
+     "tela": "Navegação no mapa",
+     "codigo": "M08",
+     "quadro": "M08-00"
+    },
+    {
+     "tela": "Alerta de área",
+     "codigo": "M08-05",
+     "quadro": "M08-05"
+    }
+   ]
+  },
+  "M09": {
+   "nome": "Na parada",
+   "pasta": "M09-na-parada",
+   "telas": [
+    {
+     "tela": "Na parada",
+     "codigo": "M09",
+     "quadro": "M09-00"
+    }
+   ]
+  },
+  "M10": {
+   "nome": "Na parada · a entrega",
+   "pasta": "M10-na-parada-a-entrega",
+   "telas": [
+    {
+     "tela": "Registrar entrega",
+     "codigo": "M10",
+     "quadro": "M10-00"
+    }
+   ]
+  },
+  "M11": {
+   "nome": "Na parada · a não-entrega",
+   "pasta": "M11-na-parada-a-nao-entrega",
+   "telas": [
+    {
+     "tela": "Na parada · a não-entrega",
+     "codigo": "M11",
+     "quadro": "M11-00"
+    }
+   ]
+  },
+  "M12": {
+   "nome": "Retorno à UO",
+   "pasta": "M12-retorno-a-uo",
+   "telas": [
+    {
+     "tela": "Retorno à UO",
+     "codigo": "M12",
+     "quadro": "M12-00"
+    },
+    {
+     "tela": "Chegada na UO",
+     "codigo": "M12-02",
+     "quadro": "M12-02"
+    }
+   ]
+  },
+  "M13": {
+   "nome": "Encerramento",
+   "pasta": "M13-encerramento",
+   "telas": [
+    {
+     "tela": "Encerrar rota",
+     "codigo": "M13",
+     "quadro": "M13-00"
+    },
+    {
+     "tela": "Resumo da rota",
+     "codigo": "M13-02",
+     "quadro": "M13-02"
+    }
+   ]
+  },
+  "M14": {
+   "nome": "Mais ações",
+   "pasta": "M14-mais-acoes",
+   "telas": [
+    {
+     "tela": "Mais ações",
+     "codigo": "M14",
+     "quadro": "M14-00"
+    },
+    {
+     "tela": "Ocorrência",
+     "codigo": "M14-01",
+     "quadro": "M14-01"
+    },
+    {
+     "tela": "Retorno à UO no meio do dia",
+     "codigo": "M14-06",
+     "quadro": "M14-06"
+    }
+   ]
+  },
+  "M15": {
+   "nome": "Mais ações · as trocas",
+   "pasta": "M15-mais-acoes-as-trocas",
+   "telas": [
+    {
+     "tela": "Trocar veículo",
+     "codigo": "M15",
+     "quadro": "M15-00"
+    },
+    {
+     "tela": "Trocar auxiliar",
+     "codigo": "M15-03",
+     "quadro": "M15-03"
+    },
+    {
+     "tela": "Trocar motorista",
+     "codigo": "M15-05",
+     "quadro": "M15-05"
+    }
+   ]
+  },
+  "M16": {
+   "nome": "Pausa",
+   "pasta": "M16-pausa",
+   "telas": [
+    {
+     "tela": "Iniciar pausa",
+     "codigo": "M16",
+     "quadro": "M16-00"
+    },
+    {
+     "tela": "Em pausa",
+     "codigo": "M16-01",
+     "quadro": "M16-01"
+    }
+   ]
+  },
+  "M17": {
+   "nome": "Fila de sincronização",
+   "pasta": "M17-fila-de-sincronizacao",
+   "telas": [
+    {
+     "tela": "Fila de sincronização",
+     "codigo": "M17",
+     "quadro": "M17-00"
+    }
+   ]
+  }
+ },
+ "telas": {
+  "M01": {
+   "codigo": "M01",
+   "quadro": "M01-00",
+   "linha": "M01",
+   "nome": "Login",
+   "pasta_antiga": "M01-login"
+  },
+  "M02": {
+   "codigo": "M02",
+   "quadro": "M02-00",
+   "linha": "M02",
+   "nome": "Telefone",
+   "pasta_antiga": "M02-primeiro-acesso-telefone"
+  },
+  "M03": {
+   "codigo": "M02-02",
+   "quadro": "M02-02",
+   "linha": "M02",
+   "nome": "Código",
+   "pasta_antiga": "M03-primeiro-acesso-codigo"
+  },
+  "M04": {
+   "codigo": "M02-06",
+   "quadro": "M02-06",
+   "linha": "M02",
+   "nome": "Senha",
+   "pasta_antiga": "M04-primeiro-acesso-senha"
+  },
+  "M05": {
+   "codigo": "M03",
+   "quadro": "M03-00",
+   "linha": "M03",
+   "nome": "Identificação",
+   "pasta_antiga": "M05-recuperar-identificacao"
+  },
+  "M06": {
+   "codigo": "M03-01",
+   "quadro": "M03-01",
+   "linha": "M03",
+   "nome": "Código",
+   "pasta_antiga": "M06-recuperar-codigo"
+  },
+  "M07": {
+   "codigo": "M03-02",
+   "quadro": "M03-02",
+   "linha": "M03",
+   "nome": "Nova senha",
+   "pasta_antiga": "M07-recuperar-nova-senha"
+  },
+  "M08": {
+   "codigo": "M04",
+   "quadro": "M04-00",
+   "linha": "M04",
+   "nome": "Atividades do dia",
+   "pasta_antiga": "M08-atividades-do-dia"
+  },
+  "M09": {
+   "codigo": "M05",
+   "quadro": "M05-00",
+   "linha": "M05",
+   "nome": "Preview da rota",
+   "pasta_antiga": "M09-preview-da-rota"
+  },
+  "M10": {
+   "codigo": "M05-02",
+   "quadro": "M05-02",
+   "linha": "M05",
+   "nome": "Selecionar veículo",
+   "pasta_antiga": "M10-selecionar-veiculo"
+  },
+  "M11": {
+   "codigo": "M05-05",
+   "quadro": "M05-05",
+   "linha": "M05",
+   "nome": "Selecionar equipe",
+   "pasta_antiga": "M11-selecionar-equipe"
+  },
+  "M12": {
+   "codigo": "M06",
+   "quadro": "M06-00",
+   "linha": "M06",
+   "nome": "Saída da UO",
+   "pasta_antiga": "M12-saida-da-uo"
+  },
+  "M13": {
+   "codigo": "M09",
+   "quadro": "M09-00",
+   "linha": "M09",
+   "nome": "Início das entregas",
+   "pasta_antiga": "M13-inicio-das-entregas"
+  },
+  "M14": {
+   "codigo": "M07",
+   "quadro": "M07-00",
+   "linha": "M07",
+   "nome": "Em deslocamento",
+   "pasta_antiga": "M14-em-deslocamento"
+  },
+  "M15": {
+   "codigo": "M07-02",
+   "quadro": "M07-02",
+   "linha": "M07",
+   "nome": "Acompanhamento",
+   "pasta_antiga": "M15-acompanhamento"
+  },
+  "M16": {
+   "codigo": "M08",
+   "quadro": "M08-00",
+   "linha": "M08",
+   "nome": "Navegação no mapa",
+   "pasta_antiga": "M16-navegacao-no-mapa"
+  },
+  "M17": {
+   "codigo": "M09-01",
+   "quadro": "M09-01",
+   "linha": "M09",
+   "nome": "Na parada",
+   "pasta_antiga": "M17-na-parada"
+  },
+  "M18": {
+   "codigo": "M10",
+   "quadro": "M10-00",
+   "linha": "M10",
+   "nome": "Na parada · a entrega",
+   "pasta_antiga": "M18-registro-de-entrega"
+  },
+  "M19": {
+   "codigo": "M11",
+   "quadro": "M11-00",
+   "linha": "M11",
+   "nome": "Na parada · a não-entrega",
+   "pasta_antiga": "M19-registro-de-nao-entrega"
+  },
+  "M20": {
+   "codigo": "M16",
+   "quadro": "M16-00",
+   "linha": "M16",
+   "nome": "Iniciar pausa",
+   "pasta_antiga": "M20-iniciar-pausa"
+  },
+  "M21": {
+   "codigo": "M16-01",
+   "quadro": "M16-01",
+   "linha": "M16",
+   "nome": "Em pausa",
+   "pasta_antiga": "M21-em-pausa"
+  },
+  "M22": {
+   "codigo": "M12",
+   "quadro": "M12-00",
+   "linha": "M12",
+   "nome": "Retorno à UO",
+   "pasta_antiga": "M22-retorno-a-uo"
+  },
+  "M23": {
+   "codigo": "M12-02",
+   "quadro": "M12-02",
+   "linha": "M12",
+   "nome": "Chegada na UO",
+   "pasta_antiga": "M23-chegada-na-uo"
+  },
+  "M24": {
+   "codigo": "M13",
+   "quadro": "M13-00",
+   "linha": "M13",
+   "nome": "Encerrar rota",
+   "pasta_antiga": "M24-encerrar-rota"
+  },
+  "M25": {
+   "codigo": "M13-02",
+   "quadro": "M13-02",
+   "linha": "M13",
+   "nome": "Resumo da rota",
+   "pasta_antiga": "M25-resumo-da-rota"
+  },
+  "M26": {
+   "codigo": "M17",
+   "quadro": "M17-00",
+   "linha": "M17",
+   "nome": "Fila de sincronização",
+   "pasta_antiga": "M26-fila-de-sincronizacao"
+  },
+  "M27": {
+   "codigo": "M14",
+   "quadro": "M14-00",
+   "linha": "M14",
+   "nome": "Mais ações",
+   "pasta_antiga": "M27-mais-acoes"
+  },
+  "M28": {
+   "codigo": "M14-01",
+   "quadro": "M14-01",
+   "linha": "M14",
+   "nome": "Ocorrência",
+   "pasta_antiga": "M28-ocorrencia"
+  },
+  "M29": {
+   "codigo": "M15",
+   "quadro": "M15-00",
+   "linha": "M15",
+   "nome": "Trocar veículo",
+   "pasta_antiga": "M29-trocar-veiculo"
+  },
+  "M30": {
+   "codigo": "M15-03",
+   "quadro": "M15-03",
+   "linha": "M15",
+   "nome": "Trocar auxiliar",
+   "pasta_antiga": "M30-trocar-auxiliar"
+  },
+  "M31": {
+   "codigo": "M15-05",
+   "quadro": "M15-05",
+   "linha": "M15",
+   "nome": "Trocar motorista",
+   "pasta_antiga": "M31-trocar-motorista"
+  },
+  "M32": {
+   "codigo": "M14-06",
+   "quadro": "M14-06",
+   "linha": "M14",
+   "nome": "Retorno à UO no meio do dia",
+   "pasta_antiga": "M32-retorno-a-uo-no-meio-do-dia"
+  },
+  "M33": {
+   "codigo": "M08-05",
+   "quadro": "M08-05",
+   "linha": "M08",
+   "nome": "Alerta de área",
+   "pasta_antiga": "M33-alerta-de-area"
+  },
+  "M34": {
+   "codigo": "M04-03",
+   "quadro": "M04-03",
+   "linha": "M04",
+   "nome": "Perfil",
+   "pasta_antiga": "M34-perfil"
+  }
+ },
+ "quadros": {
+  "M01-00": "M01-00",
+  "M01-01": "M01-02",
+  "M01-02": "M01-03",
+  "M01-03": "M01-04",
+  "M01-04": "M01-05",
+  "M02-00": "M02-00",
+  "M02-01": "M02-01",
+  "M02-02": "M02-09",
+  "M03-00": "M02-02",
+  "M03-01": "M02-03",
+  "M03-02": "M02-04",
+  "M03-03": "M02-10",
+  "M03-04": "M02-11",
+  "M03-05": "M02-05",
+  "M04-00": "M02-06",
+  "M04-01": "M02-07",
+  "M04-02": "M02-08",
+  "M04-03": "M02-12",
+  "M05-00": "M03-00",
+  "M05-01": "M03-04",
+  "M06-00": "M03-01",
+  "M06-01": "M03-05",
+  "M07-00": "M03-02",
+  "M07-01": "M03-03",
+  "M08-00": "M04-00",
+  "M08-01": "M04-01",
+  "M08-02": "M04-02",
+  "M08-03": "M04-06",
+  "M08-04": "M04-07",
+  "M08-05": "M04-08",
+  "M08-06": "M04-09",
+  "M08-07": "M04-10",
+  "M08-08": "M04-11",
+  "M08-09": "M04-12",
+  "M08-10": "M04-13",
+  "M08-11": "M04-14",
+  "M08-12": "M04-15",
+  "M08-13": "M04-16",
+  "M08-14": "M04-17",
+  "M09-00": "M05-00",
+  "M09-01": "M05-01",
+  "M10-00": "M05-02",
+  "M10-01": "M05-03",
+  "M10-02": "M05-08",
+  "M10-03": "M05-10",
+  "M11-00": "M05-05",
+  "M11-01": "M05-06",
+  "M11-02": "M05-07",
+  "M12-00": "M06-00",
+  "M12-02": "M06-01",
+  "M12-03": "M06-02",
+  "M12-04": "M06-03",
+  "M12-05": "M06-04",
+  "M13-00": "M09-00",
+  "M13-01": "M09-03",
+  "M14-00": "M07-00",
+  "M14-01": "M07-01",
+  "M14-02": "M07-06",
+  "M15-00": "M07-02",
+  "M15-01": "M07-03",
+  "M15-02": "M07-04",
+  "M15-03": "M07-05",
+  "M16-00": "M08-00",
+  "M16-01": "M08-02",
+  "M16-02": "M08-03",
+  "M16-03": "M08-07",
+  "M16-04": "M08-01",
+  "M16-05": "M08-04",
+  "M16-06": "M08-08",
+  "M16-07": "M08-09",
+  "M16-08": "M08-10",
+  "M16-09": "M08-11",
+  "M16-10": "M08-12",
+  "M17-00": "M09-01",
+  "M17-01": "M09-04",
+  "M17-02": "M09-02",
+  "M17-03": "M09-05",
+  "M18-00": "M10-00",
+  "M18-01": "M10-01",
+  "M18-02": "M10-04",
+  "M18-03": "M10-05",
+  "M18-04": "M10-07",
+  "M18-05": "M10-08",
+  "M18-06": "M10-09",
+  "M18-07": "M10-03",
+  "M19-00": "M11-00",
+  "M19-01": "M11-01",
+  "M19-02": "M11-02",
+  "M19-03": "M11-06",
+  "M19-04": "M11-07",
+  "M19-05": "M11-03",
+  "M19-06": "M11-04",
+  "M19-07": "M11-08",
+  "M20-00": "M16-00",
+  "M21-00": "M16-01",
+  "M21-01": "M16-02",
+  "M21-02": "M16-04",
+  "M21-03": "M16-03",
+  "M21-04": "M16-05",
+  "M22-00": "M12-00",
+  "M22-01": "M12-01",
+  "M22-02": "M12-05",
+  "M22-03": "M12-04",
+  "M22-04": "M12-06",
+  "M23-00": "M12-02",
+  "M23-01": "M12-03",
+  "M23-02": "M12-07",
+  "M24-00": "M13-00",
+  "M24-01": "M13-01",
+  "M24-02": "M13-05",
+  "M25-00": "M13-02",
+  "M25-01": "M13-03",
+  "M25-02": "M13-06",
+  "M25-03": "M13-04",
+  "M26-00": "M17-00",
+  "M26-01": "M17-01",
+  "M26-02": "M17-02",
+  "M26-03": "M17-03",
+  "M27-00": "M14-00",
+  "M28-00": "M14-01",
+  "M28-01": "M14-04",
+  "M28-02": "M14-09",
+  "M28-03": "M14-05",
+  "M28-04": "M14-03",
+  "M29-00": "M15-00",
+  "M29-01": "M15-01",
+  "M29-02": "M15-02",
+  "M30-00": "M15-03",
+  "M30-01": "M15-08",
+  "M30-02": "M15-04",
+  "M31-00": "M15-05",
+  "M31-01": "M15-09",
+  "M31-02": "M15-07",
+  "M32-00": "M14-06",
+  "M32-01": "M14-07",
+  "M32-02": "M14-08",
+  "M33-00": "M08-05",
+  "M33-01": "M08-06",
+  "M34-00": "M04-03",
+  "M34-01": "M04-04",
+  "M34-02": "M04-05",
+  "M34-03": "M04-18",
+  "M34-04": "M04-19"
+ },
+ "provisorio": {
+  "M12-01": "M06-90"
+ },
+ "folhas": {
+  "A01": "A01",
+  "A02": "A03",
+  "A03": "A04",
+  "A04": "A06",
+  "A05": "A07",
+  "A06": "A08",
+  "A07": "A02",
+  "A08": "A05",
+  "A09": "A09"
+ },
+ "rodada_1_6": {
+  "_sobre": "A versão 1.6 (23/11/2026, o canvas na versão 403): era, na 1.5, e agora. A tela Início das entregas (M09) saiu, e a Na parada, que era a M09-01, é a M09. Os dois quadros que saíram não ganharam código próprio: o M09-00 e o M09-03 de hoje são outros quadros (a Na parada e o chegou fora da janela), então um link antigo com eles abre o quadro de hoje com o mesmo código; o que eles mostravam (o início das entregas) é a chegada na cerca da 1ª parada, M08-15.",
+  "renumerados": {
+   "M09-01": "M09-00",
+   "M09-02": "M09-01",
+   "M09-04": "M09-02",
+   "M09-05": "M09-03",
+   "M09-06": "M09-04",
+   "M10-03": "M10-04",
+   "M10-04": "M10-06",
+   "M10-05": "M10-07",
+   "M10-06": "M10-08",
+   "M10-07": "M10-09",
+   "M10-08": "M10-10",
+   "M10-09": "M10-12"
+  },
+  "novos": [
+   "M07-08",
+   "M07-09",
+   "M07-10",
+   "M08-15",
+   "M10-03",
+   "M10-05",
+   "M10-11",
+   "M11-09",
+   "M11-10",
+   "M11-11"
+  ],
+  "saiu": [
+   {
+    "era": "M09-00",
+    "o_que_mostrava": "Início das entregas, o cartão com o Agora não",
+    "hoje": "M08-15, a chegada na cerca da 1ª parada",
+    "o_codigo_hoje_e": "M09-00, na parada 9"
+   },
+   {
+    "era": "M09-03",
+    "o_que_mostrava": "a 1ª entrega fechou o início",
+    "hoje": "M08-15: o início das entregas é a hora da cerca",
+    "o_codigo_hoje_e": "M09-03, chegou fora da janela"
+   }
+  ],
+  "telas": {
+   "M09": null,
+   "M09-01": "M09"
+  },
+  "nomes": {
+   "M07-02": "lista de paradas no meio (era folha no meio)",
+   "M07-03": "lista de paradas recolhida (era folha espiando)",
+   "M07-04": "lista de paradas aberta (era folha cheia)"
+  }
+ }
+}

@@ -1,0 +1,178 @@
+/* O palco da A09: sempre no escuro, nos tokens do escuro do app (data-tema="escuro" no elemento do palco).
+   As medidas são as da folha (03-design-system/folhas/html/A09-palco.html); o que não é token mora em excecoes.css.
+   Canto reto no palco: um segundo corte redondo em volta da tela faz o desfoque do vidro vazar nos cantos (palco.md). */
+.palco { position: relative; min-height: 100vh; min-height: 100dvh; background: var(--background); color: var(--foreground); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow: hidden; }
+:where(.palco) *, :where(.palco) *::before, :where(.palco) *::after { box-sizing: border-box; }
+:where(.palco button:not(.aparelho *)) { font: inherit; color: inherit; border: 0; background: none; padding: 0; margin: 0; cursor: pointer; text-align: left; }
+.palco :focus { outline: none; }
+.palco :focus-visible { box-shadow: 0 0 0 2px var(--primary), 0 0 0 6px var(--primary-soft); }
+.palco-centro { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.palco-grupo { position: relative; transform-origin: center center; }
+
+/* o aparelho: um iPhone 14 sem o entalhe (A09, P1). A tela de 390 × 844 com canto de 47,33; a borda preta de 15 (canto de
+   62,33); o aro de 6 em degradê de metal (68,33 por fora); 432 × 886 por fora. Os botões saem 3 do aro: à esquerda a ação
+   e os dois de volume, à direita o lateral, contados do topo do aparelho */
+.pl-dev { position: relative; isolation: isolate; padding: 6px; border-radius: 68.33px; background: var(--x-palco-aro); box-shadow: var(--x-palco-aro-sombra); }
+.pl-gl { position: relative; padding: 15px; border-radius: 62.33px; background: var(--x-palco-borda); }
+.pl-gl > .aparelho { border-radius: 47.33px; }
+.pl-bt { position: absolute; width: 4px; border-radius: 2px; background: var(--x-palco-botao); }
+.pl-bt.l { left: -3px; }
+.pl-bt.r { right: -3px; }
+
+/* o botão do canto e o cenário valendo */
+.pl-cnr { position: absolute; z-index: 50; width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--surface); color: var(--muted-foreground); box-shadow: inset 0 0 0 1px var(--border); }
+.palco .pl-cnr { display: flex; text-align: center; }
+.pl-cnr:hover { background: var(--surface-muted); color: var(--foreground); box-shadow: inset 0 0 0 1px var(--border-strong); }
+.palco .pl-cnr:focus-visible { color: var(--foreground); box-shadow: inset 0 0 0 2px var(--primary), 0 0 0 4px var(--primary-soft); }
+.pl-scn { position: absolute; z-index: 50; height: 44px; display: inline-flex; align-items: center; gap: 8px; font: 600 14px/20px Inter, system-ui, sans-serif; color: var(--foreground); white-space: nowrap; }
+.pl-scn svg { color: var(--muted-foreground); }
+.pl-scn span { font: 600 12px/16px Inter, system-ui, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted-foreground); }
+
+/* a coluna, como a do palco do Configurador (revisão de 23/11/2026, pedida pelo diretor): a 32 do aparelho, 300 de
+   largura, com a altura dele e o conteúdo no meio; com muitos quadros (a M04), ela começa no topo e rola inteira, com o
+   fio fino. Os 8 de folga em volta guardam o anel do foco e o fundo da linha, que sai 8 pros lados */
+.pl-col { position: absolute; left: calc(100% + 32px); top: 0; width: 316px; padding: 8px; display: flex; flex-direction: column; justify-content: safe center;
+  overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+.pl-cab { flex: 0 0 auto; display: flex; flex-direction: column; }
+.pl-lista { flex: 0 0 auto; margin-top: 14px; }
+.pl-lista > .pl-ls { margin-top: 0; }
+/* o lugar do player (o divisor de 41 e o player de 82), só nas telas em que o veículo anda */
+.pl-pe { flex: 0 0 auto; height: 123px; }
+.pl-tch .pl-pe { height: 131px; }
+/* o aviso do salto do dia, por cima, sem empurrar nada: no computador, no alto da coluna (a 32 + 8 do aparelho, na
+   largura do conteúdo dela), fora da rolagem; na gaveta, no alto da tela, como com ela fechada (a gaveta começa em 116:
+   o aviso fica a 12 da borda) */
+.pl-salto-lugar { position: absolute; left: calc(100% + 40px); top: 8px; width: 300px; z-index: 2; }
+.pl-salto-gaveta { position: absolute; left: 12px; right: 12px; top: -104px; }
+.pl-eb { font: 600 12px/16px Inter, system-ui, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted-foreground); }
+.pl-ttl { font: 600 15px/22px Inter, system-ui, sans-serif; color: var(--foreground); margin-top: 2px; white-space: nowrap; overflow: hidden; }
+.pl-hint { font: 400 13px/18px Inter, system-ui, sans-serif; color: var(--muted-foreground); }
+/* a dica do fluxo e o Voltar ao fluxo moram no mesmo lugar, de 34, como no palco do Configurador: 14 abaixo do título,
+   e a lista 14 abaixo dele (palco.md) */
+.pl-topo { display: flex; align-items: center; flex: 0 0 auto; height: 34px; margin-top: 14px; }
+.pl-so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* os grupos da coluna, com o nome em cima: 10 em cima e 2 embaixo do nome, e nenhum vão entre um grupo e outro, como no
+   palco do Configurador */
+.pl-sec > .pl-eb { padding: 10px 0 2px; }
+.pl-sec > .pl-ls { margin-top: 0; }
+.pl-back { position: relative; align-self: center; height: 34px; padding: 0 12px 0 10px; border-radius: 8px; display: inline-flex; align-items: center; gap: 8px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--border-strong); color: var(--foreground); font: 600 13px/18px Inter, system-ui, sans-serif; white-space: nowrap; }
+.palco .pl-back { display: inline-flex; background: var(--surface); }
+.pl-back svg { color: var(--muted-foreground); }
+/* o pedido de volta ao fluxo: o botão ganha o anel do primary, e o leitor de tela diz a frase */
+.palco .pl-back.pede { box-shadow: inset 0 0 0 2px var(--primary), 0 0 0 4px var(--primary-soft); transition: box-shadow var(--dur-fast) var(--ease); }
+.palco .pl-back.pede svg { color: var(--primary); }
+.palco .pl-back:hover { background: var(--surface-muted); box-shadow: inset 0 0 0 1px var(--input); }
+.pl-ls { display: flex; flex-direction: column; margin-top: 12px; }
+/* a linha do estado: o quadrado e o nome, sem número; o nome comprido quebra em duas linhas dentro dela, sem empurrar o
+   resto (a largura é fixa). O que nasce de outro quadro fica recuado embaixo dele, com o quadrado alinhado ao nome de
+   cima, sem linhas ligando (como no palco do Configurador) */
+.pl-st { display: flex; align-items: flex-start; gap: 10px; min-height: 32px; margin: 0 -8px; padding: 6px 8px; border-radius: 8px; font: 400 14px/20px Inter, system-ui, sans-serif; color: var(--muted-foreground); }
+.palco .pl-st { display: flex; }
+.pl-st i { width: 16px; height: 16px; flex: 0 0 16px; margin-top: 2px; border-radius: 4px; background: var(--surface-sunken); box-shadow: inset 0 0 0 1.5px var(--border-strong); }
+.pl-st .r { flex: 1 1 auto; min-width: 0; }
+.palco .pl-st.recuo { padding-left: 34px; }
+.palco .pl-st:hover { background: var(--surface); color: var(--foreground); }
+.pl-st.on { color: var(--foreground); font-weight: 600; }
+.pl-st.on i { background: var(--primary); box-shadow: none; }
+.pl-div { height: 1px; background: var(--border); margin: 20px 0; }
+.pl-sim { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
+.pl-sim.off { opacity: 0.4; }
+.pl-play { width: 36px; height: 36px; flex: 0 0 36px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; background: var(--primary-fill); color: var(--primary-foreground); }
+/* o play e a chave ligada são o cheio da marca, com a letra em cima (C-200): no palco escuro, o azul do ícone */
+.palco .pl-play { display: flex; background: var(--primary-fill); color: var(--primary-foreground); }
+.palco .pl-play:hover { background: var(--primary-press); }
+.pl-seg { display: inline-flex; padding: 3px; border-radius: 10px; background: var(--surface-sunken); box-shadow: inset 0 0 0 1px var(--border); }
+.pl-seg button { height: 30px; min-width: 40px; padding: 0 8px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font: 600 13px/18px Inter, system-ui, sans-serif; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+.palco .pl-seg button { display: flex; text-align: center; }
+.pl-seg button.on { background: var(--surface-muted); color: var(--foreground); box-shadow: var(--x-palco-seg-sombra), inset 0 0 0 1px var(--border-strong); }
+.pl-clk { margin-left: auto; display: flex; flex-direction: column; align-items: flex-end; }
+.pl-clk b { font: 600 17px/24px Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; color: var(--foreground); }
+.pl-clk span { font: 400 12px/16px Inter, system-ui, sans-serif; color: var(--muted-foreground); }
+
+/* o painel: abre da esquerda, por cima, com 300; o aparelho não se mexe. A A09 e o Configurador têm 280, e a linha mais
+   comprida daqui (M08 Em deslocamento · a navegação, 218 em negrito) encostava na borda: com 300, ela fica a 22 dela */
+.pl-fora { position: absolute; inset: 0; z-index: 60; }
+.pl-side { position: absolute; left: 0; top: 0; bottom: 0; width: 300px; z-index: 70; display: flex; flex-direction: column; background: var(--background); box-shadow: inset -1px 0 0 var(--border);
+  transform: translateX(-100%); visibility: hidden; transition: transform var(--dur-slow) var(--ease), visibility var(--dur-slow) var(--ease); }
+.pl-side.aberto { transform: none; visibility: visible; }
+.pl-sh { display: flex; align-items: flex-start; justify-content: space-between; padding: 16px 16px 8px 20px; }
+.pl-sh h3 { margin: 2px 0 0; font: 600 16px/24px Inter, system-ui, sans-serif; color: var(--foreground); }
+.pl-x { width: 36px; height: 36px; flex: 0 0 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--muted-foreground); background: var(--surface-sunken); box-shadow: inset 0 0 0 1px var(--border); }
+.palco .pl-x { display: flex; background: var(--surface-sunken); }
+.palco .pl-x:hover { color: var(--foreground); background: var(--surface-muted); box-shadow: inset 0 0 0 1px var(--border-strong); }
+.pl-sb { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(var(--x-palco-mascara) calc(100% - 48px), transparent); mask-image: linear-gradient(var(--x-palco-mascara) calc(100% - 48px), transparent); }
+.pl-sb::-webkit-scrollbar { display: none; }
+.pl-sl { display: flex; align-items: center; gap: 8px; padding: 14px 20px 4px; }
+.pl-nv { display: flex; align-items: center; gap: 10px; height: 34px; padding: 0 20px; width: 100%; font: 400 14px/20px Inter, system-ui, sans-serif; color: var(--foreground); white-space: nowrap; }
+.palco .pl-nv { display: flex; }
+.pl-nv .c { width: 30px; flex: 0 0 30px; font: 600 12px/16px Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
+.palco .pl-nv:hover { background: var(--surface); }
+.palco .pl-nv.on { background: var(--surface-muted); font-weight: 600; box-shadow: inset 2px 0 0 var(--foreground); }
+.pl-nv.on .c { color: var(--foreground); }
+.pl-tg { margin-left: auto; height: 20px; padding: 0 7px; border-radius: 6px; display: inline-flex; align-items: center; box-shadow: inset 0 0 0 1px var(--border-strong); font: 500 12px/16px Inter, system-ui, sans-serif; color: var(--muted-foreground); }
+.pl-sf { box-shadow: inset 0 1px 0 var(--border); padding: 16px 20px 16px; display: flex; flex-direction: column; gap: 10px; }
+.pl-mode { display: flex; align-items: center; gap: 10px; height: 26px; font: 600 14px/20px Inter, system-ui, sans-serif; color: var(--foreground); }
+.pl-mode svg { color: var(--muted-foreground); }
+.pl-sw { margin-left: auto; width: 44px; height: 26px; flex: 0 0 44px; border-radius: 9999px; background: var(--surface-sunken); box-shadow: inset 0 0 0 1.5px var(--border-strong); position: relative; }
+.palco .pl-sw { background: var(--surface-sunken); }
+.pl-sw i { position: absolute; left: 4px; top: 4px; width: 18px; height: 18px; border-radius: 9999px; background: var(--muted-foreground); transition: left var(--dur-base) var(--ease); }
+.palco .pl-sw.on { background: var(--primary-fill); box-shadow: none; }
+.pl-sw.on i { left: 22px; background: var(--primary-foreground); }
+.pl-upd { font: 400 12px/16px Inter, system-ui, sans-serif; color: var(--muted-foreground); }
+/* o material (palco.md): Vidro e Sólido, duas opções na altura das linhas do pé, com o alvo de 44 */
+.pl-mat .pl-seg { margin-left: auto; padding: 2px; }
+.pl-mat .pl-seg button { position: relative; height: 22px; min-width: 56px; font-size: 12px; line-height: 16px; }
+.pl-mat .pl-seg button::after { content: ''; position: absolute; left: 0; right: 0; top: -11px; bottom: -11px; }
+/* o aviso do salto do dia (palco.md, PA-35): até 8 s ou um clique */
+.pl-salto { display: block; width: 100%; padding: 9px 12px; border-radius: 10px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--border-strong); font: 400 13px/18px Inter, system-ui, sans-serif; color: var(--foreground); text-align: left; animation: aparece var(--dur-slow) var(--ease) both; }
+.palco .pl-salto { display: block; background: var(--surface); }
+.pl-salto-cel { position: fixed; left: 12px; right: 12px; top: 12px; z-index: 37; }
+
+/* no celular de verdade: a aba de 6 × 44 (o toque pega 24 × 64) e a gaveta de baixo, com véu */
+.palco-celular { min-height: 0; height: 100dvh; }
+.pl-tab { position: fixed; left: 0; top: 50%; margin-top: -22px; z-index: 36; width: 6px; height: 44px; border-radius: 0 6px 6px 0; background: var(--primary); box-shadow: var(--x-palco-aba-sombra); touch-action: none; }
+.palco .pl-tab { background: var(--primary); }
+.pl-tab::after { content: ''; position: absolute; left: 0; top: -10px; width: 24px; height: 64px; }
+/* na borda direita (palco.md): a esquerda é a do voltar do Safari */
+.pl-tab.direita { left: auto; right: 0; border-radius: 6px 0 0 6px; }
+.pl-tab.direita::after { left: auto; right: 0; }
+.pl-scrim { position: fixed; inset: 0; z-index: 34; background: var(--x-palco-veu); animation: aparece var(--dur-slow) var(--ease) both; }
+.pl-dr { position: fixed; left: 0; right: 0; bottom: 0; top: 116px; z-index: 35; background: var(--surface); border-radius: 24px 24px 0 0; box-shadow: var(--x-palco-gaveta-sombra); display: flex; flex-direction: column; color: var(--foreground); animation: sobe-pe var(--dur-slow) var(--ease) both; }
+.pl-dr .grip { width: 40px; height: 5px; flex: 0 0 5px; border-radius: 3px; background: var(--border-strong); margin: 8px auto 4px; }
+.pl-dr .pl-sh { padding: 4px 12px 8px 20px; align-items: center; }
+.pl-dr .pl-x { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 9999px; background: var(--surface-muted); box-shadow: none; }
+.pl-dsb { flex: 1; min-height: 0; overflow-y: auto; position: relative; -webkit-mask-image: linear-gradient(var(--x-palco-mascara) calc(100% - 56px), transparent); mask-image: linear-gradient(var(--x-palco-mascara) calc(100% - 56px), transparent); }
+.pl-row { display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 16px 0 20px; box-shadow: inset 0 1px 0 var(--border), inset 0 -1px 0 var(--border); font: 600 15px/20px Inter, system-ui, sans-serif; color: var(--foreground); white-space: nowrap; position: relative; }
+.pl-row svg { color: var(--muted-foreground); }
+.pl-row .r { margin-left: auto; display: flex; align-items: center; gap: 6px; font-weight: 400; color: var(--muted-foreground); }
+.pl-row select { appearance: none; -webkit-appearance: none; background: none; border: 0; color: var(--muted-foreground); font: 400 15px/20px Inter, system-ui, sans-serif; text-align: right; max-width: 220px; }
+.pl-tch { padding: 0 20px; display: flex; flex-direction: column; }
+.pl-tch .pl-st { min-height: 44px; padding: 12px 8px; font-size: 15px; }
+.pl-tch .pl-st i { width: 20px; height: 20px; flex-basis: 20px; margin-top: 0; border-radius: 5px; }
+.palco .pl-tch .pl-st.recuo { padding-left: 38px; }
+.pl-tch .pl-lista { overflow: visible; }
+.pl-tch .pl-sim { margin-top: 8px; }
+.pl-tch .pl-play { width: 44px; height: 44px; flex-basis: 44px; }
+.pl-tch .pl-seg button { height: 38px; min-width: 44px; }
+.pl-dsl { height: 20px; }
+.pl-dft { margin-top: 20px; box-shadow: inset 0 1px 0 var(--border); padding: 12px 20px 0; display: flex; flex-direction: column; gap: 6px; }
+.pl-dft .pl-mode { height: 48px; }
+.pl-dft .pl-mat .pl-seg button { height: 30px; }
+
+/* o player da perna: só com o veículo andando no mapa (revisão de 22/11/2026, pedida pelo diretor): pra onde ele vai e a
+   hora em que chega, a linha do tempo da perna, que enche até a cerca, e os botões: tocar e pausar e a velocidade num
+   botão só */
+.pl-pl { display: flex; flex-direction: column; }
+.pl-pl-cab { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.pl-pl-dest { font: 600 14px/20px Inter, system-ui, sans-serif; color: var(--foreground); }
+.pl-pl-hora { font: 500 12px/16px Inter, system-ui, sans-serif; color: var(--muted-foreground); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pl-pl-linha { position: relative; height: 4px; margin-top: 10px; border-radius: 2px; background: var(--border); overflow: hidden; }
+/* a parte andada cresce pela escala, da esquerda, sem mexer no layout a cada tique da perna */
+.pl-pl-linha i { position: absolute; inset: 0; border-radius: 2px; background: var(--primary); transform-origin: left center; transition: transform var(--dur-base) linear; }
+.pl-pl-bt { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+.pl-pl-dica { flex: 1; min-width: 0; font: 400 12px/16px Inter, system-ui, sans-serif; color: var(--muted-foreground); }
+.pl-vel { height: 32px; min-width: 48px; padding: 0 10px; border-radius: 8px; align-items: center; justify-content: center; background: var(--surface); box-shadow: inset 0 0 0 1px var(--border); color: var(--foreground); font: 600 13px/18px Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+.palco .pl-vel { display: flex; }
+.palco .pl-vel:hover { background: var(--surface-muted); }
+.pl-tch .pl-vel { height: 44px; }
+

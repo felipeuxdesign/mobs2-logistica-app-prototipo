@@ -1,0 +1,119 @@
+[
+ {
+  "ref": "M02-00",
+  "kind": "tela",
+  "desc": "o telefone do cadastro",
+  "file": "00-tela-telefone-o-telefone-do-cadastro",
+  "uses_map": false,
+  "tela": "M02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-01",
+  "kind": "momento",
+  "desc": "enviando o código",
+  "file": "01-momento-enviando-o-codigo",
+  "uses_map": false,
+  "tela": "M02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-02",
+  "kind": "tela",
+  "desc": "aguardando os 6 dígitos",
+  "file": "02-tela-codigo-aguardando-os-6-digitos",
+  "uses_map": false,
+  "tela": "M02-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-03",
+  "kind": "momento",
+  "desc": "três digitados",
+  "file": "03-momento-tres-digitados",
+  "uses_map": false,
+  "tela": "M02-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-04",
+  "kind": "momento",
+  "desc": "conferindo",
+  "file": "04-momento-conferindo",
+  "uses_map": false,
+  "tela": "M02-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-05",
+  "kind": "momento",
+  "desc": "reenviar liberado",
+  "file": "05-momento-reenviar-liberado",
+  "uses_map": false,
+  "tela": "M02-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-06",
+  "kind": "tela",
+  "desc": "senha vazia",
+  "file": "06-tela-senha-senha-vazia",
+  "uses_map": false,
+  "tela": "M02-06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-07",
+  "kind": "momento",
+  "desc": "3 de 5 regras",
+  "file": "07-momento-3-de-5-regras",
+  "uses_map": false,
+  "tela": "M02-06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-08",
+  "kind": "momento",
+  "desc": "pronta pra salvar",
+  "file": "08-momento-pronta-pra-salvar",
+  "uses_map": false,
+  "tela": "M02-06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-09",
+  "kind": "estado",
+  "desc": "cadastro sem telefone",
+  "file": "09-estado-cadastro-sem-telefone",
+  "uses_map": false,
+  "tela": "M02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-10",
+  "kind": "estado",
+  "desc": "código errado",
+  "file": "10-estado-codigo-errado",
+  "uses_map": false,
+  "tela": "M02-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-11",
+  "kind": "estado",
+  "desc": "três tentativas sem sucesso",
+  "file": "11-estado-tres-tentativas-sem-sucesso",
+  "uses_map": false,
+  "tela": "M02-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M02-12",
+  "kind": "estado",
+  "desc": "as duas não conferem",
+  "file": "12-estado-as-duas-nao-conferem",
+  "uses_map": false,
+  "tela": "M02-06",
+  "contra_o_canvas_px": 0
+ }
+]

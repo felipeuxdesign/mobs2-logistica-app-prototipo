@@ -1,0 +1,24 @@
+# Estados e momentos · M08 · Em deslocamento · a navegação
+
+**Tela** é a entrada, como abre no caminho feliz. **Momento** é aonde se chega tocando (folha, câmera, diálogo, o passo seguinte); faz parte do fluxo. **Estado** depende do mundo (rede, GPS, cerca, janela, servidor, dado): no protótipo ele nasce do caso do mock e fica do lado da tela, no palco (`06-prototipo/palco.md`).
+
+A coluna "como se chega" é a regra: o que o quadro mostra e o que cada ação faz. Regra escrita sem quadro vale igual.
+
+| Referência | Tela | Tipo | O que mostra | Como se chega · o que causa | Caso do mock |
+|---|---|---|---|---|---|
+| M08-00 | Navegação no mapa | tela | rumo à parada 9 | Navegar, na M07 | trecho seguinte do V-014 (aovivo.json): Av. Brasil, à direita na Av. Afonso Pena, parada 9 às 11:31 |
+| M08-01 | Navegação no mapa | momento | ocioso até a 1ª parada | depois da saída: o trecho até a cerca da 1ª parada é km ocioso | ocioso da ida: 9,2 km, das 06:42 às 07:05 |
+| M08-02 | Navegação no mapa | momento | acima do limite | a velocidade passa do limite da via: o velocímetro fica vermelho | limite de 40 da via; 46 km/h às 11:24 (o limite depende do serviço de limite, spec) |
+| M08-03 | Navegação no mapa | momento | chegada na cerca | o veículo entra na cerca da parada: o cartão de chegada abre e a chegada registra | parada 9 às 11:31 (estimativa da web) |
+| M08-04 | Navegação no mapa | momento | rumo à UO | depois da última parada: a perna de volta termina na cerca da portaria | retorno da parada 10 às 12:09; chegada na cerca às 12:43; ocioso da volta 10,4 km |
+| M08-05 | Alerta de área | tela | dentro da A-01 | tocar na faixa do alerta, na navegação (M08-07); com o veículo andando, só a faixa aparece | OC-2216 (alertas.json): A-01, lote 1 Entregas do centro, seg a sex das 07:00 às 19:00, tolerância de 5 min (areas.json) |
+| M08-06 | Alerta de área | momento | saiu da área | a saída da área fecha a infração com a duração | saída às 10:22, 6 min dentro (alertas.json) |
+| M08-15 | Navegação no mapa | momento | chegada na cerca da 1ª parada | o veículo entra na cerca da 1ª parada: a chegada registra, o km ocioso fecha e as entregas começam, com a hora da cerca, sem confirmação (C-99); o Abrir a parada 1, como nas outras | chegada às 07:05; ocioso da ida 9,2 km, 23 min desde a UO (viagens.json) |
+| M08-07 | Navegação no mapa | estado | alerta de área, andando | a tolerância de 5 min venceu dentro da A-01: a faixa aparece na navegação, sem tomar a tela (D-15) | OC-2216 (alertas.json): entrou na A-01 às 10:16, alerta às 10:21, saída às 10:22; o trecho do T09-04 |
+| M08-08 | Navegação no mapa | estado | sem GPS | o sinal do GPS cai: o mapa fica na última posição e a chegada pela cerca espera o sinal | caso nav-sem-gps: última posição às 11:23 |
+| M08-09 | Navegação no mapa | estado | sem rede | sem internet a navegação segue com o mapa e a rota salvos; o cartão sem rede fica no lugar do alerta, com o que está no aparelho | caso rede-caiu: 12:05 a 12:20 |
+| M08-10 | Navegação no mapa | estado | fora da janela | a volta passa da janela da rota: a faixa entra na navegação, como a de área, sem tomar a tela, e a torre recebe o mesmo alerta | caso volta-fora-da-janela: trânsito na volta; a janela da R-014 fecha às 12:40, com 10 min de tolerância (parametros.json); às 12:53, a 4,0 km do CD Barreiro |
+| M08-11 | Navegação no mapa | estado | recalculando a rota | o veículo sai do caminho: a manobra dá lugar ao Recalculando, e a chegada volta com o caminho novo | caso desvio-de-rota: o desvio das 08:55 entre a 5 e a 6 (alertas.json, mais de 1,5 km do previsto); 08:54, saindo do caminho |
+| M08-12 | Navegação no mapa | estado | via sem limite | a via não tem limite conhecido: o velocímetro fica sozinho, sem a placa e sem o vermelho de acima do limite | caso via-sem-limite: o serviço de limite não tem a R. Piauí (spec); 11:48, rumo à parada 10 |
+| M08-13 | Alerta de área | estado | alerta de área com o app fechado: o aviso do sistema, na tela bloqueada | a tolerância do alerta de área vence com o app fechado: o aviso do sistema aparece na tela bloqueada e na central de notificações, com o ícone e o texto do app; quem desenha o aviso é o celular (A11), e ele some da central quando o alerta fecha. É cenário: o protótipo não monta | A-01 Hipercentro BH: a tolerância de 5 min venceu às 10:21 (alertas.json, OC-2216) |
+| M08-14 | Navegação no mapa | estado | fora da janela com o app fechado: o aviso do sistema, na tela bloqueada | a volta passa da janela da rota com o app fechado: o aviso do sistema aparece na tela bloqueada e na central de notificações; quem desenha o aviso é o celular (A11), e ele some da central quando o alerta fecha. É cenário: o protótipo não monta | caso volta-fora-da-janela: fora da janela desde 12:50: a janela da R-014 fecha às 12:40, com 10 min de tolerância (parametros.json) |

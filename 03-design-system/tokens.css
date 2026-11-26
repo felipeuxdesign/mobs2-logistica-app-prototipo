@@ -1,0 +1,328 @@
+/* SGF Logística · app do motorista · os tokens, nos dois temas.
+   O claro é o tema padrão (o dia do motorista é de sol); o escuro sai daqui, sem desenhar nada de novo.
+   Os papéis são os da web, com os mesmos nomes; o app acrescenta o tipo de celular, o toque de 48, o botão de 56, o vidro (Liquid Glass) e o mapa nos dois temas.
+   O tema vale no elemento do aparelho: sem atributo é o claro; data-tema="escuro" liga o escuro (no protótipo, o interruptor do palco).
+   As folhas A01 e A02 mostram cada token e o contraste medido; nada de cor, tamanho, espaço, duração ou sombra fora daqui. */
+
+:root, [data-tema="claro"] {
+  /* tema claro, o padrão */
+
+  /* superfícies */
+  --background: #F2F3F7;           /* fundo da tela */
+  --surface: #FFFFFF;              /* cartão, folha, campo */
+  --surface-muted: #F4F5F8;        /* faixa dentro do cartão, linha selecionada, trilho */
+  --surface-sunken: #E8EAF0;       /* pressionado, poço, tecla */
+  --border: #E3E5EC;               /* divisória; no escuro, contorno do cartão; e o vazio: o desabilitado, o passo que falta, o esqueleto */
+  --border-strong: #C8CBD6;        /* contorno de botão secundário e da foto vazia */
+  --input: #858B9E;                /* contorno de campo, caixa e rádio (3:1) */
+
+  /* tintas */
+  --foreground: #14151F;           /* texto principal */
+  --muted-foreground: #555B6E;     /* texto secundário, rótulo */
+  --subtle-foreground: #858B9E;    /* ícone apagado e desabilitado; nunca texto */
+
+  /* marca */
+  --primary: #282894;              /* a marca no traço e na letra: o link, a seleção, o anel do selecionado, a linha dos passos, o realizado, o veículo */
+  --primary-press: #1D1D72;        /* o cheio da marca pressionado */
+  --primary-soft: #E9E9F8;         /* fundo do selecionado */
+  --primary-soft-fg: #282894;      /* texto sobre primary-soft */
+  --primary-foreground: #FFFFFF;   /* texto sobre o cheio da marca */
+  --primary-fill: #282894;         /* o cheio da marca, com a letra em cima: o botão principal, o marcado, o passo feito, o número da chegada e a manobra no sólido */
+  --accent: #4F007D;               /* só o traço do previsto */
+
+  /* status */
+  --neutral-dot: #858B9E;          /* não iniciada: sinal */
+  --neutral-bg: #EEF0F4;           /* não iniciada: fundo */
+  --neutral-fg: #555B6E;           /* não iniciada: texto */
+  --info: #0B6FB8;                 /* em andamento: sinal */
+  --info-bg: #E2EFFA;              /* aviso informativo: fundo */
+  --info-fg: #0A456F;              /* aviso informativo: texto */
+  --info-brd: #A9CEEB;             /* aviso informativo: borda */
+  --success: #12804A;              /* entregue, concluída: sinal */
+  --success-bg: #E2F3E9;           /* entregue: fundo */
+  --success-fg: #0B5130;           /* entregue: texto */
+  --success-brd: #A9D9BD;          /* entregue: borda */
+  --warning: #A86200;              /* atenção, sem rede, pausa: sinal */
+  --warning-bg: #FCEFD8;           /* atenção: fundo */
+  --warning-fg: #5E3B00;           /* atenção: texto */
+  --warning-brd: #EBCB94;          /* atenção: borda */
+  --destructive: #C8261F;          /* não entregue, área proibida, erro: sinal */
+  --destructive-bg: #FCE6E5;       /* erro: fundo */
+  --destructive-fg: #74140F;       /* erro: texto */
+  --destructive-brd: #F0B3B0;      /* erro: borda */
+  --destructive-fill: #C8261F;     /* o vermelho cheio, com a letra em cima: a faixa do alerta e o velocímetro acima do limite */
+  --on-signal: #FFFFFF;            /* texto ou ícone sobre um sinal cheio */
+
+  /* logo */
+  --logo-type: #0F0F45;            /* o LOGISTICS do login: o azul-noite das bordas do ícone no claro, o branco do texto no escuro */
+
+  /* mapa */
+  --map-land: #ECEEF2;             /* terra */
+  --map-route: #2F2FB4;            /* a rota da navegação */
+  --map-route-case: #FFFFFF;       /* contorno da rota */
+  --map-done: #B9BDE6;             /* o trecho da navegação que já passou */
+  --map-realizado: #282894;        /* realizado */
+  --map-previsto: #4F007D;         /* previsto */
+  --map-line-case: #FFFFFF;        /* contorno das linhas da operação */
+  --map-fence: #282894;            /* cerca da UO e da parada */
+  --map-fence-fill: rgba(40, 40, 148, 0.08); /* dentro da cerca */
+  --map-area-proibida: #C8261F;    /* área proibida: contorno */
+  --map-area-proibida-fill: rgba(200, 38, 31, 0.14); /* área proibida: dentro */
+  --map-puck: #282894;             /* o veículo */
+  --map-puck-ring: #FFFFFF;        /* contorno do veículo */
+  --map-puck-arrow: #FFFFFF;       /* a seta do veículo */
+  --map-puck-halo: rgba(40, 40, 148, 0.16); /* a precisão do GPS */
+  --map-puck-lost-halo: rgba(133, 139, 158, 0.18); /* o halo do veículo sem GPS */
+  --map-stop-bg: #FFFFFF;          /* parada pendente: fundo */
+  --map-stop-brd: #555B6E;         /* parada pendente: anel */
+  --map-stop-fg: #14151F;          /* parada pendente: número */
+  --map-stop-next-bg: #FFFFFF;     /* próxima parada: fundo */
+  --map-stop-next-brd: #282894;    /* próxima parada: anel */
+  --map-stop-next-fg: #282894;     /* próxima parada: número */
+  --map-stop-next-halo: rgba(40, 40, 148, 0.18); /* próxima parada: halo */
+  --map-stop-case: #FFFFFF;        /* contorno de parada cheia e da UO */
+  --map-uo-bg: #14151F;            /* UO: fundo */
+  --map-uo-fg: #FFFFFF;            /* UO: ícone */
+
+  /* vidro */
+  --glass-bg: rgba(255, 255, 255, 0.26); /* o vidro neutro: controles do mapa, chip, velocímetro, barra de ação e barra da navegação */
+  --glass-bg-dense: rgba(251, 251, 255, 0.42); /* o vidro denso: folha sobre o mapa, toast, diálogo e manobra sem instrução */
+  --glass-bg-dense-top: rgba(251, 251, 255, 0.24); /* os 72 de cima da folha, mais abertos no claro */
+  --glass-bg-veil: rgba(251, 251, 255, 0.62); /* folha e diálogo com o véu atrás */
+  --glass-bg-veil-top: rgba(251, 251, 255, 0.42); /* os 72 de cima da folha com o véu atrás */
+  --glass-bg-veil-foot: rgba(251, 251, 255, 0.88); /* os 130 do pé da folha com o véu atrás: ali pode ter botão por baixo */
+  --glass-nav: rgba(40, 40, 148, 0.88); /* a manobra: vidro na cor da marca */
+  --glass-alert: rgba(200, 38, 31, 0.96); /* a faixa do alerta e o velocímetro acima do limite */
+  --glass-warn: rgba(252, 239, 216, 0.90); /* a faixa de atenção: o warning-bg a 90% */
+  --glass-fill: rgba(20, 21, 31, 0.08); /* o botão dentro de uma peça de vidro, e o fundo do círculo do cabeçalho */
+  --glass-brd: rgba(20, 21, 31, 0.08); /* a linha entre o mais e o menos do zoom */
+  --glass-sheen: rgba(255, 255, 255, 0.22); /* o brilho que desce do topo do vidro neutro */
+  --glass-tint-sheen: rgba(255, 255, 255, 0.08); /* o brilho que desce do topo do vidro com cor */
+  --glass-rim: rgba(20, 21, 31, 0.07); /* o fio por dentro da borda */
+  --glass-glow: rgba(255, 255, 255, 0.55); /* o brilho por dentro da borda */
+  --glass-edge: rgba(20, 21, 31, 0.22); /* a borda de baixo escurecida */
+  --glass-tint-rim: rgba(255, 255, 255, 0.20); /* o fio por dentro da borda do vidro com cor */
+  --glass-tint-glow: rgba(255, 255, 255, 0.12); /* o brilho por dentro da borda do vidro com cor */
+  --glass-tint-edge: rgba(8, 8, 40, 0.30); /* a borda de baixo do vidro com cor */
+  --glass-hi: rgba(255, 255, 255, 1); /* o fio de luz, no canto de cima */
+  --glass-hi-2: rgba(20, 21, 31, 0.16); /* o fio de luz, no canto de baixo */
+  --glass-lens: inset 0 0 0 1px var(--glass-rim), inset 0 0 12px 1px var(--glass-glow), inset 0 -10px 14px -10px var(--glass-edge); /* a lente: a sombra por dentro do vidro neutro */
+  --glass-lens-sm: inset 0 0 0 1px var(--glass-rim), inset 0 0 8px 1px var(--glass-glow), inset 0 -6px 8px -6px var(--glass-edge); /* a lente do círculo do cabeçalho */
+  --glass-lens-tint: inset 0 0 0 1px var(--glass-tint-rim), inset 0 0 12px 1px var(--glass-tint-glow), inset 0 -10px 14px -10px var(--glass-tint-edge); /* a lente do vidro com cor */
+  --glass-lens-panel: inset 0 0 0 1px rgba(255, 255, 255, 0.60), inset 0 1.5px 0 rgba(255, 255, 255, 0.95), inset 0 0 22px 2px rgba(255, 255, 255, 0.40), inset 0 -12px 16px -12px rgba(20, 21, 31, 0.14); /* a lente da folha, do diálogo e do toast: no claro, mais luz na borda */
+  --glass-shadow: 0 10px 28px rgba(20, 21, 31, 0.16), 0 1px 3px rgba(20, 21, 31, 0.10); /* a sombra do vidro */
+  --glass-shadow-sm: 0 2px 8px rgba(20, 21, 31, 0.10), 0 0 1px rgba(20, 21, 31, 0.12); /* a sombra do círculo do cabeçalho */
+  --glass-blur: 12px;              /* o desfoque do controle: o mapa continua reconhecível */
+  --glass-lum: 1;                  /* a luz do que passa por baixo do vidro */
+  --glass-lum-veil: 1.5;           /* a luz devolvida à folha e ao diálogo que abrem sobre o véu */
+  --scroll-edge: linear-gradient(to top, rgba(242, 243, 247, 0.92) 0%, rgba(242, 243, 247, 0.84) 20%, rgba(242, 243, 247, 0.34) 74%, rgba(242, 243, 247, 0) 100%); /* a borda de rolagem: o conteúdo some no fundo da tela até o pé, por baixo da barra de ação de vidro */
+  --nav-fg: #FFFFFF;               /* texto da manobra, da faixa do alerta e do velocímetro acima do limite */
+  --nav-muted: rgba(255, 255, 255, 0.78); /* texto secundário da manobra */
+  --nav-divider: rgba(255, 255, 255, 0.14); /* a linha entre as duas faixas da manobra */
+  --scrim: rgba(14, 15, 26, 0.48); /* o véu atrás da folha e do diálogo */
+
+  /* sombra */
+  --shadow-card: 0 1px 2px rgba(20, 21, 31, 0.06), 0 4px 14px rgba(20, 21, 31, 0.06); /* cartão em repouso (no escuro a borda faz o papel) */
+  --card-brd: transparent;         /* contorno do cartão: some no claro, volta no escuro */
+  --shadow-sheet-map: 0 -6px 24px rgba(20, 21, 31, 0.14); /* a folha aberta inteira, presa nas bordas sobre o mapa, com a linha card-brd (M07-04) */
+  --shadow-key: 0 1px 0 rgba(20, 21, 31, 0.10); /* tecla do teclado desenhado (A06) */
+  color-scheme: light;
+}
+
+[data-tema="escuro"] {
+  /* tema escuro: superfícies azuladas, a marca clara no traço e na letra e cheia no azul do ícone, sinais mais acesos e a borda de volta no cartão */
+
+  /* superfícies */
+  --background: #0F1120;           /* fundo da tela */
+  --surface: #191C2E;              /* cartão, folha, campo */
+  --surface-muted: #1F2338;        /* faixa dentro do cartão, linha selecionada, trilho */
+  --surface-sunken: #0B0D18;       /* pressionado, poço, tecla */
+  --border: #2C3150;               /* divisória; no escuro, contorno do cartão; e o vazio: o desabilitado, o passo que falta, o esqueleto */
+  --border-strong: #414870;        /* contorno de botão secundário e da foto vazia */
+  --input: #6C7291;                /* contorno de campo, caixa e rádio (3:1) */
+
+  /* tintas */
+  --foreground: #E9EAF3;           /* texto principal */
+  --muted-foreground: #9BA1BA;     /* texto secundário, rótulo */
+  --subtle-foreground: #6C7291;    /* ícone apagado e desabilitado; nunca texto */
+
+  /* marca */
+  --primary: #8B93F5;              /* a marca no traço e na letra: o link, a seleção, o anel do selecionado, a linha dos passos, o realizado, o veículo */
+  --primary-press: #3F46C8;        /* o cheio da marca pressionado: o anil do ícone */
+  --primary-soft: #23264A;         /* fundo do selecionado */
+  --primary-soft-fg: #B4B9FA;      /* texto sobre primary-soft */
+  --primary-foreground: #FFFFFF;   /* texto sobre o cheio da marca */
+  --primary-fill: #5A5AE6;         /* o cheio da marca, com a letra em cima: a ponta clara do fundo do ícone (5,2:1 com o branco) */
+  --accent: #C08CE8;               /* só o traço do previsto */
+
+  /* status */
+  --neutral-dot: #6C7291;          /* não iniciada: sinal */
+  --neutral-bg: #212540;           /* não iniciada: fundo */
+  --neutral-fg: #9BA1BA;           /* não iniciada: texto */
+  --info: #4FB0EE;                 /* em andamento: sinal */
+  --info-bg: #0F2C42;              /* aviso informativo: fundo */
+  --info-fg: #A5D6F5;              /* aviso informativo: texto */
+  --info-brd: #1D4A6B;             /* aviso informativo: borda */
+  --success: #2FCF74;              /* entregue, concluída: sinal */
+  --success-bg: #12301F;           /* entregue: fundo */
+  --success-fg: #8FE8B2;           /* entregue: texto */
+  --success-brd: #1F5236;          /* entregue: borda */
+  --warning: #EFAE43;              /* atenção, sem rede, pausa: sinal */
+  --warning-bg: #3A2A10;           /* atenção: fundo */
+  --warning-fg: #F5C97A;           /* atenção: texto */
+  --warning-brd: #5C4419;          /* atenção: borda */
+  --destructive: #F0605C;          /* não entregue, área proibida, erro: sinal */
+  --destructive-bg: #3A1715;       /* erro: fundo */
+  --destructive-fg: #F79D99;       /* erro: texto */
+  --destructive-brd: #5E2725;      /* erro: borda */
+  --destructive-fill: #C8261F;     /* o vermelho cheio, com a letra em cima: o mesmo do claro (5,6:1 com o branco) */
+  --on-signal: #0B0D1A;            /* texto ou ícone sobre um sinal cheio */
+
+  /* logo */
+  --logo-type: #E9EAF3;            /* o LOGISTICS do login: o azul-noite das bordas do ícone no claro, o branco do texto no escuro (C-202) */
+
+  /* mapa */
+  --map-land: #1C2036;             /* terra */
+  --map-route: #8B93F5;            /* a rota da navegação */
+  --map-route-case: #0F1120;       /* contorno da rota */
+  --map-done: #3A3F6E;             /* o trecho da navegação que já passou */
+  --map-realizado: #8B93F5;        /* realizado */
+  --map-previsto: #C08CE8;         /* previsto */
+  --map-line-case: #0F1120;        /* contorno das linhas da operação */
+  --map-fence: #8B93F5;            /* cerca da UO e da parada */
+  --map-fence-fill: rgba(139, 147, 245, 0.10); /* dentro da cerca */
+  --map-area-proibida: #F0605C;    /* área proibida: contorno */
+  --map-area-proibida-fill: rgba(240, 96, 92, 0.16); /* área proibida: dentro */
+  --map-puck: #8B93F5;             /* o veículo */
+  --map-puck-ring: #0F1120;        /* contorno do veículo */
+  --map-puck-arrow: #0B0D1A;       /* a seta do veículo */
+  --map-puck-halo: rgba(139, 147, 245, 0.20); /* a precisão do GPS */
+  --map-puck-lost-halo: rgba(133, 139, 158, 0.18); /* o halo do veículo sem GPS */
+  --map-stop-bg: #191C2E;          /* parada pendente: fundo */
+  --map-stop-brd: #9BA1BA;         /* parada pendente: anel */
+  --map-stop-fg: #E9EAF3;          /* parada pendente: número */
+  --map-stop-next-bg: #191C2E;     /* próxima parada: fundo */
+  --map-stop-next-brd: #8B93F5;    /* próxima parada: anel */
+  --map-stop-next-fg: #B4B9FA;     /* próxima parada: número */
+  --map-stop-next-halo: rgba(139, 147, 245, 0.24); /* próxima parada: halo */
+  --map-stop-case: #0F1120;        /* contorno de parada cheia e da UO */
+  --map-uo-bg: #E9EAF3;            /* UO: fundo */
+  --map-uo-fg: #14151F;            /* UO: ícone */
+
+  /* vidro */
+  --glass-bg: rgba(25, 28, 46, 0.44); /* o vidro neutro: controles do mapa, chip, velocímetro, barra de ação e barra da navegação */
+  --glass-bg-dense: rgba(25, 28, 46, 0.68); /* o vidro denso: folha sobre o mapa, toast, diálogo e manobra sem instrução */
+  --glass-bg-dense-top: rgba(25, 28, 46, 0.68); /* os 72 de cima da folha, mais abertos no claro */
+  --glass-bg-veil: rgba(25, 28, 46, 0.80); /* folha e diálogo com o véu atrás */
+  --glass-bg-veil-top: rgba(25, 28, 46, 0.80); /* os 72 de cima da folha com o véu atrás */
+  --glass-bg-veil-foot: rgba(25, 28, 46, 0.80); /* os 130 do pé da folha com o véu atrás: ali pode ter botão por baixo */
+  --glass-nav: rgba(90, 90, 230, 0.95); /* a manobra: vidro na cor da marca */
+  --glass-alert: rgba(200, 38, 31, 0.96); /* a faixa do alerta e o velocímetro acima do limite */
+  --glass-warn: rgba(58, 42, 16, 0.90); /* a faixa de atenção: o warning-bg a 90% */
+  --glass-fill: rgba(255, 255, 255, 0.10); /* o botão dentro de uma peça de vidro, e o fundo do círculo do cabeçalho */
+  --glass-brd: rgba(255, 255, 255, 0.10); /* a linha entre o mais e o menos do zoom */
+  --glass-sheen: rgba(255, 255, 255, 0.08); /* o brilho que desce do topo do vidro neutro */
+  --glass-tint-sheen: rgba(255, 255, 255, 0.08); /* o brilho que desce do topo do vidro com cor */
+  --glass-rim: rgba(255, 255, 255, 0.12); /* o fio por dentro da borda */
+  --glass-glow: rgba(255, 255, 255, 0.07); /* o brilho por dentro da borda */
+  --glass-edge: rgba(0, 0, 0, 0.45); /* a borda de baixo escurecida */
+  --glass-tint-rim: rgba(255, 255, 255, 0.26); /* o fio por dentro da borda do vidro com cor */
+  --glass-tint-glow: rgba(255, 255, 255, 0.14); /* o brilho por dentro da borda do vidro com cor */
+  --glass-tint-edge: rgba(8, 8, 40, 0.28); /* a borda de baixo do vidro com cor */
+  --glass-hi: rgba(255, 255, 255, 0.55); /* o fio de luz, no canto de cima */
+  --glass-hi-2: rgba(255, 255, 255, 0.22); /* o fio de luz, no canto de baixo */
+  --glass-lens: inset 0 0 0 1px var(--glass-rim), inset 0 0 12px 1px var(--glass-glow), inset 0 -10px 14px -10px var(--glass-edge); /* a lente: a sombra por dentro do vidro neutro */
+  --glass-lens-sm: inset 0 0 0 1px var(--glass-rim), inset 0 0 8px 1px var(--glass-glow), inset 0 -6px 8px -6px var(--glass-edge); /* a lente do círculo do cabeçalho */
+  --glass-lens-tint: inset 0 0 0 1px var(--glass-tint-rim), inset 0 0 12px 1px var(--glass-tint-glow), inset 0 -10px 14px -10px var(--glass-tint-edge); /* a lente do vidro com cor */
+  --glass-lens-panel: var(--glass-lens); /* a lente da folha, do diálogo e do toast: no claro, mais luz na borda */
+  --glass-shadow: 0 10px 28px rgba(0, 0, 0, 0.50), 0 1px 3px rgba(0, 0, 0, 0.36); /* a sombra do vidro */
+  --glass-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.45); /* a sombra do círculo do cabeçalho */
+  --glass-blur: 14px;              /* o desfoque do controle: o mapa continua reconhecível */
+  --glass-lum: 0.94;               /* a luz do que passa por baixo do vidro */
+  --glass-lum-veil: 1;             /* a luz devolvida à folha e ao diálogo que abrem sobre o véu */
+  --scroll-edge: linear-gradient(to top, rgba(15, 17, 32, 0.92) 0%, rgba(15, 17, 32, 0.84) 20%, rgba(15, 17, 32, 0.34) 74%, rgba(15, 17, 32, 0) 100%); /* a borda de rolagem: o conteúdo some no fundo da tela até o pé, por baixo da barra de ação de vidro */
+  --nav-fg: #FFFFFF;               /* texto da manobra, da faixa do alerta e do velocímetro acima do limite */
+  --nav-muted: rgba(255, 255, 255, 0.92); /* texto secundário da manobra (4,9:1 no vidro, 4,7:1 no sólido) */
+  --nav-divider: rgba(255, 255, 255, 0.14); /* a linha entre as duas faixas da manobra */
+  --scrim: rgba(0, 0, 0, 0.60);    /* o véu atrás da folha e do diálogo */
+
+  /* sombra */
+  --shadow-card: none;             /* cartão em repouso (no escuro a borda faz o papel) */
+  --card-brd: #2C3150;             /* contorno do cartão: some no claro, volta no escuro */
+  --shadow-sheet-map: 0 -6px 24px rgba(20, 21, 31, 0.14); /* a folha aberta inteira, presa nas bordas sobre o mapa, com a linha card-brd (M07-04) */
+  --shadow-key: 0 1px 0 rgba(20, 21, 31, 0.10); /* tecla do teclado desenhado (A06) */
+  color-scheme: dark;
+}
+
+:root {
+  /* tipo: Inter, nove degraus; número sempre tabular (font-variant-numeric: tabular-nums) */
+  --t-display: 600 40px/44px Inter, system-ui, sans-serif;  /* velocidade, cronômetro */
+  --t-numero: 600 28px/34px Inter, system-ui, sans-serif;   /* distância da manobra, indicador */
+  --t-titulo-xl: 600 26px/32px Inter, system-ui, sans-serif; /* saudação, título de tela de topo */
+  --t-titulo: 600 20px/26px Inter, system-ui, sans-serif;   /* título do cabeçalho */
+  --t-titulo-sm: 600 17px/24px Inter, system-ui, sans-serif; /* título de cartão, botão */
+  --t-corpo: 400 16px/24px Inter, system-ui, sans-serif;    /* texto, valor de campo, linha de lista (e 500) */
+  --t-secundario: 400 14px/20px Inter, system-ui, sans-serif; /* apoio, endereço, hora */
+  --t-legenda: 500 13px/18px Inter, system-ui, sans-serif;  /* etiqueta, chip, nota curta */
+  --t-eyebrow: 600 12px/16px Inter, system-ui, sans-serif;  /* título de grupo, caixa alta, 0,06em: o único abaixo de 13 */
+
+  /* espaço */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* tamanho */
+  --touch: 48px;               /* alvo de toque mínimo */
+  --button-h: 56px;            /* botão principal e secundário da barra de ação */
+  --button-sm-h: 44px;         /* botão dentro de cartão (o alvo continua 48 com a folga) */
+  --field-h: 56px;             /* campo */
+  --row-min: 64px;             /* linha de lista */
+  --header-h: 64px;            /* cabeçalho da tela, abaixo da barra de status */
+  --status-h: 44px;            /* barra de status */
+  --home-h: 34px;              /* área do indicador de início */
+  --gutter: 16px;              /* margem da tela */
+  --icon: 24px;                /* ícone de ação */
+  --icon-sm: 20px;             /* ícone em linha e em campo */
+
+  /* raio */
+  --radius-2xs: 4px;           /* barra de progresso */
+  --radius-xs: 6px;            /* etiqueta */
+  --radius-check: 7px;         /* caixa de seleção */
+  --radius-skel: 8px;          /* esqueleto */
+  --radius-sm: 10px;           /* botão do canto e ritmo do palco */
+  --radius-well: 12px;         /* poço, tecla, miniatura, botão de 44 */
+  --radius-md: 14px;           /* botão, campo, aviso */
+  --radius-band: 16px;         /* papel da assinatura */
+  --radius-lg: 18px;           /* cartão */
+  --radius-nav: 20px;          /* topo do teclado desenhado */
+  --radius-xl: 24px;           /* a folha aberta inteira, presa nas bordas */
+  --radius-full: 9999px;       /* pill, avatar, controle redondo */
+
+  /* movimento: uma curva, três durações e o veículo linear; com reduzir movimento, tudo vira troca direta */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); /* a curva única, sem mola */
+  --dur-fast: 120ms;                     /* pressão: escala 0,97 */
+  --dur-base: 180ms;                     /* toast, troca de estado */
+  --dur-slow: 220ms;                     /* folha e diálogo: o teto */
+  --dur-marker: 1000ms;                  /* o veículo desliza até a posição nova, linear */
+  /* vidro: o que não muda com o tema. O material é do sistema no app nativo; aqui estão os valores do protótipo web (A01) */
+  --glass-blur-panel: 24px;        /* o desfoque da folha e do diálogo: o que passa embaixo vira cor, não forma */
+  --glass-blur-veil: 40px;         /* o desfoque da folha e do diálogo com o véu atrás */
+  --glass-saturate: 190%;          /* a saturação do que passa por baixo do vidro */
+  --glass-saturate-veil: 180%;     /* a saturação com o véu atrás */
+  --glass-radius: 28px;            /* manobra, barra da navegação, folha e diálogo */
+  --glass-radius-sm: 22px;         /* faixa, toast e painel da barra de ação */
+  --glass-inset: 8px;              /* a margem do que flutua */
+  --glass-gap: 12px;               /* o vão entre as peças que flutuam */
+  --glass-camera: rgba(255, 255, 255, 0.18); /* o botão redondo sobre a imagem da câmera, igual nos dois temas */
+  --glass-lens-camera: inset 0 0 0 1px rgba(255, 255, 255, 0.30), inset 0 1.5px 0 rgba(255, 255, 255, 0.45); /* a lente do botão sobre a câmera */
+  --glass-blur-camera: 10px;       /* o desfoque do botão sobre a câmera */
+  --glass-saturate-camera: 160%;   /* a saturação do botão sobre a câmera */
+  --glass-bar-bottom: 26px;        /* o pé da barra de ação e da barra da navegação, acima da linha de início */
+  --scroll-edge-h: 136px;          /* a altura da borda de rolagem */
+  --scroll-edge-blur: 10px;        /* o desfoque da borda de rolagem */
+}

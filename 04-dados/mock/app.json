@@ -1,0 +1,1162 @@
+{
+ "_sobre": "O dia de 17/09/2026 do 20418 - Anderson Ribeiro na R-014, visto pelo app do motorista. Lê o mock da web (mock/web/) e completa só o que o app mostra: as horas das paradas 1 a 5 (a web dobra, C-11 da web), os pedidos de cada entrega, quem recebeu em cada parada (o nome do comprovante) e o canhoto de cada pedido nas paradas que os quadros mostram, o que acontece depois das 11:20, as listas de escolha e a hora de cada quadro. Unidades no nome do campo quando não é óbvio (_km, _min). Horas em HH:MM no dia 17/09/2026.",
+ "motorista": "20418",
+ "auxiliar": "30112",
+ "veiculo": "V-014",
+ "rota": "R-014",
+ "login": {
+  "usuario": "anderson.ribeiro",
+  "logado_em": "06:31",
+  "telefone_final": "4408",
+  "telefone": "(31) 9••••-4408",
+  "_notas": "usuário e telefone vêm do wireframe do PM (a base da web não tem login nem telefone do 20418); a hora do login é a do Ao vivo (logado desde 06:31)"
+ },
+ "publicada": {
+  "por": "Thacyo Lima",
+  "em": "16/09",
+  "hora": "18:36"
+ },
+ "previsto": {
+  "saida": "06:00",
+  "chegada": "12:40",
+  "km": 142.0,
+  "km_origem": "calculado",
+  "pausa": [
+   "10:45",
+   "11:15"
+  ]
+ },
+ "paradas": [
+  {
+   "n": 1,
+   "nome": "Supermercado Boa Vista",
+   "endereco": "R. Boa Vista, 120",
+   "bairro": "Barreiro",
+   "ponto": [
+    -19.9602,
+    -44.0212
+   ],
+   "janela": [
+    "06:30",
+    "10:00"
+   ],
+   "previsto": "06:20",
+   "entregas": 2,
+   "pedidos": [
+    "PED-88201",
+    "PED-88202"
+   ],
+   "status_web": "entregue",
+   "chegada": "07:05",
+   "registro": "07:14",
+   "saida": "07:18",
+   "recebedor": "Marcos Teixeira"
+  },
+  {
+   "n": 2,
+   "nome": "Açougue Prado",
+   "endereco": "Av. Silva Lobo, 350",
+   "bairro": "Prado",
+   "ponto": [
+    -19.9338,
+    -43.9769
+   ],
+   "janela": [
+    "06:30",
+    "11:30"
+   ],
+   "previsto": "07:02",
+   "entregas": 2,
+   "pedidos": [
+    "PED-88203",
+    "PED-88204"
+   ],
+   "status_web": "entregue",
+   "chegada": "07:46",
+   "registro": "07:53",
+   "saida": "07:56",
+   "recebedor": "Sandra Moreira"
+  },
+  {
+   "n": 3,
+   "nome": "Hortifruti Gutierrez",
+   "endereco": "R. Mato Grosso, 99",
+   "bairro": "Gutierrez",
+   "ponto": [
+    -19.9372,
+    -43.9612
+   ],
+   "janela": [
+    "07:00",
+    "12:00"
+   ],
+   "previsto": "07:35",
+   "entregas": 2,
+   "pedidos": [
+    "PED-88206",
+    "PED-88207"
+   ],
+   "status_web": "nao_entregue",
+   "chegada": "08:03",
+   "registro": "08:09",
+   "saida": "08:11",
+   "recebedor": "Paulo Rezende"
+  },
+  {
+   "n": 4,
+   "nome": "Padaria Pão de Minas",
+   "endereco": "R. Alagoas, 880",
+   "bairro": "Savassi",
+   "ponto": [
+    -19.941389,
+    -43.938183
+   ],
+   "janela": [
+    "07:00",
+    "11:00"
+   ],
+   "previsto": "08:08",
+   "entregas": 3,
+   "pedidos": [
+    "PED-88214",
+    "PED-88215",
+    "PED-88216"
+   ],
+   "status_web": "entregue",
+   "chegada": "08:24",
+   "registro": "08:31",
+   "saida": "08:35",
+   "recebedor": "Juliana Prates"
+  },
+  {
+   "n": 5,
+   "nome": "Loja Savassi",
+   "endereco": "R. Paraíba, 1000",
+   "bairro": "Savassi",
+   "ponto": [
+    -19.937204,
+    -43.930812
+   ],
+   "janela": [
+    "08:00",
+    "12:30"
+   ],
+   "previsto": "08:40",
+   "entregas": 2,
+   "pedidos": [
+    "PED-88218",
+    "PED-88219"
+   ],
+   "status_web": "entregue",
+   "chegada": "08:44",
+   "registro": "08:52",
+   "saida": "08:53",
+   "recebedor": "Renato Alves"
+  },
+  {
+   "n": 6,
+   "nome": "Bar do Léo",
+   "endereco": "R. Aimorés, 77",
+   "bairro": "Funcionários",
+   "ponto": [
+    -19.933478,
+    -43.924906
+   ],
+   "janela": [
+    "09:00",
+    "12:00"
+   ],
+   "previsto": "09:15",
+   "entregas": 1,
+   "pedidos": [
+    "PED-88221"
+   ],
+   "status_web": "entregue",
+   "chegada": "09:31",
+   "registro": "09:36",
+   "saida": "09:39",
+   "recebedor": "Leandro Faria"
+  },
+  {
+   "n": 7,
+   "nome": "Empório Serra",
+   "endereco": "R. do Ouro, 1200",
+   "bairro": "Serra",
+   "ponto": [
+    -19.943249,
+    -43.916261
+   ],
+   "janela": [
+    "08:00",
+    "14:00"
+   ],
+   "previsto": "09:50",
+   "entregas": 1,
+   "pedidos": [
+    "PED-88223"
+   ],
+   "status_web": "entregue",
+   "chegada": "10:02",
+   "registro": "10:07",
+   "saida": "10:09",
+   "recebedor": "Beatriz Campos"
+  },
+  {
+   "n": 8,
+   "nome": "Mercado Santa Efigênia",
+   "endereco": "Av. Brasil, 410",
+   "bairro": "Santa Efigênia",
+   "ponto": [
+    -19.924123,
+    -43.92203
+   ],
+   "janela": [
+    "09:00",
+    "13:00"
+   ],
+   "previsto": "10:25",
+   "entregas": 2,
+   "pedidos": [
+    "PED-88225",
+    "PED-88226"
+   ],
+   "status_web": "entregue",
+   "chegada": "10:33",
+   "registro": "10:39",
+   "saida": "10:41",
+   "recebedor": "Fernando Lacerda"
+  },
+  {
+   "n": 9,
+   "nome": "Drogaria Centro Sul",
+   "endereco": "Av. Afonso Pena, 1500",
+   "bairro": "Centro",
+   "ponto": [
+    -19.924402,
+    -43.935229
+   ],
+   "janela": [
+    "08:00",
+    "12:00"
+   ],
+   "previsto": "11:25",
+   "entregas": 2,
+   "pedidos": [
+    "PED-88228",
+    "PED-88229"
+   ],
+   "status_web": "proxima",
+   "chegada": "11:31",
+   "registro": "11:38",
+   "saida": "11:40",
+   "recebedor": "Carla Nunes",
+   "comprovante": {
+    "canhotos": {
+     "PED-88228": {
+      "hora": "11:34",
+      "mb": 1.2
+     },
+     "PED-88229": {
+      "hora": "11:35",
+      "mb": 1.1
+     }
+    },
+    "assinatura": "11:35"
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Conveniência Barro Preto",
+   "endereco": "R. Araguari, 600",
+   "bairro": "Barro Preto",
+   "ponto": [
+    -19.926621,
+    -43.950944
+   ],
+   "janela": [
+    "08:00",
+    "12:00"
+   ],
+   "previsto": "11:55",
+   "entregas": 1,
+   "pedidos": [
+    "PED-88231"
+   ],
+   "status_web": "fora_da_janela",
+   "chegada": "12:02",
+   "registro": "12:06",
+   "saida": "12:09",
+   "recebedor": "Rita Lopes",
+   "comprovante": {
+    "canhotos": {
+     "PED-88231": {
+      "hora": "12:04",
+      "mb": 1.2
+     }
+    },
+    "assinatura": "12:05"
+   }
+  }
+ ],
+ "nao_entrega": {
+  "parada": 3,
+  "pedido": "PED-88207",
+  "motivo": "Cliente ausente",
+  "motivo_id": "cliente-ausente",
+  "hora": "08:09",
+  "fotos": [
+   "Situação",
+   "Fachada"
+  ]
+ },
+ "inicio_entregas": "07:05",
+ "pausa": {
+  "tipo": "Refeição",
+  "inicio": "10:42",
+  "fim": "11:20",
+  "min": 38,
+  "prevista": [
+   "10:45",
+   "11:15"
+  ],
+  "prevista_min": 30
+ },
+ "area": {
+  "codigo": "A-01",
+  "nome": "Hipercentro BH",
+  "entrada": "10:16",
+  "alerta": "10:21",
+  "saida": "10:22",
+  "dentro_min": 6,
+  "tolerancia_min": 5,
+  "lote": "Entregas do centro",
+  "dias": "seg a sex",
+  "das": "07:00",
+  "ate": "19:00",
+  "oc": "OC-2216"
+ },
+ "km": {
+  "as_11_20": 128.4,
+  "ocioso_ida": 9.2,
+  "ate_9": 1.2,
+  "de_9_a_10": 1.8,
+  "ocioso_volta": 10.4,
+  "total": 141.8,
+  "ocioso_total": 19.6
+ },
+ "hodometro": {
+  "ultimo": 184075,
+  "ultimo_em": [
+   "16/09",
+   "12:27"
+  ],
+  "saida": 184075,
+  "as_11_20": 184203,
+  "chegada": 184217
+ },
+ "chegada_uo": "12:43",
+ "carga_conferida": "12:48",
+ "encerrada": "12:50",
+ "rede": {
+  "cai": "12:05",
+  "volta": "12:20"
+ },
+ "eventos": [
+  {
+   "hora": "06:42",
+   "evento": "Saída da UO",
+   "detalhe": "cerca da portaria do CD Barreiro"
+  },
+  {
+   "hora": "07:05",
+   "evento": "Início das entregas",
+   "detalhe": "chegada na 1ª parada · Supermercado Boa Vista"
+  },
+  {
+   "hora": "08:09",
+   "evento": "Não-entrega na parada 3",
+   "detalhe": "PED-88207 · cliente ausente"
+  },
+  {
+   "hora": "10:42",
+   "evento": "Pausa · refeição",
+   "detalhe": "38 min, até 11:20"
+  },
+  {
+   "hora": "12:09",
+   "evento": "Fim das entregas",
+   "detalhe": "última parada · Conveniência Barro Preto"
+  },
+  {
+   "hora": "12:43",
+   "evento": "Chegada na UO",
+   "detalhe": "cerca da portaria do CD Barreiro"
+  },
+  {
+   "hora": "12:50",
+   "evento": "Rota encerrada",
+   "detalhe": "17 de 18 entregas · 141,8 km"
+  }
+ ],
+ "veiculos": [
+  {
+   "c": "V-014",
+   "sub": "previsto na rota",
+   "ok": true
+  },
+  {
+   "c": "V-017",
+   "sub": "livre no pátio",
+   "ok": true
+  },
+  {
+   "c": "V-019",
+   "sub": "livre no pátio",
+   "ok": true
+  }
+ ],
+ "auxiliares": [
+  {
+   "m": "30112",
+   "sub": "Na escala desta rota",
+   "ok": true
+  },
+  {
+   "m": "30125",
+   "sub": "Livre hoje",
+   "ok": true
+  },
+  {
+   "m": "30137",
+   "sub": "Na R-031, das 12:00 às 18:40",
+   "ok": false
+  },
+  {
+   "m": "30148",
+   "sub": "Na R-008, em viagem",
+   "ok": false
+  },
+  {
+   "m": "30163",
+   "sub": "Na R-022, em viagem",
+   "ok": false
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Carga conferida",
+   "detalhe": "18 entregas em 10 paradas"
+  },
+  {
+   "item": "Documentos do veículo",
+   "detalhe": "CRLV e cartão de abastecimento"
+  }
+ ],
+ "pausas": [
+  {
+   "tipo": "Refeição",
+   "detalhe": "Prevista das 10:45 às 11:15",
+   "icone": "utensils"
+  },
+  {
+   "tipo": "Descanso",
+   "detalhe": "Até 15 min",
+   "icone": "coffee"
+  },
+  {
+   "tipo": "Abastecimento",
+   "detalhe": "Parada no posto",
+   "icone": "fuel"
+  }
+ ],
+ "troca_motivos": [
+  "Pane mecânica",
+  "Acidente",
+  "Determinação do gestor",
+  "Outro"
+ ],
+ "fila": [
+  {
+   "t": "Entregas da parada 9",
+   "h": "11:38",
+   "sub": "2 entregas",
+   "det": "PED-88228 e PED-88229",
+   "st": "enviado"
+  },
+  {
+   "t": "Chegada na parada 10",
+   "h": "12:02",
+   "sub": "pela cerca",
+   "det": "Conveniência Barro Preto",
+   "st": "enviado"
+  },
+  {
+   "t": "Entrega da parada 10",
+   "h": "12:06",
+   "sub": "PED-88231",
+   "det": "Canhoto e assinatura",
+   "st": "aparelho"
+  },
+  {
+   "t": "Saída da parada 10",
+   "h": "12:09",
+   "sub": "fim das entregas",
+   "st": "aparelho"
+  }
+ ],
+ "relogio": {
+  "_sobre": "A hora do mundo em cada referência: é o relógio do protótipo, e o que o app mostra dentro das telas sai dela (06-prototipo/prototipo.md). A barra de status não mostra essa hora: no desenho ela é fixa, 9:41, a de mock de aparelho (A04).",
+  "M01-00": "06:30",
+  "M01-01": "06:30",
+  "M01-02": "06:31",
+  "M01-03": "06:31",
+  "M01-04": "06:29",
+  "M01-05": "06:30",
+  "M01-06": "06:30",
+  "M02-00": "06:31",
+  "M02-01": "06:31",
+  "M02-02": "06:31",
+  "M02-03": "06:32",
+  "M02-04": "06:32",
+  "M02-05": "06:32",
+  "M02-06": "06:32",
+  "M02-07": "06:33",
+  "M02-08": "06:33",
+  "M02-09": "06:31",
+  "M02-10": "06:32",
+  "M02-11": "06:34",
+  "M02-12": "06:33",
+  "M03-00": "06:24",
+  "M03-01": "06:25",
+  "M03-02": "06:27",
+  "M03-03": "06:27",
+  "M03-04": "06:25",
+  "M03-05": "06:26",
+  "M04-00": "06:32",
+  "M04-01": "11:21",
+  "M04-02": "12:51",
+  "M04-03": "12:51",
+  "M04-04": "12:51",
+  "M04-05": "12:51",
+  "M04-06": "12:12",
+  "M04-07": "06:10",
+  "M04-08": "06:32",
+  "M04-09": "06:32",
+  "M04-10": "08:37",
+  "M04-11": "05:52",
+  "M04-12": "05:52",
+  "M04-13": "09:40",
+  "M04-14": "05:58",
+  "M04-15": "11:21",
+  "M04-16": "06:32",
+  "M04-17": "06:32",
+  "M04-18": "11:21",
+  "M04-19": "12:51",
+  "M04-20": "06:32",
+  "M05-00": "06:33",
+  "M05-01": "06:33",
+  "M05-02": "06:34",
+  "M05-03": "06:35",
+  "M05-04": "06:35",
+  "M05-05": "06:35",
+  "M05-06": "06:35",
+  "M05-07": "06:35",
+  "M05-08": "06:34",
+  "M05-09": "06:34",
+  "M05-10": "06:34",
+  "M06-00": "06:38",
+  "M06-01": "06:40",
+  "M06-02": "06:41",
+  "M06-03": "06:42",
+  "M06-04": "06:42",
+  "M07-00": "11:21",
+  "M07-01": "11:26",
+  "M07-02": "11:22",
+  "M07-03": "11:22",
+  "M07-04": "11:22",
+  "M07-05": "11:22",
+  "M07-06": "11:43",
+  "M07-07": "11:22",
+  "M07-08": "10:41",
+  "M07-09": "10:44",
+  "M07-10": "11:32",
+  "M08-00": "11:23",
+  "M08-01": "06:46",
+  "M08-02": "11:24",
+  "M08-03": "11:31",
+  "M08-04": "12:25",
+  "M08-05": "10:21",
+  "M08-06": "10:22",
+  "M08-15": "07:05",
+  "M08-07": "10:21",
+  "M08-08": "11:24",
+  "M08-09": "12:10",
+  "M08-10": "12:53",
+  "M08-11": "08:54",
+  "M08-12": "11:48",
+  "M08-13": "10:21",
+  "M08-14": "12:50",
+  "M09-00": "11:31",
+  "M09-01": "11:36",
+  "M09-02": "11:26",
+  "M09-03": "12:02",
+  "M09-04": "11:34",
+  "M10-00": "11:33",
+  "M10-01": "11:34",
+  "M10-02": "11:34",
+  "M10-03": "11:34",
+  "M10-04": "11:35",
+  "M10-05": "11:35",
+  "M10-06": "11:35",
+  "M10-07": "11:37",
+  "M10-08": "11:37",
+  "M10-09": "11:38",
+  "M10-13": "11:34",
+  "M10-10": "11:37",
+  "M10-11": "11:33",
+  "M10-12": "12:06",
+  "M11-00": "08:07",
+  "M11-01": "08:07",
+  "M11-02": "08:08",
+  "M11-03": "08:09",
+  "M11-12": "08:09",
+  "M11-04": "08:09",
+  "M11-13": "08:09",
+  "M11-05": "08:09",
+  "M11-06": "08:09",
+  "M11-07": "08:09",
+  "M11-08": "12:03",
+  "M11-09": "11:33",
+  "M11-10": "11:33",
+  "M11-11": "11:33",
+  "M12-00": "12:22",
+  "M12-01": "12:43",
+  "M12-02": "12:44",
+  "M12-03": "12:48",
+  "M12-04": "12:09",
+  "M12-05": "12:42",
+  "M12-06": "13:01",
+  "M12-07": "12:44",
+  "M13-00": "12:49",
+  "M13-01": "12:50",
+  "M13-02": "12:50",
+  "M13-03": "12:51",
+  "M13-04": "12:51",
+  "M13-05": "12:46",
+  "M13-06": "12:50",
+  "M14-00": "10:41",
+  "M14-01": "09:44",
+  "M14-02": "09:44",
+  "M14-03": "09:46",
+  "M14-10": "09:46",
+  "M14-04": "09:46",
+  "M14-05": "09:47",
+  "M14-06": "09:40",
+  "M14-07": "09:40",
+  "M14-08": "10:31",
+  "M14-09": "10:24",
+  "M15-00": "11:21",
+  "M15-01": "11:23",
+  "M15-02": "11:24",
+  "M15-03": "10:10",
+  "M15-04": "10:10",
+  "M15-05": "11:41",
+  "M15-06": "11:41",
+  "M15-07": "11:43",
+  "M15-08": "10:10",
+  "M15-09": "11:42",
+  "M16-00": "10:42",
+  "M16-01": "11:00",
+  "M16-02": "11:05",
+  "M16-03": "11:20",
+  "M16-04": "11:18",
+  "M16-05": "11:31",
+  "M17-00": "12:12",
+  "M17-01": "12:20",
+  "M17-02": "12:21",
+  "M17-03": "12:22"
+ },
+ "navegacao": {
+  "_sobre": "O que a navegação (a manobra, a velocidade, o limite da via) e o cartão da próxima parada (a parada, o que falta e a chegada) mostram em cada quadro. Na manobra: a distância até ela, a rua (ou a instrução, no pátio), a linha do depois e o glifo (05-recursos/icones/manobra/); na chegada, o texto no lugar da distância. Distância em metros, no valor que a tela mostra (04-dados/formatos.md: abaixo de 1 km em metros, acima em km com uma casa). Entre dois quadros, a simulação anda pela geometria (PA-07); o limite da via é o do quadro mais perto no tempo, e depende do serviço de limite (spec).",
+  "M06-02": {
+   "manobra": {
+    "distancia_m": 30,
+    "rua": "Saia pela portaria",
+    "depois": "Depois, à esquerda na avenida",
+    "glifo": "frente"
+   },
+   "velocidade_kmh": 8,
+   "limite_kmh": 40,
+   "alvo": "Parada 1 · Supermercado Boa Vista",
+   "restante_m": 9400,
+   "faltam_min": 24,
+   "chega": "07:05"
+  },
+  "M06-03": {
+   "manobra": {
+    "distancia_m": 3200,
+    "rua": "R. Boa Vista",
+    "depois": "Depois, a parada 1 fica à esquerda",
+    "glifo": "leve-direita"
+   },
+   "velocidade_kmh": 31,
+   "limite_kmh": 60,
+   "alvo": "Parada 1 · Supermercado Boa Vista",
+   "restante_m": 9200,
+   "faltam_min": 23,
+   "chega": "07:05"
+  },
+  "M07-00": {
+   "parada": 9,
+   "restante_m": 1100,
+   "faltam_min": 10,
+   "chega": "11:31",
+   "atraso_min": 6
+  },
+  "M07-01": {
+   "parada": 9,
+   "restante_m": 600,
+   "faltam_min": 4,
+   "chega": "11:30",
+   "atraso_min": 5
+  },
+  "M07-06": {
+   "parada": 10,
+   "restante_m": 1600,
+   "faltam_min": 19,
+   "chega": "12:02"
+  },
+  "M08-00": {
+   "manobra": {
+    "distancia_m": 180,
+    "rua": "Av. Afonso Pena",
+    "depois": "Depois, a parada 9 fica à esquerda",
+    "glifo": "direita"
+   },
+   "velocidade_kmh": 38,
+   "limite_kmh": 40,
+   "alvo": "Parada 9 · Drogaria Centro Sul",
+   "restante_m": 860,
+   "faltam_min": 8,
+   "chega": "11:31"
+  },
+  "M08-02": {
+   "manobra": {
+    "distancia_m": 70,
+    "rua": "Av. Afonso Pena",
+    "depois": "Depois, a parada 9 fica à esquerda",
+    "glifo": "direita"
+   },
+   "velocidade_kmh": 46,
+   "limite_kmh": 40,
+   "alvo": "Parada 9 · Drogaria Centro Sul",
+   "restante_m": 750,
+   "faltam_min": 7,
+   "chega": "11:31"
+  },
+  "M08-03": {
+   "manobra": {
+    "texto": "Chegou",
+    "rua": "Drogaria Centro Sul",
+    "glifo": "chegada"
+   }
+  },
+  "M08-07": {
+   "manobra": {
+    "distancia_m": 330,
+    "rua": "R. Ouro Fino",
+    "depois": "A área proibida termina em 210 m",
+    "glifo": "leve-direita"
+   },
+   "velocidade_kmh": 29,
+   "limite_kmh": 40,
+   "alvo": "Parada 8 · Mercado Santa Efigênia",
+   "restante_m": 3900,
+   "faltam_min": 12,
+   "chega": "10:33"
+  },
+  "M08-01": {
+   "manobra": {
+    "distancia_m": 1600,
+    "rua": "R. Boa Vista",
+    "depois": "Depois, a parada 1 fica à esquerda",
+    "glifo": "leve-direita"
+   },
+   "velocidade_kmh": 42,
+   "limite_kmh": 60,
+   "alvo": "Parada 1 · Supermercado Boa Vista",
+   "restante_m": 7600,
+   "faltam_min": 19,
+   "chega": "07:05"
+  },
+  "M08-04": {
+   "manobra": {
+    "distancia_m": 1700,
+    "rua": "Via do Minério",
+    "depois": "Depois, a portaria do CD Barreiro",
+    "glifo": "frente"
+   },
+   "velocidade_kmh": 52,
+   "limite_kmh": 60,
+   "alvo": "CD Barreiro · retorno à UO",
+   "restante_m": 5500,
+   "faltam_min": 18,
+   "chega": "12:43"
+  },
+  "M08-09": {
+   "manobra": {
+    "distancia_m": 2400,
+    "rua": "Av. Tereza Cristina",
+    "depois": "Siga pela Av. Amazonas até lá",
+    "glifo": "leve-esquerda"
+   },
+   "velocidade_kmh": 33,
+   "limite_kmh": 40,
+   "alvo": "CD Barreiro · retorno à UO",
+   "restante_m": 10100,
+   "faltam_min": 33,
+   "chega": "12:43"
+  },
+  "M08-10": {
+   "manobra": {
+    "distancia_m": 150,
+    "rua": "Via do Minério",
+    "depois": "Depois, a portaria do CD Barreiro",
+    "glifo": "frente"
+   },
+   "velocidade_kmh": 31,
+   "limite_kmh": 60,
+   "alvo": "CD Barreiro · retorno à UO",
+   "restante_m": 4000,
+   "faltam_min": 8,
+   "chega": "13:01"
+  },
+  "M08-11": {
+   "velocidade_kmh": 34,
+   "limite_kmh": 40
+  },
+  "M08-12": {
+   "manobra": {
+    "distancia_m": 800,
+    "rua": "Av. Amazonas",
+    "depois": "Depois, a parada 10 fica à esquerda",
+    "glifo": "leve-esquerda"
+   },
+   "velocidade_kmh": 26,
+   "limite_kmh": null,
+   "alvo": "Parada 10 · Conveniência Barro Preto",
+   "restante_m": 1200,
+   "faltam_min": 14,
+   "chega": "12:02"
+  },
+  "M10-09": {
+   "parada": 10,
+   "restante_m": 1900,
+   "faltam_min": 24,
+   "chega": "12:02"
+  },
+  "M11-07": {
+   "parada": 4,
+   "restante_m": 2800,
+   "faltam_min": 15,
+   "chega": "08:24"
+  },
+  "M16-00": {
+   "parada": 9,
+   "restante_m": 1800,
+   "faltam_min": 7,
+   "chega": "10:49"
+  },
+  "M16-02": {
+   "parada": 9,
+   "restante_m": 1800,
+   "chega": "11:25",
+   "rotulo_da_chegada": "prevista"
+  },
+  "M16-03": {
+   "parada": 9,
+   "restante_m": 1200,
+   "faltam_min": 11,
+   "chega": "11:31",
+   "atraso_min": 6
+  },
+  "M12-00": {
+   "restante_m": 6400,
+   "faltam_min": 21,
+   "chega": "12:43"
+  },
+  "M12-01": {
+   "manobra": {
+    "texto": "Chegou",
+    "rua": "CD Barreiro",
+    "glifo": "chegada"
+   }
+  },
+  "M12-04": {
+   "restante_m": 10400,
+   "faltam_min": 34,
+   "chega": "12:43"
+  },
+  "M12-06": {
+   "manobra": {
+    "texto": "Chegou",
+    "rua": "CD Barreiro",
+    "glifo": "chegada"
+   }
+  },
+  "M14-00": {
+   "parada": 9,
+   "restante_m": 1900,
+   "faltam_min": 8,
+   "chega": "10:49"
+  },
+  "M14-05": {
+   "parada": 7,
+   "restante_m": 1100,
+   "faltam_min": 15,
+   "chega": "10:02"
+  },
+  "M15-02": {
+   "parada": 9,
+   "restante_m": 750,
+   "faltam_min": 7,
+   "chega": "11:31",
+   "atraso_min": 6
+  },
+  "M15-04": {
+   "parada": 8,
+   "restante_m": 8000,
+   "faltam_min": 23,
+   "chega": "10:33"
+  },
+  "M15-07": {
+   "parada": 10,
+   "restante_m": 1600,
+   "faltam_min": 19,
+   "chega": "12:02"
+  },
+  "M14-08": {
+   "manobra": {
+    "texto": "No pátio",
+    "rua": "CD Barreiro",
+    "glifo": "chegada"
+   }
+  },
+  "M07-08": {
+   "parada": 9,
+   "restante_m": 1900,
+   "faltam_min": 20,
+   "chega": "11:31",
+   "refeicao": [
+    "10:45",
+    "11:15"
+   ],
+   "_notas": "a previsão só de direção (C-146): os 20 min são a previsão de 10:41 a 11:31 (50 min) menos os 30 da refeição prevista"
+  },
+  "M07-09": {
+   "parada": 9,
+   "restante_m": 1900,
+   "faltam_min": 20,
+   "chega": "11:31",
+   "refeicao": [
+    "10:45",
+    "11:15"
+   ],
+   "_notas": "parado na parada 8, 1 min antes da refeição prevista: a faixa no lugar do chip (C-147)"
+  },
+  "M08-15": {
+   "manobra": {
+    "texto": "Chegou",
+    "rua": "Supermercado Boa Vista",
+    "glifo": "chegada"
+   }
+  },
+  "M11-11": {
+   "parada": 10,
+   "restante_m": 1900,
+   "faltam_min": 24,
+   "chega": "12:02"
+  }
+ },
+ "agendas": {
+  "_sobre": "As agendas dos estados da M04: as escalas hipotéticas com mais de uma rota no dia (agenda-tres-rotas, agenda-cinco-rotas e agenda-com-filtro, M04-10, M04-11, M04-12 e M04-13), a reprogramada (M04-14) e a cancelada (M04-15). As de mais de uma rota são só do app: o mock da web tem as 4 rotas de 6h40, e três delas não cabem na jornada de 8h. Todas no V-014 com o 30112, do CD Barreiro, publicadas por Thacyo Lima em 16/09 às 18:36. Uma por vez, na ordem do dia: a próxima inteira e as outras curtas, cada uma dizendo quando libera; a ação é a da próxima, na barra de baixo, e diz qual (C-134). st: nao_iniciada, em_andamento ou concluida; fim: a hora do encerramento; prog: entregas feitas, entregas, paradas feitas, paradas.",
+  "agenda-tres-rotas": {
+   "hora": "08:37",
+   "rotas": [
+    {
+     "code": "R-016",
+     "nome": "BH Sul · carteira B",
+     "janela": "06:00 a 08:20",
+     "km": "18,0 km",
+     "paradas": 5,
+     "entregas": 8,
+     "st": "concluida",
+     "fim": "08:31"
+    },
+    {
+     "code": "R-017",
+     "nome": "BH Sul · carteira C",
+     "janela": "08:50 a 11:10",
+     "km": "22,0 km",
+     "paradas": 6,
+     "entregas": 9,
+     "st": "nao_iniciada"
+    },
+    {
+     "code": "R-018",
+     "nome": "BH Sul · carteira D",
+     "janela": "11:40 a 13:50",
+     "km": "16,0 km",
+     "paradas": 4,
+     "entregas": 7,
+     "st": "nao_iniciada"
+    }
+   ]
+  },
+  "agenda-cinco-rotas": {
+   "hora": "05:52",
+   "rotas": [
+    {
+     "code": "R-041",
+     "nome": "BH Sul · carteira E",
+     "janela": "06:00 a 07:10",
+     "km": "19,0 km",
+     "paradas": 5,
+     "entregas": 8,
+     "st": "nao_iniciada"
+    },
+    {
+     "code": "R-042",
+     "nome": "BH Sul · carteira F",
+     "janela": "07:30 a 08:40",
+     "km": "22,5 km",
+     "paradas": 6,
+     "entregas": 9,
+     "st": "nao_iniciada"
+    },
+    {
+     "code": "R-043",
+     "nome": "BH Sul · carteira G",
+     "janela": "09:00 a 10:10",
+     "km": "17,0 km",
+     "paradas": 4,
+     "entregas": 7,
+     "st": "nao_iniciada"
+    },
+    {
+     "code": "R-044",
+     "nome": "BH Sul · carteira H",
+     "janela": "10:30 a 11:40",
+     "km": "20,0 km",
+     "paradas": 5,
+     "entregas": 8,
+     "st": "nao_iniciada"
+    },
+    {
+     "code": "R-045",
+     "nome": "BH Sul · carteira I",
+     "janela": "12:00 a 13:10",
+     "km": "15,5 km",
+     "paradas": 4,
+     "entregas": 6,
+     "st": "nao_iniciada"
+    }
+   ]
+  },
+  "agenda-com-filtro": {
+   "hora": "09:40",
+   "rotas": [
+    {
+     "code": "R-041",
+     "nome": "BH Sul · carteira E",
+     "janela": "06:00 a 07:10",
+     "km": "19,0 km",
+     "paradas": 5,
+     "entregas": 8,
+     "st": "concluida",
+     "fim": "07:12"
+    },
+    {
+     "code": "R-042",
+     "nome": "BH Sul · carteira F",
+     "janela": "07:30 a 08:40",
+     "km": "22,5 km",
+     "paradas": 6,
+     "entregas": 9,
+     "st": "concluida",
+     "fim": "08:38"
+    },
+    {
+     "code": "R-043",
+     "nome": "BH Sul · carteira G",
+     "janela": "09:00 a 10:10",
+     "km": "17,0 km",
+     "paradas": 4,
+     "entregas": 7,
+     "st": "em_andamento",
+     "prog": [
+      3,
+      7,
+      2,
+      4
+     ]
+    },
+    {
+     "code": "R-044",
+     "nome": "BH Sul · carteira H",
+     "janela": "10:30 a 11:40",
+     "km": "20,0 km",
+     "paradas": 5,
+     "entregas": 8,
+     "st": "nao_iniciada"
+    },
+    {
+     "code": "R-045",
+     "nome": "BH Sul · carteira I",
+     "janela": "12:00 a 13:10",
+     "km": "15,5 km",
+     "paradas": 4,
+     "entregas": 6,
+     "st": "nao_iniciada"
+    }
+   ],
+   "filtros": [
+    "Todas · 5",
+    "Em andamento · 1",
+    "Não iniciadas · 2",
+    "Concluídas · 2"
+   ],
+   "filtro_marcado": "Todas · 5",
+   "_notas": "As cinco rotas da agenda-cinco-rotas às 09:40: duas feitas, uma em andamento (prog: entregas feitas, entregas, paradas feitas, paradas) e duas esperando. O filtro aparece porque são 4 rotas ou mais em mais de uma situação (C-92)."
+  },
+  "agenda-reprogramada": {
+   "dia": "2026-09-18",
+   "hora": "05:58",
+   "rota": "R-014",
+   "publicada": {
+    "em": "2026-09-17T18:36",
+    "por": "thacyo-lima"
+   },
+   "reprogramada": {
+    "em": "2026-09-18T05:41",
+    "por": "thacyo-lima",
+    "veiculo": {
+     "antes": "V-014",
+     "depois": "V-019"
+    },
+    "observacao": "V-014 na revisão dos 185 mil km"
+   },
+   "_notas": "A troca de veículo da R-014 de 18/09 (programacao.json, trocar-veiculo-r014-18-09) feita depois de publicada: o app mostra o que mudou e quem mudou."
+  },
+  "rota-cancelada": {
+   "hora": "11:21",
+   "motorista": "20433",
+   "viagem": "2026-09-17/R-031",
+   "cancelada": {
+    "em": "11:20",
+    "por": "thacyo-lima"
+   },
+   "_notas": "A R-031 cancelada na web (viagens.json, cancelar-r-031, T08-05 a T08-07), vista pelo motorista dela, 20433 - Douglas Pinto. O app recebe a viagem cancelada sem o motivo."
+  }
+ }
+}

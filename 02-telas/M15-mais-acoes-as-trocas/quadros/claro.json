@@ -1,0 +1,92 @@
+[
+ {
+  "ref": "M15-00",
+  "kind": "tela",
+  "desc": "motivo e destino",
+  "file": "00-tela-trocar-veiculo-motivo-e-destino",
+  "uses_map": false,
+  "tela": "M15",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-01",
+  "kind": "momento",
+  "desc": "pronta",
+  "file": "01-momento-pronta",
+  "uses_map": false,
+  "tela": "M15",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-02",
+  "kind": "momento",
+  "desc": "registrada",
+  "file": "02-momento-registrada",
+  "uses_map": true,
+  "tela": "M15",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-03",
+  "kind": "tela",
+  "desc": "quem sai e quem entra",
+  "file": "03-tela-trocar-auxiliar-quem-sai-e-quem-entra",
+  "uses_map": false,
+  "tela": "M15-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-04",
+  "kind": "momento",
+  "desc": "registrada",
+  "file": "04-momento-registrada",
+  "uses_map": true,
+  "tela": "M15-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-05",
+  "kind": "tela",
+  "desc": "quem assume",
+  "file": "05-tela-trocar-motorista-quem-assume",
+  "uses_map": false,
+  "tela": "M15-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-06",
+  "kind": "momento",
+  "desc": "teclado na senha",
+  "file": "06-momento-teclado-na-senha",
+  "uses_map": false,
+  "tela": "M15-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-07",
+  "kind": "momento",
+  "desc": "assumida",
+  "file": "07-momento-assumida",
+  "uses_map": true,
+  "tela": "M15-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-08",
+  "kind": "estado",
+  "desc": "seguir sem auxiliar",
+  "file": "08-estado-seguir-sem-auxiliar",
+  "uses_map": false,
+  "tela": "M15-03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M15-09",
+  "kind": "estado",
+  "desc": "senha não confere",
+  "file": "09-estado-senha-nao-confere",
+  "uses_map": false,
+  "tela": "M15-05",
+  "contra_o_canvas_px": 0
+ }
+]

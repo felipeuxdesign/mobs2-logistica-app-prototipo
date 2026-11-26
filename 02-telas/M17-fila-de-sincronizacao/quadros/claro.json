@@ -1,0 +1,38 @@
+[
+ {
+  "ref": "M17-00",
+  "kind": "tela",
+  "desc": "sem rede, 2 no aparelho",
+  "file": "00-tela-sem-rede-2-no-aparelho",
+  "uses_map": false,
+  "tela": "M17",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M17-01",
+  "kind": "momento",
+  "desc": "enviando",
+  "file": "01-momento-enviando",
+  "uses_map": false,
+  "tela": "M17",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M17-02",
+  "kind": "momento",
+  "desc": "tudo enviado",
+  "file": "02-momento-tudo-enviado",
+  "uses_map": false,
+  "tela": "M17",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M17-03",
+  "kind": "estado",
+  "desc": "um item falhou",
+  "file": "03-estado-um-item-falhou",
+  "uses_map": false,
+  "tela": "M17",
+  "contra_o_canvas_px": 0
+ }
+]

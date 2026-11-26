@@ -1,0 +1,15 @@
+{
+ "_sobre": "O sha256 de cada arquivo, igual ao da pasta da web em 17/10/2026. O gate confere: quem muda um destes muda na web primeiro.",
+ "arquivos": {
+  "base.json": "83f78deaad61eb1a00c71060e2800f2d7781bf348ad4a1fd43da0ccdcb844c02",
+  "viagens.json": "963ac6846b70b28dcdcbc6a9f881db535f10a13edf9259ea24f7d5b6bc3474d7",
+  "aovivo.json": "3a7e22c6716e2eaf6f31f97c5b0e061bb9e96c1918b7f49ea95909c74301abff",
+  "alertas.json": "fd25b718751b2f5a050c559ac7c0f586b6c68dcead0ba31f43cbf93b35c2335c",
+  "registros.json": "3471ea0abd68629dda87841b19f0ab1223d515eabd1c911fe2a73995deadd856",
+  "parametros.json": "745ab801594104c04b6990514200717ad9b122e8167b82486286e0b6db434801",
+  "rotas.json": "cd367f7a70017d312a8c056a2d405bbb92b4545ff0e2d44c58c69481c2a3ec24",
+  "programacao.json": "6614df29178c199ebe8227f71ee91ca6821f04f528d1cc51103729ca5659f05d",
+  "areas.json": "569c8e489697ca79694d9c1a50417c08995a2af5c54235552d157ec1c98bf7d9",
+  "documentos.json": "ecc8ec1387b56121e0d2693a5dd91d3b9dea5bc68500d7cc865fea1845203457"
+ }
+}

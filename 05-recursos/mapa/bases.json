@@ -1,0 +1,57 @@
+{
+ "_sobre": "As bases do mapa do app: cada uma com o centro, o zoom e o tamanho, pra posicionar as marcas com a projeção de mapa.md.",
+ "bases": [
+  {
+   "arquivo": "base-cidade-claro.svg",
+   "escala": "cidade",
+   "tema": "claro",
+   "zoom_px_por_km": 60,
+   "largura": 1051,
+   "altura": 806,
+   "centro": [
+    -19.942570507812498,
+    -43.97114047134754
+   ],
+   "rotacao": 0
+  },
+  {
+   "arquivo": "base-cidade-escuro.svg",
+   "escala": "cidade",
+   "tema": "escuro",
+   "zoom_px_por_km": 60,
+   "largura": 1051,
+   "altura": 806,
+   "centro": [
+    -19.942570507812498,
+    -43.97114047134754
+   ],
+   "rotacao": 0
+  },
+  {
+   "arquivo": "base-rua-claro.svg",
+   "escala": "rua",
+   "tema": "claro",
+   "zoom_px_por_km": 400,
+   "largura": 5090,
+   "altura": 3459,
+   "centro": [
+    -19.942570507812498,
+    -43.97114047134754
+   ],
+   "rotacao": 0
+  },
+  {
+   "arquivo": "base-rua-escuro.svg",
+   "escala": "rua",
+   "tema": "escuro",
+   "zoom_px_por_km": 400,
+   "largura": 5090,
+   "altura": 3459,
+   "centro": [
+    -19.942570507812498,
+    -43.97114047134754
+   ],
+   "rotacao": 0
+  }
+ ]
+}

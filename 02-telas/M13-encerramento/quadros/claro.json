@@ -1,0 +1,65 @@
+[
+ {
+  "ref": "M13-00",
+  "kind": "tela",
+  "desc": "tudo pronto",
+  "file": "00-tela-encerrar-rota-tudo-pronto",
+  "uses_map": false,
+  "tela": "M13",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M13-01",
+  "kind": "momento",
+  "desc": "confirmar",
+  "file": "01-momento-confirmar",
+  "uses_map": false,
+  "tela": "M13",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M13-02",
+  "kind": "tela",
+  "desc": "o turno",
+  "file": "02-tela-resumo-da-rota-o-turno",
+  "uses_map": false,
+  "tela": "M13-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M13-03",
+  "kind": "momento",
+  "desc": "a linha do tempo",
+  "file": "03-momento-a-linha-do-tempo",
+  "uses_map": false,
+  "tela": "M13-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M13-04",
+  "kind": "momento",
+  "desc": "as 10 paradas",
+  "file": "04-momento-as-10-paradas",
+  "uses_map": false,
+  "tela": "M13-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M13-05",
+  "kind": "estado",
+  "desc": "travado",
+  "file": "05-estado-travado",
+  "uses_map": false,
+  "tela": "M13",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M13-06",
+  "kind": "estado",
+  "desc": "com fila pendente",
+  "file": "06-estado-com-fila-pendente",
+  "uses_map": false,
+  "tela": "M13-02",
+  "contra_o_canvas_px": 0
+ }
+]

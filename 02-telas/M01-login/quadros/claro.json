@@ -1,0 +1,65 @@
+[
+ {
+  "ref": "M01-00",
+  "kind": "tela",
+  "desc": "código gravado, usuário lembrado",
+  "file": "00-tela-codigo-gravado-usuario-lembrado",
+  "uses_map": false,
+  "tela": "M01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M01-01",
+  "kind": "momento",
+  "desc": "teclado na senha, o ícone e o nome encolhem",
+  "file": "01-momento-teclado-na-senha-o-icone-e-o-nome-encolhem",
+  "uses_map": false,
+  "tela": "M01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M01-02",
+  "kind": "momento",
+  "desc": "entrando",
+  "file": "02-momento-entrando",
+  "uses_map": false,
+  "tela": "M01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M01-03",
+  "kind": "estado",
+  "desc": "usuário ou senha não conferem",
+  "file": "03-estado-usuario-ou-senha-nao-conferem",
+  "uses_map": false,
+  "tela": "M01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M01-04",
+  "kind": "estado",
+  "desc": "código da empresa não encontrado",
+  "file": "04-estado-codigo-da-empresa-nao-encontrado",
+  "uses_map": false,
+  "tela": "M01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M01-05",
+  "kind": "estado",
+  "desc": "sem rede",
+  "file": "05-estado-sem-rede",
+  "uses_map": false,
+  "tela": "M01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M01-06",
+  "kind": "estado",
+  "desc": "antes de abrir o app: o ícone e o nome na tela de início, que é do iPhone (A11)",
+  "file": "06-estado-antes-de-abrir-o-app-o-icone-e-o-nome-na-tela-de-inicio-que-e",
+  "uses_map": false,
+  "tela": "M01",
+  "contra_o_canvas_px": 0
+ }
+]

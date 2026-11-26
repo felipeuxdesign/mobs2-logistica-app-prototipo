@@ -1,0 +1,7 @@
+{
+  "installCommand": "npm --prefix 06-prototipo/app ci",
+  "buildCommand": "npm --prefix 06-prototipo/app run build",
+  "outputDirectory": "06-prototipo/app/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "headers": [{ "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }]
+}

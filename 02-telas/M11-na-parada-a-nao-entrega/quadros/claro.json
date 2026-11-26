@@ -1,0 +1,128 @@
+[
+ {
+  "ref": "M11-00",
+  "kind": "tela",
+  "desc": "os motivos",
+  "file": "00-tela-os-motivos",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-01",
+  "kind": "momento",
+  "desc": "busca",
+  "file": "01-momento-busca",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-02",
+  "kind": "momento",
+  "desc": "motivo com foto",
+  "file": "02-momento-motivo-com-foto",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-03",
+  "kind": "momento",
+  "desc": "câmera da situação",
+  "file": "03-momento-camera-da-situacao",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-12",
+  "kind": "momento",
+  "desc": "a foto da situação pra conferir",
+  "file": "12-momento-a-foto-da-situacao-pra-conferir",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-04",
+  "kind": "momento",
+  "desc": "câmera da fachada",
+  "file": "04-momento-camera-da-fachada",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-13",
+  "kind": "momento",
+  "desc": "a foto da fachada pra conferir",
+  "file": "13-momento-a-foto-da-fachada-pra-conferir",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-05",
+  "kind": "momento",
+  "desc": "teclado na observação",
+  "file": "05-momento-teclado-na-observacao",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-06",
+  "kind": "momento",
+  "desc": "pronto pra registrar",
+  "file": "06-momento-pronto-pra-registrar",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-07",
+  "kind": "momento",
+  "desc": "registrado",
+  "file": "07-momento-registrado",
+  "uses_map": true,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-08",
+  "kind": "estado",
+  "desc": "motivo sem foto",
+  "file": "08-estado-motivo-sem-foto",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-09",
+  "kind": "estado",
+  "desc": "parada inteira: os pedidos e os motivos",
+  "file": "09-estado-parada-inteira-os-pedidos-e-os-motivos",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-10",
+  "kind": "estado",
+  "desc": "parada inteira: pronto pra registrar",
+  "file": "10-estado-parada-inteira-pronto-pra-registrar",
+  "uses_map": false,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M11-11",
+  "kind": "estado",
+  "desc": "parada inteira: registrada",
+  "file": "11-estado-parada-inteira-registrada",
+  "uses_map": true,
+  "tela": "M11",
+  "contra_o_canvas_px": 0
+ }
+]

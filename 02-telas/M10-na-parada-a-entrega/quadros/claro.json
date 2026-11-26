@@ -1,0 +1,128 @@
+[
+ {
+  "ref": "M10-00",
+  "kind": "tela",
+  "desc": "canhotos e assinatura por fazer",
+  "file": "00-tela-registrar-entrega-canhotos-e-assinatura-por-fazer",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-01",
+  "kind": "momento",
+  "desc": "câmera do canhoto, 1 de 2",
+  "file": "01-momento-camera-do-canhoto-1-de-2",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-02",
+  "kind": "momento",
+  "desc": "a foto pra conferir",
+  "file": "02-momento-a-foto-pra-conferir",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-03",
+  "kind": "momento",
+  "desc": "um canhoto tirado, falta o outro",
+  "file": "03-momento-um-canhoto-tirado-falta-o-outro",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-04",
+  "kind": "momento",
+  "desc": "quem recebeu, em branco",
+  "file": "04-momento-quem-recebeu-em-branco",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-05",
+  "kind": "momento",
+  "desc": "teclado no nome",
+  "file": "05-momento-teclado-no-nome",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-06",
+  "kind": "momento",
+  "desc": "nome escrito e assinado",
+  "file": "06-momento-nome-escrito-e-assinado",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-07",
+  "kind": "momento",
+  "desc": "pronto pra registrar",
+  "file": "07-momento-pronto-pra-registrar",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-08",
+  "kind": "momento",
+  "desc": "a foto aberta, com o Tirar outra",
+  "file": "08-momento-a-foto-aberta-com-o-tirar-outra",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-09",
+  "kind": "momento",
+  "desc": "registrado",
+  "file": "09-momento-registrado",
+  "uses_map": true,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-13",
+  "kind": "momento",
+  "desc": "câmera do canhoto, 2 de 2, com o primeiro guardado",
+  "file": "13-momento-camera-do-canhoto-2-de-2-com-o-primeiro-guardado",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-10",
+  "kind": "estado",
+  "desc": "entrega parcial",
+  "file": "10-estado-entrega-parcial",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-11",
+  "kind": "estado",
+  "desc": "nenhuma entregue",
+  "file": "11-estado-nenhuma-entregue",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M10-12",
+  "kind": "estado",
+  "desc": "sem rede",
+  "file": "12-estado-sem-rede",
+  "uses_map": false,
+  "tela": "M10",
+  "contra_o_canvas_px": 0
+ }
+]

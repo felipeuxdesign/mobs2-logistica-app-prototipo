@@ -1,0 +1,101 @@
+[
+ {
+  "ref": "M14-00",
+  "kind": "tela",
+  "desc": "os dois grupos",
+  "file": "00-tela-mais-acoes-os-dois-grupos",
+  "uses_map": true,
+  "tela": "M14",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-01",
+  "kind": "tela",
+  "desc": "vazia",
+  "file": "01-tela-ocorrencia-vazia",
+  "uses_map": false,
+  "tela": "M14-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-02",
+  "kind": "momento",
+  "desc": "teclado no relato",
+  "file": "02-momento-teclado-no-relato",
+  "uses_map": false,
+  "tela": "M14-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-03",
+  "kind": "momento",
+  "desc": "câmera do painel",
+  "file": "03-momento-camera-do-painel",
+  "uses_map": false,
+  "tela": "M14-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-10",
+  "kind": "momento",
+  "desc": "a foto da ocorrência pra conferir",
+  "file": "10-momento-a-foto-da-ocorrencia-pra-conferir",
+  "uses_map": false,
+  "tela": "M14-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-04",
+  "kind": "momento",
+  "desc": "pronta",
+  "file": "04-momento-pronta",
+  "uses_map": false,
+  "tela": "M14-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-05",
+  "kind": "momento",
+  "desc": "enviada",
+  "file": "05-momento-enviada",
+  "uses_map": true,
+  "tela": "M14-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-06",
+  "kind": "tela",
+  "desc": "motivo obrigatório",
+  "file": "06-tela-retorno-a-uo-no-meio-do-dia-motivo-obrigatorio",
+  "uses_map": false,
+  "tela": "M14-06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-07",
+  "kind": "momento",
+  "desc": "motivo escolhido",
+  "file": "07-momento-motivo-escolhido",
+  "uses_map": false,
+  "tela": "M14-06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-08",
+  "kind": "momento",
+  "desc": "chegada, sair de novo",
+  "file": "08-momento-chegada-sair-de-novo",
+  "uses_map": true,
+  "tela": "M14-06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M14-09",
+  "kind": "estado",
+  "desc": "justificativa de alerta",
+  "file": "09-estado-justificativa-de-alerta",
+  "uses_map": false,
+  "tela": "M14-01",
+  "contra_o_canvas_px": 0
+ }
+]

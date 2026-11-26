@@ -1,0 +1,101 @@
+[
+ {
+  "ref": "M07-00",
+  "kind": "tela",
+  "desc": "rumo à parada 9",
+  "file": "00-tela-em-deslocamento-rumo-a-parada-9",
+  "uses_map": true,
+  "tela": "M07",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-01",
+  "kind": "momento",
+  "desc": "cheguei longe da parada",
+  "file": "01-momento-cheguei-longe-da-parada",
+  "uses_map": true,
+  "tela": "M07",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-02",
+  "kind": "tela",
+  "desc": "lista de paradas no meio",
+  "file": "02-tela-acompanhamento-lista-de-paradas-no-meio",
+  "uses_map": true,
+  "tela": "M07-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-03",
+  "kind": "momento",
+  "desc": "lista de paradas recolhida",
+  "file": "03-momento-lista-de-paradas-recolhida",
+  "uses_map": true,
+  "tela": "M07-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-04",
+  "kind": "momento",
+  "desc": "lista de paradas aberta",
+  "file": "04-momento-lista-de-paradas-aberta",
+  "uses_map": true,
+  "tela": "M07-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-05",
+  "kind": "momento",
+  "desc": "parada tocada no mapa",
+  "file": "05-momento-parada-tocada-no-mapa",
+  "uses_map": true,
+  "tela": "M07-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-06",
+  "kind": "estado",
+  "desc": "a próxima passa da janela",
+  "file": "06-estado-a-proxima-passa-da-janela",
+  "uses_map": true,
+  "tela": "M07",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-07",
+  "kind": "estado",
+  "desc": "parada 4 fechada pelo embarcado",
+  "file": "07-estado-parada-4-fechada-pelo-embarcado",
+  "uses_map": true,
+  "tela": "M07-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-08",
+  "kind": "estado",
+  "desc": "antes da refeição prevista",
+  "file": "08-estado-antes-da-refeicao-prevista",
+  "uses_map": true,
+  "tela": "M07",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-09",
+  "kind": "estado",
+  "desc": "parado, perto da hora da refeição",
+  "file": "09-estado-parado-perto-da-hora-da-refeicao",
+  "uses_map": true,
+  "tela": "M07",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M07-10",
+  "kind": "estado",
+  "desc": "na parada, depois do Voltar",
+  "file": "10-estado-na-parada-depois-do-voltar",
+  "uses_map": true,
+  "tela": "M07-02",
+  "contra_o_canvas_px": 0
+ }
+]

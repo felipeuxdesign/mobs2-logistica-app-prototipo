@@ -1,0 +1,56 @@
+[
+ {
+  "ref": "M03-00",
+  "kind": "tela",
+  "desc": "preenchida",
+  "file": "00-tela-identificacao-preenchida",
+  "uses_map": false,
+  "tela": "M03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M03-01",
+  "kind": "tela",
+  "desc": "aguardando os 6 dígitos",
+  "file": "01-tela-codigo-aguardando-os-6-digitos",
+  "uses_map": false,
+  "tela": "M03-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M03-02",
+  "kind": "tela",
+  "desc": "pronta pra salvar",
+  "file": "02-tela-nova-senha-pronta-pra-salvar",
+  "uses_map": false,
+  "tela": "M03-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M03-03",
+  "kind": "momento",
+  "desc": "de volta ao login",
+  "file": "03-momento-de-volta-ao-login",
+  "uses_map": false,
+  "tela": "M03-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M03-04",
+  "kind": "estado",
+  "desc": "dados não conferem",
+  "file": "04-estado-dados-nao-conferem",
+  "uses_map": false,
+  "tela": "M03",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M03-05",
+  "kind": "estado",
+  "desc": "código errado",
+  "file": "05-estado-codigo-errado",
+  "uses_map": false,
+  "tela": "M03-01",
+  "contra_o_canvas_px": 0
+ }
+]

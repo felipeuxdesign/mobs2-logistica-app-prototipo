@@ -1,0 +1,146 @@
+[
+ {
+  "ref": "M08-00",
+  "kind": "tela",
+  "desc": "rumo à parada 9",
+  "file": "00-tela-navegacao-no-mapa-rumo-a-parada-9",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-01",
+  "kind": "momento",
+  "desc": "ocioso até a 1ª parada",
+  "file": "01-momento-ocioso-ate-a-1a-parada",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-02",
+  "kind": "momento",
+  "desc": "acima do limite",
+  "file": "02-momento-acima-do-limite",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-03",
+  "kind": "momento",
+  "desc": "chegada na cerca",
+  "file": "03-momento-chegada-na-cerca",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-04",
+  "kind": "momento",
+  "desc": "rumo à UO",
+  "file": "04-momento-rumo-a-uo",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-05",
+  "kind": "tela",
+  "desc": "dentro da A-01",
+  "file": "05-tela-alerta-de-area-dentro-da-a-01",
+  "uses_map": false,
+  "tela": "M08-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-06",
+  "kind": "momento",
+  "desc": "saiu da área",
+  "file": "06-momento-saiu-da-area",
+  "uses_map": false,
+  "tela": "M08-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-15",
+  "kind": "momento",
+  "desc": "chegada na cerca da 1ª parada",
+  "file": "15-momento-chegada-na-cerca-da-1a-parada",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-07",
+  "kind": "estado",
+  "desc": "alerta de área, andando",
+  "file": "07-estado-alerta-de-area-andando",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-08",
+  "kind": "estado",
+  "desc": "sem GPS",
+  "file": "08-estado-sem-gps",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-09",
+  "kind": "estado",
+  "desc": "sem rede",
+  "file": "09-estado-sem-rede",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-10",
+  "kind": "estado",
+  "desc": "fora da janela",
+  "file": "10-estado-fora-da-janela",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-11",
+  "kind": "estado",
+  "desc": "recalculando a rota",
+  "file": "11-estado-recalculando-a-rota",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-12",
+  "kind": "estado",
+  "desc": "via sem limite",
+  "file": "12-estado-via-sem-limite",
+  "uses_map": true,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-13",
+  "kind": "estado",
+  "desc": "alerta de área com o app fechado: o aviso do sistema, na tela bloqueada",
+  "file": "13-estado-alerta-de-area-com-o-app-fechado-o-aviso-do-sistema-na-tela",
+  "uses_map": false,
+  "tela": "M08-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M08-14",
+  "kind": "estado",
+  "desc": "fora da janela com o app fechado: o aviso do sistema, na tela bloqueada",
+  "file": "14-estado-fora-da-janela-com-o-app-fechado-o-aviso-do-sistema-na-tela",
+  "uses_map": false,
+  "tela": "M08",
+  "contra_o_canvas_px": 0
+ }
+]

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+.DS_Store
+.claude/
+06-prototipo/app/testes/resultados/
+*.log
+.entrega/
+.vite/
+__pycache__/
+# as fontes de origem (a spec e o wireframe do PM) ficam no disco, fora do repositório
+_fontes-v1/

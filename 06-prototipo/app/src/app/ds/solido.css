@@ -1,0 +1,46 @@
+/* O material sólido (A12 e A13): a alternativa ao vidro, com o mesmo desenho. Liga com data-material="solido" no aparelho.
+   Só o material muda: o fundo do que flutua fica opaco, na cor do papel; saem a lente (o desfoque, a transparência e o brilho
+   por dentro) e o fio de luz da borda; ficam o fio de 1 por dentro, que separa a peça do fundo, e a sombra do vidro.
+   Medida, raio, margem e sombra continuam as do vidro.css. As regras vêm da peça solido de 05-recursos/quadros/app.css.
+   Quem decide o material é o aparelho, nunca o app (PA-38): o endereço, a chave do palco ou a preferência do sistema.
+   Por que cada linha está ali, pra não sair na limpeza:
+   - a regra da .sh.ch repete o que o vidro.css já dá pra folha presa nas bordas, porque a regra do neutro (.sh) tem o mesmo
+     peso que a do vidro e viria depois dela;
+   - a da .dk.gl.rp e a da .sh .dk.gl desfazem o neutro nas barras que já eram sólidas;
+   - o --glass-fill dos botões dentro das peças (.eta .ib2, .dk .ib2, .sh .ib2, .sh .shh .ib) fica de propósito: em cima do sólido ele
+     já é opaco (a regra 4 da A12). */
+
+/* as duas camadas do vidro saem: a lente e o fio de luz */
+.aparelho[data-material="solido"] .gl::before, .aparelho[data-material="solido"] .mn::before,
+.aparelho[data-material="solido"] .band::before, .aparelho[data-material="solido"] .sh::before,
+.aparelho[data-material="solido"] .toast::before, .aparelho[data-material="solido"] .dlg::before,
+.aparelho[data-material="solido"] .hd .ib::before, .aparelho[data-material="solido"] .cam .ib::before,
+.aparelho[data-material="solido"] .gl::after, .aparelho[data-material="solido"] .mn::after,
+.aparelho[data-material="solido"] .band::after, .aparelho[data-material="solido"] .sh::after,
+.aparelho[data-material="solido"] .toast::after, .aparelho[data-material="solido"] .dlg::after,
+.aparelho[data-material="solido"] .hd .ib::after { content: none; }
+
+/* o neutro: os controles do mapa, o chip, o velocímetro, a barra da navegação, a barra de ação com conteúdo por baixo,
+   a manobra sem instrução, a folha, o toast e o diálogo */
+.aparelho[data-material="solido"] .gl, .aparelho[data-material="solido"] .sh, .aparelho[data-material="solido"] .toast,
+.aparelho[data-material="solido"] .dlg, .aparelho[data-material="solido"] .mn.gl {
+  background: var(--surface); box-shadow: inset 0 0 0 1px var(--glass-rim), var(--glass-shadow);
+}
+/* o círculo do cabeçalho: o mesmo neutro, com a sombra pequena */
+.aparelho[data-material="solido"] .hd .ib { background: var(--surface); box-shadow: inset 0 0 0 1px var(--glass-rim), var(--glass-shadow-sm); }
+
+/* o que tem cor: a manobra no cheio da marca (--primary-fill), o alerta e o velocímetro acima do limite no vermelho cheio
+   (--destructive-fill), com a letra no --nav-fg (C-200), e a atenção no warning-bg */
+.aparelho[data-material="solido"] .mn { background: var(--primary-fill); box-shadow: var(--glass-shadow); }
+.aparelho[data-material="solido"] .band, .aparelho[data-material="solido"] .spd .v.ov { background: var(--destructive-fill); box-shadow: var(--glass-shadow); }
+.aparelho[data-material="solido"] .band.wn { background: var(--warning-bg); box-shadow: inset 0 0 0 1px var(--warning-brd), var(--glass-shadow); }
+
+/* o que já era sólido continua igual: a barra em repouso, a barra dentro da folha e a folha presa nas bordas */
+.aparelho[data-material="solido"] .dk.gl.rp, .aparelho[data-material="solido"] .sh .dk.gl { background: none; box-shadow: none; }
+.aparelho[data-material="solido"] .sh.ch { background: var(--surface); box-shadow: var(--shadow-sheet-map), 0 -1px 0 var(--card-brd); }
+
+/* a borda de rolagem atrás da barra de ação: o mesmo degradê, sem o desfoque */
+.aparelho[data-material="solido"] .bd:has(> .dk.gl:not(.rp))::after { -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* a câmera, escura nos dois temas: o botão vira um círculo opaco na cor do pé da câmera, com o fio branco do vidro dela */
+.aparelho[data-material="solido"] .cam .ib { background: var(--x-camera-pe); box-shadow: inset 0 0 0 1px var(--x-camera-fio); }

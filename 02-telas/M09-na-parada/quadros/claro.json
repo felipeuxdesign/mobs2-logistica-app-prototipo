@@ -1,0 +1,47 @@
+[
+ {
+  "ref": "M09-00",
+  "kind": "tela",
+  "desc": "parada 9, chegou às 11:31",
+  "file": "00-tela-na-parada-parada-9-chegou-as-11-31",
+  "uses_map": false,
+  "tela": "M09",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M09-01",
+  "kind": "momento",
+  "desc": "uma de duas registrada",
+  "file": "01-momento-uma-de-duas-registrada",
+  "uses_map": false,
+  "tela": "M09",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M09-02",
+  "kind": "estado",
+  "desc": "chegou fora da cerca",
+  "file": "02-estado-chegou-fora-da-cerca",
+  "uses_map": false,
+  "tela": "M09",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M09-03",
+  "kind": "estado",
+  "desc": "chegou fora da janela",
+  "file": "03-estado-chegou-fora-da-janela",
+  "uses_map": false,
+  "tela": "M09",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M09-04",
+  "kind": "estado",
+  "desc": "parada fechada pelo embarcado",
+  "file": "04-estado-parada-fechada-pelo-embarcado",
+  "uses_map": false,
+  "tela": "M09",
+  "contra_o_canvas_px": 0
+ }
+]

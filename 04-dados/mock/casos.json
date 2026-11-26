@@ -1,0 +1,1308 @@
+{
+ "_sobre": "Os casos que produzem os estados e as jornadas fora do dia da R-014 (primeiro acesso, recuperação, trocas, ocorrência, retorno no meio do dia, encerramento travado, coleta pelo embarcado, a entrega parcial, nenhuma marcada, a parada inteira não entregue e a refeição prevista), com o mesmo herói. Cada caso diz as referências que ele produz, como se chega em cada uma e o dado que muda. O resto das referências é o próprio dia da R-014 (dia), com o dado de mock/web e de mock/app.json. No protótipo, o palco abre cada estado parado; o caminho feliz nunca passa por um caso tocando num item (06-prototipo/palco.md).",
+ "casos": [
+  {
+   "id": "credencial-invalida",
+   "referencias": [
+    "M01-03"
+   ],
+   "descricao": [
+    "M01-03 (estado, usuário ou senha não conferem): credencial errada; a tela não diz qual dos dois"
+   ],
+   "dado": []
+  },
+  {
+   "id": "codigo-nao-encontrado",
+   "referencias": [
+    "M01-04"
+   ],
+   "descricao": [
+    "M01-04 (estado, código da empresa não encontrado): aparelho sem código gravado e código digitado errado"
+   ],
+   "dado": [
+    "LOGMINAS-1"
+   ]
+  },
+  {
+   "id": "login-sem-rede",
+   "referencias": [
+    "M01-05"
+   ],
+   "descricao": [
+    "M01-05 (estado, sem rede): o login confere a senha no servidor; depois dele, o app trabalha sem rede"
+   ],
+   "dado": []
+  },
+  {
+   "id": "sem-telefone-no-cadastro",
+   "referencias": [
+    "M02-09"
+   ],
+   "descricao": [
+    "M02-09 (estado, cadastro sem telefone): o funcionário não tem telefone no cadastro do sistema"
+   ],
+   "dado": []
+  },
+  {
+   "id": "codigo-errado",
+   "referencias": [
+    "M02-10",
+    "M03-05"
+   ],
+   "descricao": [
+    "M02-10 (estado, código errado): o código não confere; restam 2 tentativas",
+    "M03-05 (estado, código errado): o código não confere"
+   ],
+   "dado": [
+    "461072"
+   ]
+  },
+  {
+   "id": "codigo-tres-tentativas",
+   "referencias": [
+    "M02-11"
+   ],
+   "descricao": [
+    "M02-11 (estado, três tentativas sem sucesso): o terceiro código errado trava; quem redefine é o gestor"
+   ],
+   "dado": []
+  },
+  {
+   "id": "senhas-diferentes",
+   "referencias": [
+    "M02-12"
+   ],
+   "descricao": [
+    "M02-12 (estado, as duas não conferem): a repetição é diferente"
+   ],
+   "dado": []
+  },
+  {
+   "id": "recuperar-dados-nao-conferem",
+   "referencias": [
+    "M03-04"
+   ],
+   "descricao": [
+    "M03-04 (estado, dados não conferem): um dos três não bate; a tela não diz qual"
+   ],
+   "dado": []
+  },
+  {
+   "id": "rede-caiu",
+   "referencias": [
+    "M04-06",
+    "M08-09",
+    "M12-04"
+   ],
+   "descricao": [
+    "M04-06 (estado, sem rede, 2 na fila): a rede caiu às 12:05 com a entrega da parada 10 no aparelho",
+    "M08-09 (estado, sem rede): sem internet a navegação segue com o mapa e a rota salvos; o cartão sem rede fica no lugar do alerta, com o que está no aparelho",
+    "M12-04 (estado, sem rede, a fila no aparelho): a rede caiu na parada 10: a volta abre com a faixa da fila, que leva à fila (M17); com a rede de volta, ela some (M12-00)"
+   ],
+   "dado": [
+    "12:05 a 12:20",
+    "a entrega da parada 10 (12:06) e a saída (12:09) no aparelho; a rede volta às 12:20"
+   ]
+  },
+  {
+   "id": "agenda-carregando",
+   "referencias": [
+    "M04-08"
+   ],
+   "descricao": [
+    "M04-08 (estado, carregando): abrindo o app com a rede lenta"
+   ],
+   "dado": []
+  },
+  {
+   "id": "viagem-ja-assumida",
+   "referencias": [
+    "M04-09"
+   ],
+   "descricao": [
+    "M04-09 (estado, viagem já assumida): outro motorista já está com a viagem: um motorista ativo por rota"
+   ],
+   "dado": [
+    "20486 - Marcos Leal desde 06:20"
+   ]
+  },
+  {
+   "id": "agenda-tres-rotas",
+   "referencias": [
+    "M04-10"
+   ],
+   "descricao": [
+    "M04-10 (estado, três rotas no dia): a escala do dia tem mais de uma rota pro motorista: na ordem do dia, a próxima inteira"
+   ],
+   "dado": [
+    "R-016 feita às 08:31, R-017 às 08:50 e R-018 às 11:40, no V-014 com o 30112"
+   ]
+  },
+  {
+   "id": "agenda-cinco-rotas",
+   "referencias": [
+    "M04-11",
+    "M04-12"
+   ],
+   "descricao": [
+    "M04-11 (estado, cinco rotas, nenhuma iniciada): a escala do dia tem cinco rotas pro motorista e nenhuma começou: a primeira inteira, as outras esperando a anterior",
+    "M04-12 (estado, cinco rotas, o fim da lista): rolar a M04-11 até o fim"
+   ],
+   "dado": [
+    "R-041 a R-045, 06:00 a 13:10, no V-014 com o 30112",
+    "a lista rolada até o fim, a R-042 a R-045, cada uma depois da anterior"
+   ]
+  },
+  {
+   "id": "agenda-com-filtro",
+   "referencias": [
+    "M04-13"
+   ],
+   "descricao": [
+    "M04-13 (estado, cinco rotas, com o filtro): a escala do dia tem 4 rotas ou mais em mais de uma situação: o filtro por situação aparece em cima da lista (C-92)"
+   ],
+   "dado": [
+    "as cinco rotas da M04-11 às 09:40, a R-041 e a R-042 feitas, a R-043 em andamento, a R-044 e a R-045 esperando"
+   ]
+  },
+  {
+   "id": "agenda-reprogramada",
+   "referencias": [
+    "M04-14"
+   ],
+   "descricao": [
+    "M04-14 (estado, reprogramada): a torre muda a rota depois de publicada: o cartão diz o que mudou e quem mudou, antes de a pessoa sair"
+   ],
+   "dado": [
+    "a escala de 18/09 publicada; às 05:41, o V-014 vai pra revisão e a R-014 sai no V-019 (programacao.json)"
+   ]
+  },
+  {
+   "id": "rota-cancelada",
+   "referencias": [
+    "M04-15"
+   ],
+   "descricao": [
+    "M04-15 (estado, rota cancelada): a torre cancela a viagem antes de ela sair: a rota fica na agenda, cancelada, sem a ação e sem o motivo"
+   ],
+   "dado": [
+    "a R-031 de 20433 - Douglas Pinto, cancelada por Thacyo Lima às 11:20 (viagens.json, T08-05 a T08-07); o app recebe sem o motivo"
+   ]
+  },
+  {
+   "id": "sem-localizacao",
+   "referencias": [
+    "M04-16"
+   ],
+   "descricao": [
+    "M04-16 (estado, sem a localização): o celular negou a localização ao app: a rota não começa, e a barra leva aos ajustes"
+   ],
+   "dado": [
+    "a permissão de localização negada no celular"
+   ]
+  },
+  {
+   "id": "agenda-erro",
+   "referencias": [
+    "M04-17"
+   ],
+   "descricao": [
+    "M04-17 (estado, a agenda não carrega): o sistema não responde ao abrir: a agenda diz o que houve e deixa tentar de novo"
+   ],
+   "dado": [
+    "o sistema não respondeu"
+   ]
+  },
+  {
+   "id": "outro-veiculo",
+   "referencias": [
+    "M05-03",
+    "M05-04"
+   ],
+   "descricao": [
+    "M05-03 (momento, outro veículo): tocar em outro veículo: o previsto deixa de valer pra esta viagem e o hodômetro é o do escolhido",
+    "M05-04 (momento, teclado no hodômetro): tocar no campo do hodômetro: o teclado numérico do iPhone sobe e a barra de ação sobe com ele, com o campo em foco à vista"
+   ],
+   "dado": [
+    "o V-017 no lugar do V-014",
+    "o V-017 escolhido, ainda sem hodômetro no sistema"
+   ]
+  },
+  {
+   "id": "hodometro-fora",
+   "referencias": [
+    "M05-08",
+    "M05-09"
+   ],
+   "descricao": [
+    "M05-08 (estado, hodômetro fora da conta): mais de 50 km de diferença do último registro pede justificativa",
+    "M05-09 (estado, teclado na justificativa): tocar no campo da justificativa: o teclado do iPhone sobe e a barra de ação sobe com ele"
+   ],
+   "dado": [
+    "184.175 contra 184.075",
+    "os mesmos 184.175 contra 184.075"
+   ]
+  },
+  {
+   "id": "v017-em-viagem",
+   "referencias": [
+    "M05-10"
+   ],
+   "descricao": [
+    "M05-10 (estado, veículo em outra viagem): veículo ocupado aparece, mas não é selecionável"
+   ],
+   "dado": [
+    "com 20486 - Marcos Leal"
+   ]
+  },
+  {
+   "id": "encerrar-offline",
+   "referencias": [
+    "M04-19",
+    "M13-06"
+   ],
+   "descricao": [
+    "M04-19 (estado, registros no aparelho): sem rede, com registro na fila: o Sair espera a fila subir, porque nada se perde sem rede",
+    "M13-06 (estado, com fila pendente): encerrar sem rede: o resumo fecha no aparelho e diz o que ainda não subiu"
+   ],
+   "dado": [
+    "a rota encerrada sem rede, com 2 registros no aparelho",
+    "2 registros no aparelho"
+   ]
+  },
+  {
+   "id": "saida-sem-gps",
+   "referencias": [
+    "M06-04"
+   ],
+   "descricao": [
+    "M06-04 (estado, sem GPS): sem sinal de GPS a saída não registra sozinha: existe a saída manual, que sobe marcada"
+   ],
+   "dado": []
+  },
+  {
+   "id": "nav-sem-gps",
+   "referencias": [
+    "M08-08"
+   ],
+   "descricao": [
+    "M08-08 (estado, sem GPS): o sinal do GPS cai: o mapa fica na última posição e a chegada pela cerca espera o sinal"
+   ],
+   "dado": [
+    "última posição às 11:23"
+   ]
+  },
+  {
+   "id": "volta-fora-da-janela",
+   "referencias": [
+    "M08-10",
+    "M12-06",
+    "M08-14"
+   ],
+   "descricao": [
+    "M08-10 (estado, fora da janela): a volta passa da janela da rota: a faixa entra na navegação, como a de área, sem tomar a tela, e a torre recebe o mesmo alerta",
+    "M12-06 (estado, chegada fora da janela): a chegada na cerca da UO passa da janela da rota: o cartão diz por quanto, e o alerta fecha com a duração",
+    "M08-14 (estado, fora da janela com o app fechado: o aviso do sistema, na tela bloqueada): a volta passa da janela da rota com o app fechado: o aviso do sistema aparece na tela bloqueada e na central de notificações; quem desenha o aviso é o celular (A11), e ele some da central quando o alerta fecha. É cenário: o protótipo não monta"
+   ],
+   "dado": [
+    "trânsito na volta; a janela da R-014 fecha às 12:40, com 10 min de tolerância (parametros.json); às 12:53, a 4,0 km do CD Barreiro",
+    "chegada às 13:01; a janela da R-014 fecha às 12:40, com 10 min de tolerância (parametros.json)",
+    "fora da janela desde 12:50: a janela da R-014 fecha às 12:40, com 10 min de tolerância (parametros.json)"
+   ]
+  },
+  {
+   "id": "desvio-de-rota",
+   "referencias": [
+    "M08-11"
+   ],
+   "descricao": [
+    "M08-11 (estado, recalculando a rota): o veículo sai do caminho: a manobra dá lugar ao Recalculando, e a chegada volta com o caminho novo"
+   ],
+   "dado": [
+    "o desvio das 08:55 entre a 5 e a 6 (alertas.json, mais de 1,5 km do previsto); 08:54, saindo do caminho"
+   ]
+  },
+  {
+   "id": "via-sem-limite",
+   "referencias": [
+    "M08-12"
+   ],
+   "descricao": [
+    "M08-12 (estado, via sem limite): a via não tem limite conhecido: o velocímetro fica sozinho, sem a placa e sem o vermelho de acima do limite"
+   ],
+   "dado": [
+    "o serviço de limite não tem a R. Piauí (spec); 11:48, rumo à parada 10"
+   ]
+  },
+  {
+   "id": "chegada-fora-da-cerca",
+   "referencias": [
+    "M09-02"
+   ],
+   "descricao": [
+    "M09-02 (estado, chegada fora da cerca): a chegada foi registrada pelo Cheguei, longe da cerca: a parada mostra e a torre recebe como exceção"
+   ],
+   "dado": [
+    "600 m, às 11:26"
+   ]
+  },
+  {
+   "id": "motivo-sem-foto",
+   "referencias": [
+    "M11-08"
+   ],
+   "descricao": [
+    "M11-08 (estado, motivo sem foto): escolher um motivo que não pede foto: a evidência diz isso, e o registro libera na hora"
+   ],
+   "dado": [
+    "a parada 10 passou da janela (M09-03) e o cliente recusa: Janela de entrega estourada, sem foto (parametros.json)"
+   ]
+  },
+  {
+   "id": "pausa-fora-da-janela",
+   "referencias": [
+    "M16-05"
+   ],
+   "descricao": [
+    "M16-05 (estado, fora da janela): a pausa passa da tolerância: o tempo fica vermelho, e o alerta chega na torre e no app ao mesmo tempo"
+   ],
+   "dado": [
+    "prevista até 11:15, tolerância até 11:25 (parametros.json); 11:31, ainda em pausa"
+   ]
+  },
+  {
+   "id": "chegada-sem-gps",
+   "referencias": [
+    "M12-05"
+   ],
+   "descricao": [
+    "M12-05 (estado, sem GPS): sem sinal de GPS a chegada não registra sozinha: existe a chegada manual, que sobe marcada"
+   ],
+   "dado": [
+    "último sinal às 12:40"
+   ]
+  },
+  {
+   "id": "nada-a-devolver",
+   "referencias": [
+    "M12-07"
+   ],
+   "descricao": [
+    "M12-07 (estado, nada a devolver): o dia sem não-entrega: a devolução diz que não tem carga, e o encerramento libera direto"
+   ],
+   "dado": [
+    "as 18 entregas feitas, nenhuma carga volta pra UO"
+   ]
+  },
+  {
+   "id": "encerrar-travado",
+   "referencias": [
+    "M13-05"
+   ],
+   "descricao": [
+    "M13-05 (estado, travado): falta condição: o botão diz quantas e a lista diz quais; voltar às entregas segue aberto"
+   ],
+   "dado": [
+    "a parada 10 sem desfecho e a carga ainda não conferida"
+   ]
+  },
+  {
+   "id": "fila-falhou",
+   "referencias": [
+    "M17-03"
+   ],
+   "descricao": [
+    "M17-03 (estado, um item falhou): um envio falha: o item fica no aparelho, o app tenta de novo sozinho e dá pra tentar agora"
+   ],
+   "dado": [
+    "a foto do canhoto da parada 10"
+   ]
+  },
+  {
+   "id": "ocorrencia-veiculo",
+   "referencias": [
+    "M14-01",
+    "M14-04",
+    "M14-05",
+    "M14-03",
+    "M14-10",
+    "M14-02"
+   ],
+   "descricao": [
+    "M14-01 (tela, vazia): Registrar ocorrência, no Mais ações",
+    "M14-04 (momento, pronta): a foto e o relato feitos",
+    "M14-05 (momento, enviada): Registrar a ocorrência: volta pra rota e a torre recebe com a foto e a posição",
+    "M14-03 (momento, câmera do painel): Fotografar, na M14-01: a câmera abre com o guia, no molde da M10-01; o disparo leva à conferência (M14-10)",
+    "M14-10 (momento, a foto da ocorrência pra conferir): disparar, na câmera do painel (M14-03): a foto para na tela pra conferir, com Foto da ocorrência · R-014 no título e a pergunta O problema no veículo aparece?; o topo leva o véu da câmera, e a pinça e o toque duplo aproximam; Usar a foto volta pra ocorrência com a foto feita (M14-04), e Tirar outra reabre a câmera (C-201)",
+    "M14-02 (momento, teclado no relato): tocar no campo do relato: o teclado do iPhone sobe e a barra de ação sobe com ele"
+   ],
+   "dado": [
+    "o tipo vem de Parâmetros, grupo ocorrência (parametros.json)",
+    "a luz do freio acesa no painel do V-014",
+    "o tipo Problema no veículo, ainda sem a foto e sem o relato",
+    "a foto da luz do freio acesa no painel do V-014, às 09:46"
+   ]
+  },
+  {
+   "id": "troca-veiculo",
+   "referencias": [
+    "M15-00",
+    "M15-01",
+    "M15-02"
+   ],
+   "descricao": [
+    "M15-00 (tela, motivo e destino): Trocar veículo, no Mais ações",
+    "M15-01 (momento, pronta): o motivo, o veículo e o hodômetro",
+    "M15-02 (momento, registrada): Trocar: vale na hora, sem aprovação, e a rota segue no veículo novo"
+   ],
+   "dado": [
+    "depois da pausa; VUC 3/4 livres no CD Barreiro (base.json)",
+    "no Log da web, com hora, posição e os dois veículos"
+   ]
+  },
+  {
+   "id": "troca-auxiliar",
+   "referencias": [
+    "M15-03",
+    "M15-08",
+    "M15-04"
+   ],
+   "descricao": [
+    "M15-03 (tela, quem sai e quem entra): Trocar auxiliar, no Mais ações",
+    "M15-08 (estado, seguir sem auxiliar): ninguém entra: a viagem segue com o motorista sozinho",
+    "M15-04 (momento, registrada): Trocar: vale na hora, sem aprovação, e a rota segue com a equipe nova"
+   ],
+   "dado": [
+    "os auxiliares do CD Barreiro e onde estão em 17/09 (programacao.json)",
+    "no Log da web, com hora, posição e os dois auxiliares"
+   ]
+  },
+  {
+   "id": "troca-motorista",
+   "referencias": [
+    "M15-05",
+    "M15-09",
+    "M15-07",
+    "M15-06"
+   ],
+   "descricao": [
+    "M15-05 (tela, quem assume): Trocar motorista, no Mais ações: quem assume entra com a credencial dele",
+    "M15-09 (estado, senha não confere): a credencial de quem assume não confere: nada muda na viagem; o aviso não diz qual dos dois, como no login",
+    "M15-07 (momento, assumida): Assumir a viagem: o app fica com quem assumiu, na parada em que estava",
+    "M15-06 (momento, teclado na senha): tocar no campo da senha de quem assume: o teclado do iPhone sobe, sem emoji e sem microfone, e a barra de ação sobe com ele"
+   ],
+   "dado": [
+    "20461 - Josué Martins assume depois da parada 9",
+    "no Log da web, com hora, posição e os dois usuários",
+    "o usuário josue.martins, com a senha escondida"
+   ]
+  },
+  {
+   "id": "retorno-meio-do-dia",
+   "referencias": [
+    "M14-07",
+    "M14-08"
+   ],
+   "descricao": [
+    "M14-07 (momento, motivo escolhido): o motivo escolhido libera a volta; a navegação abre a perna até a portaria",
+    "M14-08 (momento, chegada, sair de novo): a cerca da portaria registra a chegada; dali, sair de novo pra próxima parada sem encerrar"
+   ],
+   "dado": [
+    "reabastecimento",
+    "cada ida e volta gera um par de cruzamentos e um trecho de km ocioso"
+   ]
+  },
+  {
+   "id": "coleta-pelo-embarcado",
+   "referencias": [
+    "M04-20",
+    "M07-07",
+    "M09-04"
+   ],
+   "descricao": [
+    "M04-20 (estado, rota com coleta pelo embarcado): a rota foi publicada com coleta pelo embarcado: a faixa no cartão diz que a parada fecha sozinha pela cerca do ponto, com 3 minutos de permanência, e que o app segue valendo pra canhoto e foto; o selo fica junto de quem publicou a escala",
+    "M07-07 (estado, parada 4 fechada pelo embarcado): uma parada fechou pelo embarcado: a marca fica ao lado do desfecho na lista, pro motorista não procurar o que já está resolvido",
+    "M09-04 (estado, parada fechada pelo embarcado): a parada fechou pelo embarcado: a tela diz a hora em que fechou e que ficou sem evidência; a barra troca o Registrar entrega por Ver o registro, que abre a parada no acompanhamento (M07-02), e Registrar mesmo assim"
+   ],
+   "dado": [
+    "a R-014 de 17/09 com o selo coleta pelo embarcado (VL6)",
+    "a parada 4, Padaria Pão de Minas: 3 de 3 entregues pelo embarcado, às 08:31",
+    "a parada 9, Drogaria Centro Sul: chegou às 11:31 e fechou pelo embarcado às 11:34; PED-88228 e PED-88229 entregues, sem evidência"
+   ]
+  },
+  {
+   "id": "antes-da-refeicao",
+   "referencias": [
+    "M07-08"
+   ],
+   "descricao": [
+    "M07-08 (estado, antes da refeição prevista): a pausa prevista cai antes da chegada: o chip de distância e tempo conta só o veículo andando, entra o chip da refeição, com a xícara, e a hora da chegada já conta com ela (C-146)"
+   ],
+   "dado": [
+    "às 10:41, saindo da parada 8, rumo à 9: 1,9 km · 20 min, chega 11:31; a refeição prevista das 10:45 às 11:15 (rotas.json); os 20 min são a previsão de 10:41 a 11:31 (50 min) menos os 30 da refeição"
+   ]
+  },
+  {
+   "id": "parado-perto-da-refeicao",
+   "referencias": [
+    "M07-09"
+   ],
+   "descricao": [
+    "M07-09 (estado, parado, perto da hora da refeição): com o veículo parado, de 10 min antes da pausa prevista até o fim da janela dela, o cartão troca o chip pela faixa da refeição, com o Iniciar pausa, que abre a pausa já em Refeição, correndo (M16-01); andando, a faixa não aparece (C-147)"
+   ],
+   "dado": [
+    "às 10:44, parado na parada 8, antes da refeição prevista das 10:45 às 11:15 (30 min)"
+   ]
+  },
+  {
+   "id": "entrega-parcial",
+   "referencias": [
+    "M10-10"
+   ],
+   "descricao": [
+    "M10-10 (estado, entrega parcial): uma entrega desmarcada: o aviso diz que ela vai pra não-entrega, e o botão registra a outra e abre a não-entrega do pedido que ficou de fora (M11-00); fechar a não-entrega no meio volta pra parada, com o pedido ainda a fazer (M09-01)"
+   ],
+   "dado": [
+    "parada 9: PED-88229 desmarcado; o canhoto do PED-88228 às 11:34 e a assinatura de Carla Nunes às 11:35"
+   ]
+  },
+  {
+   "id": "nenhuma-marcada",
+   "referencias": [
+    "M10-11"
+   ],
+   "descricao": [
+    "M10-11 (estado, nenhuma entregue): todas desmarcadas: o aviso diz que as duas vão pra não-entrega, sem canhoto e sem assinatura, as seções do comprovante saem da tela, e o botão abre a não-entrega das duas (M11-09); com um pedido só, Abrir a não-entrega"
+   ],
+   "dado": [
+    "parada 9: PED-88228 e PED-88229 desmarcados, às 11:33"
+   ]
+  },
+  {
+   "id": "parada-inteira-nao-entregue",
+   "referencias": [
+    "M11-09",
+    "M11-10",
+    "M11-11"
+   ],
+   "descricao": [
+    "M11-09 (estado, parada inteira: os pedidos e os motivos): Não foi possível entregar, na parada com mais de um pedido por fazer (ou Abrir a não-entrega das 2, na M10-11): os pedidos marcados em cima dos motivos; o desmarcado sai deste registro e segue a fazer (C-144)",
+    "M11-10 (estado, parada inteira: pronto pra registrar): escolhido o motivo, os pedidos recolhem numa linha, com o Trocar os pedidos; um motivo, um jogo de fotos e uma observação valem pra todos, e o botão conta",
+    "M11-11 (estado, parada inteira: registrada): Registrar 2 não-entregas: cada pedido recebe o seu registro, com a mesma evidência e a mesma hora, e o app volta pra rota com o toast; os pedidos voltam com o motorista pra UO"
+   ],
+   "dado": [
+    "a parada 9, Drogaria Centro Sul, às 11:33: PED-88228 e PED-88229 não entregues",
+    "Estabelecimento fechado, que pede as duas fotos (parametros.json); a situação e a fachada às 11:33, com 1,4 MB e 1,1 MB; a observação \"Portas fechadas, sem aviso na fachada.\"",
+    "registrada às 11:33: 14 de 18 entregas, 9 de 10 paradas, rumo à 10 (1,9 km · 24 min, chega 12:02)"
+   ],
+   "valores": {
+    "parada": 9,
+    "pedidos": [
+     "PED-88228",
+     "PED-88229"
+    ],
+    "motivo_id": "estabelecimento-fechado",
+    "hora": "11:33",
+    "fotos": {
+     "situacao": {
+      "hora": "11:33",
+      "mb": 1.4
+     },
+     "fachada": {
+      "hora": "11:33",
+      "mb": 1.1
+     }
+    },
+    "observacao": "Portas fechadas, sem aviso na fachada."
+   }
+  }
+ ],
+ "dia": [
+  {
+   "referencia": "M01-00",
+   "tipo": "tela",
+   "o_que_mostra": "código gravado, usuário lembrado",
+   "como_se_chega": "abrir o app; a sessão dura 30 dias no aparelho (T04 · Identidade e acesso)",
+   "dado": "empresa LOGMINAS-01 (base.json) gravada no aparelho; usuário anderson.ribeiro (wireframe do PM)"
+  },
+  {
+   "referencia": "M01-01",
+   "tipo": "momento",
+   "o_que_mostra": "teclado na senha, o ícone e o nome encolhem",
+   "como_se_chega": "tocar no campo da senha: o teclado do iPhone sobe, o ícone e o nome encolhem e ficam lado a lado no topo, e os três campos e o Entrar ficam acima dele; fechado o teclado, voltam ao centro",
+   "dado": "o mesmo da M01-00"
+  },
+  {
+   "referencia": "M01-02",
+   "tipo": "momento",
+   "o_que_mostra": "entrando",
+   "como_se_chega": "senha digitada e Entrar",
+   "dado": "login às 06:31, a hora do Ao vivo (logado desde 06:31)"
+  },
+  {
+   "referencia": "M01-06",
+   "tipo": "estado",
+   "o_que_mostra": "antes de abrir o app: o ícone e o nome na tela de início, que é do iPhone (A11)",
+   "como_se_chega": "antes de abrir o app: a tela de início é do iPhone, e o ícone e o nome são os do app (A11). É cenário: o protótipo não monta",
+   "dado": "o ícone do app e o nome Logistics (A11)"
+  },
+  {
+   "referencia": "M02-00",
+   "tipo": "tela",
+   "o_que_mostra": "o telefone do cadastro",
+   "como_se_chega": "Entrar com a senha provisória: o primeiro acesso começa sozinho",
+   "dado": "telefone do 20418 com final 4408 (wireframe do PM)"
+  },
+  {
+   "referencia": "M02-01",
+   "tipo": "momento",
+   "o_que_mostra": "enviando o código",
+   "como_se_chega": "Enviar o código",
+   "dado": "mesmo telefone"
+  },
+  {
+   "referencia": "M02-02",
+   "tipo": "tela",
+   "o_que_mostra": "aguardando os 6 dígitos",
+   "como_se_chega": "Enviar o código, na M02",
+   "dado": "SMS pro final 4408; reenvio só depois de 30 s"
+  },
+  {
+   "referencia": "M02-03",
+   "tipo": "momento",
+   "o_que_mostra": "três digitados",
+   "como_se_chega": "tocando no teclado",
+   "dado": "código 461027"
+  },
+  {
+   "referencia": "M02-04",
+   "tipo": "momento",
+   "o_que_mostra": "conferindo",
+   "como_se_chega": "o sexto dígito confere sozinho",
+   "dado": "código 461027"
+  },
+  {
+   "referencia": "M02-05",
+   "tipo": "momento",
+   "o_que_mostra": "reenviar liberado",
+   "como_se_chega": "passaram 30 s sem o código",
+   "dado": "mesmo SMS"
+  },
+  {
+   "referencia": "M02-06",
+   "tipo": "tela",
+   "o_que_mostra": "senha vazia",
+   "como_se_chega": "código conferido na M02-02",
+   "dado": "as cinco regras da política do M2"
+  },
+  {
+   "referencia": "M02-07",
+   "tipo": "momento",
+   "o_que_mostra": "3 de 5 regras",
+   "como_se_chega": "digitando",
+   "dado": "senha com 6 caracteres: maiúscula, minúscula e número"
+  },
+  {
+   "referencia": "M02-08",
+   "tipo": "momento",
+   "o_que_mostra": "pronta pra salvar",
+   "como_se_chega": "as cinco regras e as duas iguais",
+   "dado": "senha válida, repetida igual"
+  },
+  {
+   "referencia": "M03-00",
+   "tipo": "tela",
+   "o_que_mostra": "preenchida",
+   "como_se_chega": "Esqueci minha senha, na M01",
+   "dado": "LOGMINAS-01 · anderson.ribeiro · telefone com final 4408"
+  },
+  {
+   "referencia": "M03-01",
+   "tipo": "tela",
+   "o_que_mostra": "aguardando os 6 dígitos",
+   "como_se_chega": "Continuar, na M03",
+   "dado": "a mesma peça da M02-02, outro passo"
+  },
+  {
+   "referencia": "M03-02",
+   "tipo": "tela",
+   "o_que_mostra": "pronta pra salvar",
+   "como_se_chega": "código conferido na M03-01",
+   "dado": "as cinco regras; depois de salvar, login de novo"
+  },
+  {
+   "referencia": "M03-03",
+   "tipo": "momento",
+   "o_que_mostra": "de volta ao login",
+   "como_se_chega": "Salvar a nova senha: a recuperação não entra direto, pede login novo",
+   "dado": "toast da senha alterada"
+  },
+  {
+   "referencia": "M04-00",
+   "tipo": "tela",
+   "o_que_mostra": "06:32, a R-014 não iniciada",
+   "como_se_chega": "login",
+   "dado": "escala de 17/09 publicada (programacao.json): R-014 no V-014 com o 30112, 06:00 a 12:40"
+  },
+  {
+   "referencia": "M04-01",
+   "tipo": "momento",
+   "o_que_mostra": "11:21, em andamento",
+   "como_se_chega": "voltar pra casa do app no meio da rota",
+   "dado": "viagem às 11:20: 14 de 18 entregas, 1 não entregue"
+  },
+  {
+   "referencia": "M04-02",
+   "tipo": "momento",
+   "o_que_mostra": "12:51, concluída",
+   "como_se_chega": "depois do encerramento",
+   "dado": "encerrada às 12:50 com 17 de 18"
+  },
+  {
+   "referencia": "M04-03",
+   "tipo": "tela",
+   "o_que_mostra": "12:51, a rota concluída",
+   "como_se_chega": "o avatar, na agenda (M04): a folha sobe com véu",
+   "dado": "login às 06:31 (aovivo.json); pausa de 10:42 a 11:20 (viagens.json); jornada máxima de 8h na linha VUC 3/4 · 2022 · urbana (parametros.json); sessão de 30 dias no aparelho (T04 · Identidade e acesso)"
+  },
+  {
+   "referencia": "M04-04",
+   "tipo": "momento",
+   "o_que_mostra": "Escuro escolhido",
+   "como_se_chega": "tocar em Escuro: o app troca de tema na hora, com a folha aberta, e fica assim neste aparelho até mudar de novo",
+   "dado": "a escolha é do aparelho; no Automático, o app segue o tema do celular"
+  },
+  {
+   "referencia": "M04-05",
+   "tipo": "momento",
+   "o_que_mostra": "sair, confirmar",
+   "como_se_chega": "Sair: pede confirmação; depois, o login com o código e o usuário gravados (M01-00)",
+   "dado": "empresa LOGMINAS-01 e usuário anderson.ribeiro gravados no aparelho (base.json)"
+  },
+  {
+   "referencia": "M04-07",
+   "tipo": "estado",
+   "o_que_mostra": "sem rota hoje",
+   "como_se_chega": "nenhuma escala publicada pro motorista no dia",
+   "dado": "programação de 21/09 ainda não gerada (programacao.json)"
+  },
+  {
+   "referencia": "M04-18",
+   "tipo": "estado",
+   "o_que_mostra": "rota em andamento",
+   "como_se_chega": "com a rota aberta ninguém sai: o Sair trava e diz como (encerrar, ou o Trocar motorista, M15-05)",
+   "dado": "viagem às 11:20: R-014 em andamento, 14 de 18 entregas"
+  },
+  {
+   "referencia": "M05-00",
+   "tipo": "tela",
+   "o_que_mostra": "o traçado inteiro",
+   "como_se_chega": "Iniciar a pré-rota, na M04",
+   "dado": "R-014 (rotas.json): 10 locais, 142,0 km calculado, 06:00 a 12:40, pausa 10:45 a 11:15"
+  },
+  {
+   "referencia": "M05-01",
+   "tipo": "momento",
+   "o_que_mostra": "as 10 paradas abertas",
+   "como_se_chega": "Ver as 10 paradas",
+   "dado": "locais da R-014 com horário previsto e janela (rotas.json)"
+  },
+  {
+   "referencia": "M05-02",
+   "tipo": "tela",
+   "o_que_mostra": "o previsto marcado",
+   "como_se_chega": "Escolher o veículo, na M05",
+   "dado": "escala: V-014; os VUC 3/4 do CD Barreiro (base.json); hodômetro do último registro"
+  },
+  {
+   "referencia": "M05-05",
+   "tipo": "tela",
+   "o_que_mostra": "o auxiliar da escala",
+   "como_se_chega": "Confirmar o veículo, na M05-02",
+   "dado": "escala: 30112 - Tiago Silva; quem está em outra viagem no horário aparece travado"
+  },
+  {
+   "referencia": "M05-06",
+   "tipo": "momento",
+   "o_que_mostra": "dois auxiliares",
+   "como_se_chega": "marcar mais um (seleção múltipla, caixa no fim)",
+   "dado": "Tiago Silva e Bruno Costa"
+  },
+  {
+   "referencia": "M05-07",
+   "tipo": "momento",
+   "o_que_mostra": "sem auxiliar",
+   "como_se_chega": "desmarcar o da escala",
+   "dado": "rota sem auxiliar, como a escala permite"
+  },
+  {
+   "referencia": "M06-00",
+   "tipo": "tela",
+   "o_que_mostra": "checklist 0 de 2",
+   "como_se_chega": "Confirmar a equipe, na M05-05",
+   "dado": "V-014 no pátio do CD Barreiro, dentro da cerca da portaria; os dois itens do checklist"
+  },
+  {
+   "referencia": "M06-01",
+   "tipo": "momento",
+   "o_que_mostra": "checklist 2 de 2",
+   "como_se_chega": "os dois itens marcados",
+   "dado": "carga conferida e documentos do veículo"
+  },
+  {
+   "referencia": "M06-02",
+   "tipo": "momento",
+   "o_que_mostra": "saindo do pátio",
+   "como_se_chega": "Iniciar o deslocamento: a navegação abre; a saída ainda não registrou",
+   "dado": "V-014 andando devagar dentro da cerca, rumo à portaria"
+  },
+  {
+   "referencia": "M06-03",
+   "tipo": "momento",
+   "o_que_mostra": "saída registrada",
+   "como_se_chega": "o veículo cruzou a cerca da portaria",
+   "dado": "saida_uo às 06:42, cerca da portaria do CD Barreiro (viagens.json)"
+  },
+  {
+   "referencia": "M07-00",
+   "tipo": "tela",
+   "o_que_mostra": "rumo à parada 9",
+   "como_se_chega": "Retomar as entregas às 11:20; é pra cá que o app volta depois de cada parada",
+   "dado": "V-014 às 11:21 (aovivo.json): 14 de 18, próxima a 9, chegada estimada 11:31, 6 min de atraso"
+  },
+  {
+   "referencia": "M07-01",
+   "tipo": "momento",
+   "o_que_mostra": "cheguei longe da parada",
+   "como_se_chega": "Cheguei a mais de 300 m da cerca: pede confirmação, com o Ainda não cheguei em destaque; a distância do aviso é a do cartão, e a chegada vai pra torre como exceção (C-148)",
+   "dado": "V-014 a 600 m da parada 9 às 11:26"
+  },
+  {
+   "referencia": "M07-02",
+   "tipo": "tela",
+   "o_que_mostra": "lista de paradas no meio",
+   "como_se_chega": "o botão Paradas, no cartão da próxima parada (M07) ou na barra da navegação (M08): a lista abre no meio",
+   "dado": "as 10 paradas às 11:22: 1 a 8 com desfecho (a 3 com a não-entrega), a 9 próxima, a 10 passa da janela"
+  },
+  {
+   "referencia": "M07-03",
+   "tipo": "momento",
+   "o_que_mostra": "lista de paradas recolhida",
+   "como_se_chega": "arrastar a alça pra baixo, ou um toque nela com a lista aberta: a lista recolhe e o mapa fica grande",
+   "dado": "mesmo dado"
+  },
+  {
+   "referencia": "M07-04",
+   "tipo": "momento",
+   "o_que_mostra": "lista de paradas aberta",
+   "como_se_chega": "arrastar a alça pra cima, ou um toque nela com a lista no meio: a lista inteira",
+   "dado": "as 10 paradas"
+  },
+  {
+   "referencia": "M07-05",
+   "tipo": "momento",
+   "o_que_mostra": "parada tocada no mapa",
+   "como_se_chega": "tocar na parada 3: o mapa centra nela e a lista abre a linha dela, com o Registrou errado? Fale com a torre. (o app não corrige registro feito, C-149)",
+   "dado": "parada 3: PED-88206 entregue às 08:06, PED-88207 não entregue às 08:09"
+  },
+  {
+   "referencia": "M07-06",
+   "tipo": "estado",
+   "o_que_mostra": "a próxima passa da janela",
+   "como_se_chega": "a chegada estimada cai depois da janela do local",
+   "dado": "parada 10: janela até 12:00, chegada estimada 12:02 (a T08 avisa que a 10 passa da janela)"
+  },
+  {
+   "referencia": "M07-10",
+   "tipo": "estado",
+   "o_que_mostra": "na parada, depois do Voltar",
+   "como_se_chega": "Voltar, na parada (M09): o acompanhamento abre com a lista no meio e a parada em destaque; um toque na linha volta pra parada, e o Voltar daqui abre Atividades do dia (C-145)",
+   "dado": "parada 9: chegou às 11:31, 2 por registrar, às 11:32"
+  },
+  {
+   "referencia": "M08-00",
+   "tipo": "tela",
+   "o_que_mostra": "rumo à parada 9",
+   "como_se_chega": "Navegar, na M07",
+   "dado": "trecho seguinte do V-014 (aovivo.json): Av. Brasil, à direita na Av. Afonso Pena, parada 9 às 11:31"
+  },
+  {
+   "referencia": "M08-01",
+   "tipo": "momento",
+   "o_que_mostra": "ocioso até a 1ª parada",
+   "como_se_chega": "depois da saída: o trecho até a cerca da 1ª parada é km ocioso",
+   "dado": "ocioso da ida: 9,2 km, das 06:42 às 07:05"
+  },
+  {
+   "referencia": "M08-02",
+   "tipo": "momento",
+   "o_que_mostra": "acima do limite",
+   "como_se_chega": "a velocidade passa do limite da via: o velocímetro fica vermelho",
+   "dado": "limite de 40 da via; 46 km/h às 11:24 (o limite depende do serviço de limite, spec)"
+  },
+  {
+   "referencia": "M08-03",
+   "tipo": "momento",
+   "o_que_mostra": "chegada na cerca",
+   "como_se_chega": "o veículo entra na cerca da parada: o cartão de chegada abre e a chegada registra",
+   "dado": "parada 9 às 11:31 (estimativa da web)"
+  },
+  {
+   "referencia": "M08-04",
+   "tipo": "momento",
+   "o_que_mostra": "rumo à UO",
+   "como_se_chega": "depois da última parada: a perna de volta termina na cerca da portaria",
+   "dado": "retorno da parada 10 às 12:09; chegada na cerca às 12:43; ocioso da volta 10,4 km"
+  },
+  {
+   "referencia": "M08-05",
+   "tipo": "tela",
+   "o_que_mostra": "dentro da A-01",
+   "como_se_chega": "tocar na faixa do alerta, na navegação (M08-07); com o veículo andando, só a faixa aparece",
+   "dado": "OC-2216 (alertas.json): A-01, lote 1 Entregas do centro, seg a sex das 07:00 às 19:00, tolerância de 5 min (areas.json)"
+  },
+  {
+   "referencia": "M08-06",
+   "tipo": "momento",
+   "o_que_mostra": "saiu da área",
+   "como_se_chega": "a saída da área fecha a infração com a duração",
+   "dado": "saída às 10:22, 6 min dentro (alertas.json)"
+  },
+  {
+   "referencia": "M08-15",
+   "tipo": "momento",
+   "o_que_mostra": "chegada na cerca da 1ª parada",
+   "como_se_chega": "o veículo entra na cerca da 1ª parada: a chegada registra, o km ocioso fecha e as entregas começam, com a hora da cerca, sem confirmação (C-99); o Abrir a parada 1, como nas outras",
+   "dado": "chegada às 07:05; ocioso da ida 9,2 km, 23 min desde a UO (viagens.json)"
+  },
+  {
+   "referencia": "M08-07",
+   "tipo": "estado",
+   "o_que_mostra": "alerta de área, andando",
+   "como_se_chega": "a tolerância de 5 min venceu dentro da A-01: a faixa aparece na navegação, sem tomar a tela (D-15)",
+   "dado": "OC-2216 (alertas.json): entrou na A-01 às 10:16, alerta às 10:21, saída às 10:22; o trecho do T09-04"
+  },
+  {
+   "referencia": "M08-13",
+   "tipo": "estado",
+   "o_que_mostra": "alerta de área com o app fechado: o aviso do sistema, na tela bloqueada",
+   "como_se_chega": "a tolerância do alerta de área vence com o app fechado: o aviso do sistema aparece na tela bloqueada e na central de notificações, com o ícone e o texto do app; quem desenha o aviso é o celular (A11), e ele some da central quando o alerta fecha. É cenário: o protótipo não monta",
+   "dado": "A-01 Hipercentro BH: a tolerância de 5 min venceu às 10:21 (alertas.json, OC-2216)"
+  },
+  {
+   "referencia": "M09-00",
+   "tipo": "tela",
+   "o_que_mostra": "parada 9, chegou às 11:31",
+   "como_se_chega": "Abrir a parada, no cartão de chegada da M08; ou Cheguei, na M07",
+   "dado": "parada 9 · 2 entregas · janela 08:00 a 12:00 · chegada 11:31"
+  },
+  {
+   "referencia": "M09-01",
+   "tipo": "momento",
+   "o_que_mostra": "uma de duas registrada",
+   "como_se_chega": "registrar uma entrega e voltar pra parada: a outra segue a fazer, o botão conta a que falta, e a janela continua à vista",
+   "dado": "PED-88228 entregue às 11:36; PED-88229 a fazer"
+  },
+  {
+   "referencia": "M09-03",
+   "tipo": "estado",
+   "o_que_mostra": "chegou fora da janela",
+   "como_se_chega": "chegou depois da janela do local: a parada avisa e a entrega segue (a torre vê a entrega fora da janela)",
+   "dado": "parada 10: janela até 12:00, chegada 12:02"
+  },
+  {
+   "referencia": "M10-00",
+   "tipo": "tela",
+   "o_que_mostra": "canhotos e assinatura por fazer",
+   "como_se_chega": "Registrar 2 entregas, na M09: os pedidos por fazer vêm marcados, com uma vaga de canhoto pra cada um",
+   "dado": "parada 9 · PED-88228 e PED-88229"
+  },
+  {
+   "referencia": "M10-01",
+   "tipo": "momento",
+   "o_que_mostra": "câmera do canhoto, 1 de 2",
+   "como_se_chega": "Fotografar o canhoto, na vaga do PED-88228: a câmera abre com o guia e diz de qual pedido é",
+   "dado": "o canhoto do PED-88228, o 1 de 2 da parada 9"
+  },
+  {
+   "referencia": "M10-02",
+   "tipo": "momento",
+   "o_que_mostra": "a foto pra conferir",
+   "como_se_chega": "disparar, na câmera do canhoto (M10-01): a foto para na tela pra conferir, com o pedido no título e o véu da câmera no topo, e a pinça e o toque duplo aproximam; Usar a foto dá um toque leve e abre a câmera do próximo pedido sem canhoto, que mostra o que ficou (M10-13), e Tirar outra reabre a mesma",
+   "dado": "a foto do canhoto do PED-88228"
+  },
+  {
+   "referencia": "M10-03",
+   "tipo": "momento",
+   "o_que_mostra": "um canhoto tirado, falta o outro",
+   "como_se_chega": "fechar a câmera depois do primeiro canhoto: o formulário volta com a foto tirada, e o botão diz o que falta",
+   "dado": "o canhoto do PED-88228 às 11:34; falta o do PED-88229"
+  },
+  {
+   "referencia": "M10-04",
+   "tipo": "momento",
+   "o_que_mostra": "quem recebeu, em branco",
+   "como_se_chega": "depois do último canhoto, a folha Quem recebeu abre sozinha (ou no Coletar o nome e a assinatura): o nome e o papel em branco, e o botão diz o que falta",
+   "dado": "parada 9: o canhoto do PED-88228 às 11:34 e o do PED-88229 às 11:35; no caminho, o nome e o papel só abrem em branco na 1ª parada do dia e no celular sem o palco (PA-31)"
+  },
+  {
+   "referencia": "M10-05",
+   "tipo": "momento",
+   "o_que_mostra": "teclado no nome",
+   "como_se_chega": "tocar no campo do nome: o teclado do iPhone sobe, e a folha mostra só o campo; o OK fecha o teclado e devolve o papel",
+   "dado": "o nome de quem recebeu na parada 9 sendo escrito (app.json, paradas: Carla Nunes)"
+  },
+  {
+   "referencia": "M10-06",
+   "tipo": "momento",
+   "o_que_mostra": "nome escrito e assinado",
+   "como_se_chega": "o nome escrito e o traço no papel: o botão vira o Usar a assinatura, e o Limpar apaga só o traço",
+   "dado": "parada 9: Carla Nunes (app.json, paradas)"
+  },
+  {
+   "referencia": "M10-07",
+   "tipo": "momento",
+   "o_que_mostra": "pronto pra registrar",
+   "como_se_chega": "os canhotos, o nome e a assinatura feitos: o comprovante, com uma miniatura por canhoto e a da assinatura com o nome",
+   "dado": "os canhotos às 11:34 e às 11:35 e a assinatura de Carla Nunes às 11:35, na parada 9"
+  },
+  {
+   "referencia": "M10-08",
+   "tipo": "momento",
+   "o_que_mostra": "a foto aberta, com o Tirar outra",
+   "como_se_chega": "tocar na miniatura de um canhoto, no comprovante ou na câmera do próximo (M10-13): a foto abre inteira, com o pedido, a hora em que foi tirada e o Tirar outra, e a pinça e o toque duplo aproximam; o x volta pra onde ela abriu, e a foto nova troca a anterior",
+   "dado": "o canhoto do PED-88228, tirado às 11:34, com 1,2 MB"
+  },
+  {
+   "referencia": "M10-09",
+   "tipo": "momento",
+   "o_que_mostra": "registrado",
+   "como_se_chega": "Registrar 2 entregas: vibra, confirma e volta pra M07 com a próxima parada",
+   "dado": "16 de 18 às 11:38; rumo à parada 10"
+  },
+  {
+   "referencia": "M10-13",
+   "tipo": "momento",
+   "o_que_mostra": "câmera do canhoto, 2 de 2, com o primeiro guardado",
+   "como_se_chega": "Usar a foto, na conferência do canhoto do PED-88228 (M10-02): a foto encolhe até a miniatura, e a câmera do PED-88229 abre com o que ficou: a miniatura do guardado no canto do disparo, a linha Canhoto do PED-88228 guardado até o disparo e o guia do próximo. Só na emenda; a miniatura abre a foto (M10-08), e o x volta pra cá",
+   "dado": "o canhoto do PED-88228 às 11:34; o do PED-88229, o 2 de 2 da parada 9, por tirar"
+  },
+  {
+   "referencia": "M10-12",
+   "tipo": "estado",
+   "o_que_mostra": "sem rede",
+   "como_se_chega": "sem rede o registro grava no aparelho, com a hora do registro, e entra na fila",
+   "dado": "parada 10 às 12:06, com a rede caída (12:05 a 12:20); o canhoto às 12:04 e a assinatura de Rita Lopes às 12:05"
+  },
+  {
+   "referencia": "M11-00",
+   "tipo": "tela",
+   "o_que_mostra": "os motivos",
+   "como_se_chega": "Não foi possível entregar, na M09, com um pedido só por fazer, ou vindo da parcial: a não-entrega de um pedido, com ele no subtítulo",
+   "dado": "motivos de não-entrega de Parâmetros (parametros.json), os mais usados em 30 dias primeiro; o da torre não aparece"
+  },
+  {
+   "referencia": "M11-01",
+   "tipo": "momento",
+   "o_que_mostra": "busca",
+   "como_se_chega": "digitando na busca",
+   "dado": "busca \"aus\""
+  },
+  {
+   "referencia": "M11-02",
+   "tipo": "momento",
+   "o_que_mostra": "motivo com foto",
+   "como_se_chega": "escolher um motivo que pede foto: as duas fotos aparecem",
+   "dado": "Cliente ausente: foto obrigatória (parametros.json)"
+  },
+  {
+   "referencia": "M11-03",
+   "tipo": "momento",
+   "o_que_mostra": "câmera da situação",
+   "como_se_chega": "Situação, na M11-02: a câmera abre com o guia; o disparo leva à conferência (M11-12)",
+   "dado": "Cliente ausente: o portão fechado e o interfone (a situação da T08-02)"
+  },
+  {
+   "referencia": "M11-12",
+   "tipo": "momento",
+   "o_que_mostra": "a foto da situação pra conferir",
+   "como_se_chega": "disparar, na câmera da situação (M11-03): a foto para na tela pra conferir, com Foto da situação · PED-88207 no título e a pergunta O que impediu a entrega aparece?; o topo leva o véu da câmera, e a pinça e o toque duplo aproximam; Usar a foto volta pro registro com a situação feita, e Tirar outra reabre a câmera (C-201)",
+   "dado": "Cliente ausente: a foto da situação do PED-88207, às 08:09 (a da T08-02)"
+  },
+  {
+   "referencia": "M11-04",
+   "tipo": "momento",
+   "o_que_mostra": "câmera da fachada",
+   "como_se_chega": "Fachada, na M11-02: a câmera abre com o guia; o disparo leva à conferência (M11-13)",
+   "dado": "Cliente ausente: a frente do Hortifruti Gutierrez, com o nome (a fachada da T08-02)"
+  },
+  {
+   "referencia": "M11-13",
+   "tipo": "momento",
+   "o_que_mostra": "a foto da fachada pra conferir",
+   "como_se_chega": "disparar, na câmera da fachada (M11-04): a foto para na tela pra conferir, com Foto da fachada · PED-88207 no título e a pergunta A frente do local e o nome aparecem?; o topo leva o véu da câmera, e a pinça e o toque duplo aproximam; Usar a foto volta pro registro com as duas fotos feitas (M11-06), e Tirar outra reabre a câmera (C-201)",
+   "dado": "Cliente ausente: a foto da fachada do Hortifruti Gutierrez, às 08:09 (a da T08-02)"
+  },
+  {
+   "referencia": "M11-05",
+   "tipo": "momento",
+   "o_que_mostra": "teclado na observação",
+   "como_se_chega": "tocar no campo da observação: o teclado do iPhone sobe e a barra de ação sobe com ele",
+   "dado": "a observação da não-entrega do PED-88207: \"Portão fechado, ninguém atendeu o interfone.\""
+  },
+  {
+   "referencia": "M11-06",
+   "tipo": "momento",
+   "o_que_mostra": "pronto pra registrar",
+   "como_se_chega": "as duas fotos feitas",
+   "dado": "fotos da situação e da fachada às 08:09 (as da T08-02)"
+  },
+  {
+   "referencia": "M11-07",
+   "tipo": "momento",
+   "o_que_mostra": "registrado",
+   "como_se_chega": "Registrar: volta pra M07; a entrega volta com o motorista pra UO",
+   "dado": "PED-88207 não entregue às 08:09 (log.json, T08)"
+  },
+  {
+   "referencia": "M12-00",
+   "tipo": "tela",
+   "o_que_mostra": "rumo ao CD Barreiro",
+   "como_se_chega": "o desfecho da última parada abre o retorno; é a tela da perna de volta",
+   "dado": "fim das entregas às 12:09; chegada na cerca às 12:43; ocioso da volta 10,4 km; o PED-88207 volta pra UO"
+  },
+  {
+   "referencia": "M12-01",
+   "tipo": "momento",
+   "o_que_mostra": "chegada na cerca da UO",
+   "como_se_chega": "o veículo entra na cerca da portaria: a chegada registra sozinha, com hora e posição",
+   "dado": "chegada na UO às 12:43 (mock do app)"
+  },
+  {
+   "referencia": "M12-02",
+   "tipo": "tela",
+   "o_que_mostra": "hodômetro e carga a conferir",
+   "como_se_chega": "Concluir a chegada, na M12-01",
+   "dado": "hodômetro: 184.075 na saída, 184.217 na chegada; PED-88207 a conferir"
+  },
+  {
+   "referencia": "M12-03",
+   "tipo": "momento",
+   "o_que_mostra": "carga conferida",
+   "como_se_chega": "a expedição confere a carga: a linha fica verde e o encerramento libera",
+   "dado": "carga do PED-88207 conferida às 12:48 (mock do app)"
+  },
+  {
+   "referencia": "M13-00",
+   "tipo": "tela",
+   "o_que_mostra": "tudo pronto",
+   "como_se_chega": "Ir pro encerramento, na M12-02",
+   "dado": "as quatro condições cumpridas às 12:49"
+  },
+  {
+   "referencia": "M13-01",
+   "tipo": "momento",
+   "o_que_mostra": "confirmar",
+   "como_se_chega": "Encerrar a rota: pede confirmação, porque depois nada mais se registra nela",
+   "dado": "encerrada às 12:50"
+  },
+  {
+   "referencia": "M13-02",
+   "tipo": "tela",
+   "o_que_mostra": "o turno",
+   "como_se_chega": "Encerrar a rota, na M13: o resumo abre sozinho",
+   "dado": "R-014 encerrada às 12:50: 17 de 18 entregas, 141,8 km, pausa de 38 min, ocioso de 19,6 km"
+  },
+  {
+   "referencia": "M13-03",
+   "tipo": "momento",
+   "o_que_mostra": "a linha do tempo",
+   "como_se_chega": "Linha do tempo, no resumo",
+   "dado": "os eventos do dia, com a hora do fato (viagens.json, alertas.json, mock do app)"
+  },
+  {
+   "referencia": "M13-04",
+   "tipo": "momento",
+   "o_que_mostra": "as 10 paradas",
+   "como_se_chega": "As 10 paradas, no resumo, ou tocar no mapa do dia: a tela com o desfecho e a hora de cada parada, irmã da linha do tempo; tocar numa abre a linha dela, como na M07-05",
+   "dado": "as 10 paradas da R-014 encerrada: 17 de 18 entregas, a 3 com a PED-88207 não entregue (a hora é a do registro)"
+  },
+  {
+   "referencia": "M14-00",
+   "tipo": "tela",
+   "o_que_mostra": "os dois grupos",
+   "como_se_chega": "o botão de três pontos, em qualquer tela da execução",
+   "dado": "trocas sem aprovação, valem na hora e ficam no Log (D-20); os grupos do wireframe do PM"
+  },
+  {
+   "referencia": "M14-06",
+   "tipo": "tela",
+   "o_que_mostra": "motivo obrigatório",
+   "como_se_chega": "Voltar à UO sem encerrar, no Mais ações",
+   "dado": "motivos de retorno à UO de Parâmetros, os mais usados em 30 dias primeiro (parametros.json)"
+  },
+  {
+   "referencia": "M14-09",
+   "tipo": "estado",
+   "o_que_mostra": "justificativa de alerta",
+   "como_se_chega": "Justificar, no alerta de área (M08-05): o relato vai junto com o alerta e não apaga a infração",
+   "dado": "OC-2216: entrou na A-01 às 10:16, alerta às 10:21, saída às 10:22 (alertas.json)"
+  },
+  {
+   "referencia": "M16-00",
+   "tipo": "tela",
+   "o_que_mostra": "os três tipos",
+   "como_se_chega": "Iniciar pausa, no Mais ações (M14)",
+   "dado": "pausa prevista da R-014: 10:45 às 11:15 (rotas.json); a refeição começou às 10:42 (viagens.json)"
+  },
+  {
+   "referencia": "M16-01",
+   "tipo": "tela",
+   "o_que_mostra": "a pausa correndo",
+   "como_se_chega": "tocar num tipo, na M16: a pausa começa na hora",
+   "dado": "refeição desde 10:42; 18 min às 11:00"
+  },
+  {
+   "referencia": "M16-02",
+   "tipo": "momento",
+   "o_que_mostra": "a barra nas outras telas",
+   "como_se_chega": "voltar pra rota com a pausa aberta: a barra fica em cima de toda tela da execução",
+   "dado": "refeição desde 10:42; 23 min às 11:05"
+  },
+  {
+   "referencia": "M16-03",
+   "tipo": "momento",
+   "o_que_mostra": "retomada",
+   "como_se_chega": "Retomar as entregas: a pausa fecha com a duração e o app volta pra próxima parada",
+   "dado": "pausa de 10:42 a 11:20, 38 min (viagens.json)"
+  },
+  {
+   "referencia": "M16-04",
+   "tipo": "estado",
+   "o_que_mostra": "passou da prevista",
+   "como_se_chega": "a pausa passa do fim previsto: o tempo fica âmbar e o app diz até quando vai a tolerância",
+   "dado": "prevista até 11:15; tolerância de 10 min da janela do CD Barreiro pro VUC 3/4 (parametros.json); 11:18"
+  },
+  {
+   "referencia": "M17-00",
+   "tipo": "tela",
+   "o_que_mostra": "sem rede, 2 no aparelho",
+   "como_se_chega": "Ver fila, na faixa da fila (ou no resumo)",
+   "dado": "a rede cai às 12:05: a entrega da parada 10 (12:06) e a saída (12:09) ficam no aparelho"
+  },
+  {
+   "referencia": "M17-01",
+   "tipo": "momento",
+   "o_que_mostra": "enviando",
+   "como_se_chega": "a rede volta: a fila sobe sozinha, um por vez",
+   "dado": "a rede volta às 12:20"
+  },
+  {
+   "referencia": "M17-02",
+   "tipo": "momento",
+   "o_que_mostra": "tudo enviado",
+   "como_se_chega": "a fila esvazia: a faixa some de todas as telas",
+   "dado": "tudo no servidor às 12:21"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "ref": "M05-00",
+  "kind": "tela",
+  "desc": "o traçado inteiro",
+  "file": "00-tela-preview-da-rota-o-tracado-inteiro",
+  "uses_map": false,
+  "tela": "M05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-01",
+  "kind": "momento",
+  "desc": "as 10 paradas abertas",
+  "file": "01-momento-as-10-paradas-abertas",
+  "uses_map": false,
+  "tela": "M05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-02",
+  "kind": "tela",
+  "desc": "o previsto marcado",
+  "file": "02-tela-selecionar-veiculo-o-previsto-marcado",
+  "uses_map": false,
+  "tela": "M05-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-03",
+  "kind": "momento",
+  "desc": "outro veículo",
+  "file": "03-momento-outro-veiculo",
+  "uses_map": false,
+  "tela": "M05-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-04",
+  "kind": "momento",
+  "desc": "teclado no hodômetro",
+  "file": "04-momento-teclado-no-hodometro",
+  "uses_map": false,
+  "tela": "M05-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-05",
+  "kind": "tela",
+  "desc": "o auxiliar da escala",
+  "file": "05-tela-selecionar-equipe-o-auxiliar-da-escala",
+  "uses_map": false,
+  "tela": "M05-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-06",
+  "kind": "momento",
+  "desc": "dois auxiliares",
+  "file": "06-momento-dois-auxiliares",
+  "uses_map": false,
+  "tela": "M05-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-07",
+  "kind": "momento",
+  "desc": "sem auxiliar",
+  "file": "07-momento-sem-auxiliar",
+  "uses_map": false,
+  "tela": "M05-05",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-08",
+  "kind": "estado",
+  "desc": "hodômetro fora da conta",
+  "file": "08-estado-hodometro-fora-da-conta",
+  "uses_map": false,
+  "tela": "M05-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-09",
+  "kind": "estado",
+  "desc": "teclado na justificativa",
+  "file": "09-estado-teclado-na-justificativa",
+  "uses_map": false,
+  "tela": "M05-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M05-10",
+  "kind": "estado",
+  "desc": "veículo em outra viagem",
+  "file": "10-estado-veiculo-em-outra-viagem",
+  "uses_map": false,
+  "tela": "M05-02",
+  "contra_o_canvas_px": 0
+ }
+]

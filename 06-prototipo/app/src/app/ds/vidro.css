@@ -1,0 +1,128 @@
+/* O vidro do app (Liquid Glass, A01): uma peça só, usada por tudo que flutua. As camadas são as das notas de construção
+   ("O vidro"): a lente por baixo do conteúdo (o desfoque, a saturação e a luz do que passa embaixo; o fundo do papel com o
+   brilho descendo do topo; a sombra por dentro), o fio de luz por cima dela (a borda de 1,5 em degradê) e a sombra por fora.
+   Os valores saem dos tokens --glass-* (03-design-system/tokens.css). O que é da montagem e não vira token (onde o brilho
+   acaba, o ângulo e as paradas do fio de luz, a máscara da borda de rolagem) entra uma vez, aqui, nas variáveis --vd-*.
+   As peças: .gl (o vidro neutro: os controles do mapa, o chip, o velocímetro, a barra da navegação e a barra de ação com
+   conteúdo por baixo), .mn (a manobra), .band (as faixas), .sh (a folha), .toast, .dlg (o diálogo), o círculo do
+   cabeçalho (.hd .ib) e os botões sobre a câmera (.cam .ib). As regras vêm de 05-recursos/quadros/app.css (as .lq),
+   com o aparelho no lugar da .lq, pra a cascata ser a mesma. */
+
+.aparelho {
+  /* a montagem: onde o brilho acaba em cada vidro, o fio de luz e a máscara que recorta a borda */
+  --vd-brilho-neutro: linear-gradient(180deg, var(--glass-sheen), transparent 52%);
+  --vd-brilho-cor: linear-gradient(180deg, var(--glass-tint-sheen), transparent 42%);
+  --vd-brilho-atencao: linear-gradient(180deg, var(--glass-sheen), transparent 46%);
+  --vd-brilho-painel: linear-gradient(180deg, var(--glass-sheen), transparent 30%);
+  --vd-fio: linear-gradient(140deg, var(--glass-hi) 0%, transparent 28%, transparent 70%, var(--glass-hi-2) 100%);
+  --vd-borda-de-rolagem: linear-gradient(to top, #000 0%, #000 62%, transparent 100%); /* x-literal-permitido: a máscara, não é cor */
+  --vd-filtro: blur(var(--glass-blur)) saturate(var(--glass-saturate)) brightness(var(--glass-lum));
+  --vd-filtro-cor: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  --vd-filtro-painel: blur(var(--glass-blur-panel)) saturate(var(--glass-saturate)) brightness(var(--glass-lum));
+  --vd-filtro-veu: blur(var(--glass-blur-veil)) saturate(var(--glass-saturate-veil)) brightness(var(--glass-lum-veil));
+}
+
+/* a peça: isolada, sem fundo próprio (quem pinta é a lente) e com a sombra do vidro por fora */
+.aparelho .gl, .aparelho .mn, .aparelho .band, .aparelho .sh, .aparelho .toast, .aparelho .dlg {
+  isolation: isolate; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: var(--glass-shadow);
+}
+.aparelho .mc > .gl, .aparelho .spd .v.gl { position: relative; }
+
+/* a lente e o fio de luz: as duas camadas, por baixo do conteúdo */
+.aparelho .gl::before, .aparelho .mn::before, .aparelho .band::before, .aparelho .sh::before, .aparelho .toast::before, .aparelho .dlg::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -2; pointer-events: none;
+}
+.aparelho .gl::before, .aparelho .sh::before, .aparelho .toast::before, .aparelho .dlg::before {
+  -webkit-backdrop-filter: var(--vd-filtro); backdrop-filter: var(--vd-filtro);
+  background: var(--vd-brilho-neutro), var(--glass-bg);
+  box-shadow: var(--glass-lens);
+}
+/* o vidro com cor: a manobra no primary e o alerta no destructive */
+.aparelho .mn::before, .aparelho .band::before {
+  -webkit-backdrop-filter: var(--vd-filtro-cor); backdrop-filter: var(--vd-filtro-cor);
+  box-shadow: var(--glass-lens-tint);
+}
+.aparelho .mn::before { background: var(--vd-brilho-cor), var(--glass-nav); }
+.aparelho .band::before { background: var(--vd-brilho-cor), var(--glass-alert); }
+.aparelho .gl::after, .aparelho .mn::after, .aparelho .band::after, .aparelho .sh::after, .aparelho .toast::after, .aparelho .dlg::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; pointer-events: none; padding: 1.5px;
+  background: var(--vd-fio);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; /* x-literal-permitido: a máscara, não é cor */
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); /* x-literal-permitido: a máscara, não é cor */
+}
+
+/* sem vidro sobre vidro: o botão dentro de uma peça de vidro é preenchimento, sem borda (o Paradas do cartão da próxima
+   parada também, C-157) */
+.aparelho .eta .ib2, .aparelho .dk .ib2, .aparelho .sh .ib2 { background: var(--glass-fill); box-shadow: none; }
+
+/* a barra de ação em repouso: nada de vidro nem de sombra */
+.aparelho .dk.gl.rp { box-shadow: none; }
+.aparelho .dk.gl.rp::before, .aparelho .dk.gl.rp::after { content: none; }
+
+/* o painel: a folha, o toast e o diálogo, em vidro denso; a folha e o diálogo desfocam mais que o controle */
+.aparelho .sh::before, .aparelho .toast::before, .aparelho .dlg::before { background: var(--vd-brilho-painel), var(--glass-bg-dense); }
+.aparelho .sh::before, .aparelho .dlg::before { -webkit-backdrop-filter: var(--vd-filtro-painel); backdrop-filter: var(--vd-filtro-painel); }
+/* a folha no claro é translúcida, não branca: os 72 de cima deixam passar mais */
+.aparelho[data-tema="claro"] .sh::before { background: linear-gradient(180deg, var(--glass-bg-dense-top) 0, var(--glass-bg-dense) 72px); }
+.aparelho .sh::before, .aparelho .dlg::before, .aparelho .toast::before { box-shadow: var(--glass-lens-panel); }
+/* com o véu atrás, a folha e o diálogo fecham mais; no claro, o pé da folha mais ainda (ali pode ter botão por baixo). Do
+   topo pro pé, o vidro fecha aos poucos, em qualquer altura: na folha curta (M10-05), a passagem começa onde o topo
+   termina, e nunca vira linha (C-210) */
+.aparelho .scrim ~ .sh::before, .aparelho .scrim ~ .dlg::before {
+  -webkit-backdrop-filter: var(--vd-filtro-veu); backdrop-filter: var(--vd-filtro-veu);
+  background: var(--vd-brilho-painel), var(--glass-bg-veil);
+}
+.aparelho[data-tema="claro"] .scrim ~ .sh::before {
+  background: linear-gradient(180deg, var(--glass-bg-veil-top) 0, var(--glass-bg-veil) 72px, var(--glass-bg-veil) max(72px, calc(100% - 230px)), var(--glass-bg-veil-foot) max(172px, calc(100% - 130px)), var(--glass-bg-veil-foot) 100%);
+}
+
+/* a manobra sem instrução (sem GPS, recalculando): vidro denso neutro */
+.aparelho .mn.gl::before { background: var(--vd-brilho-neutro), var(--glass-bg-dense); box-shadow: var(--glass-lens); }
+/* a faixa de atenção: a mesma peça no âmbar suave */
+.aparelho .band.wn::before { background: var(--vd-brilho-atencao), var(--glass-warn); box-shadow: var(--glass-lens); }
+
+/* a borda de rolagem: atrás da barra de vidro, o conteúdo que chega no pé se apaga no fundo da tela */
+.aparelho .bd:has(> .dk.gl:not(.rp))::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--scroll-edge-h); z-index: 19; pointer-events: none;
+  -webkit-backdrop-filter: blur(var(--scroll-edge-blur)); backdrop-filter: blur(var(--scroll-edge-blur));
+  background: var(--scroll-edge);
+  -webkit-mask-image: var(--vd-borda-de-rolagem); mask-image: var(--vd-borda-de-rolagem);
+}
+
+/* a folha presa nas bordas (a aberta inteira e o painel da chegada) não é vidro: sólida, com o raio de cima */
+.aparelho .sh.ch {
+  left: 0; right: 0; bottom: 0; isolation: auto; background: var(--surface); border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  border-top: 1px solid var(--card-brd); box-shadow: var(--shadow-sheet-map), 0 -1px 0 var(--card-brd);
+}
+.aparelho .sh.ch::before, .aparelho .sh.ch::after { content: none; }
+/* a barra no pé da folha é o pé dela, sem vidro próprio */
+.aparelho .sh .dk.gl::before, .aparelho .sh .dk.gl::after { content: none; }
+.aparelho .sh .shh .ib { background: var(--glass-fill); }
+
+/* sobre a câmera: o vidro dela, igual nos dois temas */
+.aparelho .cam .ib { position: relative; isolation: isolate; }
+.aparelho .cam .ib::before {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: -1;
+  -webkit-backdrop-filter: blur(var(--glass-blur-camera)) saturate(var(--glass-saturate-camera));
+  backdrop-filter: blur(var(--glass-blur-camera)) saturate(var(--glass-saturate-camera));
+  background: var(--glass-camera); box-shadow: var(--glass-lens-camera);
+}
+
+/* o velocímetro acima do limite: vidro de alerta, com o km/h inteiro */
+.aparelho .spd .v.ov::before { background: var(--vd-brilho-cor), var(--glass-alert); box-shadow: var(--glass-lens-tint); }
+.aparelho .spd .v.ov { background: none; box-shadow: var(--glass-shadow); }
+
+/* o círculo do cabeçalho: o preenchimento em vidro, com a lente e a sombra pequenas */
+.aparelho .hd .ib { position: relative; isolation: isolate; background: none; box-shadow: var(--glass-shadow-sm); margin: 0; }
+.aparelho .hd .ib::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -2; pointer-events: none;
+  -webkit-backdrop-filter: var(--vd-filtro); backdrop-filter: var(--vd-filtro);
+  background: var(--vd-brilho-neutro), var(--glass-fill);
+  box-shadow: var(--glass-lens-sm);
+}
+.aparelho .hd .ib::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; pointer-events: none; padding: 1.5px;
+  background: var(--vd-fio);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; /* x-literal-permitido: a máscara, não é cor */
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); /* x-literal-permitido: a máscara, não é cor */
+}

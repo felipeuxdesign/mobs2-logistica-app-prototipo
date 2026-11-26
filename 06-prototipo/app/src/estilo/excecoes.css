@@ -1,0 +1,120 @@
+/* As exceções nomeadas: os únicos valores de cor, sombra e raio do app que não são token.
+   A lista é a de 03-design-system/notas-de-construcao.md ("Fora dos tokens, de propósito") e a paleta da base do mapa
+   (05-recursos/mapa/mapa.md, "A paleta da base"). Cada valor entra uma vez, aqui, com o nome do papel; o resto do CSS só usa var(). A varredura (scripts/varredura.mjs) reprova literal fora deste arquivo. */
+
+:root, [data-tema="claro"] {
+  /* a placa do limite (M08): é a placa de trânsito, igual nos dois temas */
+  --x-placa-fundo: #FFFFFF;
+  --x-placa-anel: #D0201A;
+  --x-placa-numero: #14151F;
+  --x-placa-sombra: 0 2px 6px rgba(20, 21, 31, 0.22);
+
+  /* a câmera do app, por cima da do aparelho (M10-01, M10-02, M10-08, M10-13, M11-03, M11-04, M11-12, M11-13, M14-03, M14-10): escura nos dois temas */
+  --x-camera-pe: #0B0C10;
+  --x-camera-veu: rgba(0, 0, 0, 0.45);
+  --x-camera-texto: #FFFFFF;
+  --x-camera-apoio: rgba(255, 255, 255, 0.72);
+  --x-camera-sombra-texto: 0 1px 3px rgba(0, 0, 0, 0.6);
+  /* o fio do botão sobre a câmera, no sólido (A12, A13): o mesmo branco de 30% que a --glass-lens-camera tem por dentro */
+  --x-camera-fio: rgba(255, 255, 255, 0.30);
+
+  /* o teclado do iPhone (PA-10, A06): é do sistema, desenhado no palco com as cores do iOS; no escuro, as do iOS escuro */
+  --x-teclado-fundo: #D1D4DB;
+  --x-teclado-tecla: #FFFFFF;
+  --x-teclado-funcao: #ABB1BD;
+  --x-teclado-sombra: 0 1px 0 #898A8D;
+  --x-teclado-texto: #000000;
+  --x-teclado-apoio: #50555C;
+  /* a tecla de concluir do iPhone, o OK do nome de quem recebeu (C-203, M10-05): em azul, com a letra branca */
+  --x-teclado-ok: #007AFF;
+  --x-teclado-ok-texto: #FFFFFF;
+
+  /* a conferência da foto, na câmera (M10-02, M10-08): o botão de contorno e o cheio, brancos sobre o pé escuro */
+  --x-camera-contorno: rgba(255, 255, 255, 0.64);
+  --x-camera-botao: #FFFFFF;
+  --x-camera-botao-texto: #14151F;
+
+  /* o papel da assinatura (M10-04): papel é papel */
+  --x-papel: #FFFFFF;
+  --x-papel-linha: #C9CCD4;
+  --x-papel-tinta: #1F2A6B;
+  --x-papel-texto: #5F6578;
+
+  /* as sombras das marcas do mapa (amap.py) */
+  --x-sombra-parada: drop-shadow(0 1px 2px rgba(20, 21, 31, 0.22));
+  --x-sombra-veiculo: drop-shadow(0 2px 4px rgba(20, 21, 31, 0.28));
+  --x-sombra-uo: drop-shadow(0 1px 3px rgba(20, 21, 31, 0.25));
+
+  /* a ordem do movimento: o que chega aparece 40 ms depois do que abre espaço (movimento.md) */
+  --x-atraso-chegada: 40ms;
+
+  /* a base do mapa (amap.py): a terra é o --map-land; o resto é só do mapa */
+  --x-mapa-verde: #D8EAD8;
+  --x-mapa-verde-rotulo: #3F7A4E;
+  --x-mapa-agua: #C9DCF2;
+  --x-mapa-agua-rotulo: #3B6597;
+  --x-mapa-local: #FFFFFF;
+  --x-mapa-local-contorno: #D9DCE4;
+  --x-mapa-rua: #FFFFFF;
+  --x-mapa-rua-contorno: #D2D6DF;
+  --x-mapa-avenida: #FFFFFF;
+  --x-mapa-avenida-contorno: #C3C8D3;
+  --x-mapa-arterial: #FFFFFF;
+  --x-mapa-arterial-contorno: #B9BECB;
+  --x-mapa-rodovia: #F7F1E1;
+  --x-mapa-rodovia-contorno: #CFC4A6;
+  --x-mapa-nome: #4F5568;
+  --x-mapa-nome-forte: #2A2D3B;
+  --x-mapa-nome-halo: #FFFFFF;
+  --x-mapa-bairro: #6A7083;
+  --x-mapa-bairro-halo: #ECEEF2;
+  --x-mapa-quadra: #E8EAEF;
+  --x-mapa-predio: #DDE0E7;
+  --x-mapa-patio: #E3E6EC;
+}
+
+/* o palco (A09): moldura, não produto; sempre no escuro. O aparelho e as sombras do palco não são token */
+.palco, .vitrine {
+  /* o iPhone 14 (A09, P1): o aro de metal, a borda preta e os botões */
+  --x-palco-aro: linear-gradient(160deg, #454a56 0%, #23262e 22%, #15171c 50%, #23262e 78%, #3a3e49 100%);
+  --x-palco-aro-sombra: inset 0 0 0 1px rgba(255, 255, 255, 0.16), inset 0 0 0 2px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.6), 0 24px 48px rgba(0, 0, 0, 0.5);
+  --x-palco-borda: #000;
+  --x-palco-botao: linear-gradient(90deg, #2c2f38, #3d414c 50%, #23262e);
+  --x-palco-seg-sombra: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --x-palco-aba-sombra: 0 1px 4px rgba(0, 0, 0, 0.3);
+  --x-palco-veu: rgba(0, 0, 0, 0.5);
+  --x-palco-gaveta-sombra: 0 -12px 40px rgba(0, 0, 0, 0.45);
+  --x-palco-mascara: #000000;
+}
+
+[data-tema="escuro"] {
+  --x-teclado-fundo: #2B2B2D;
+  --x-teclado-tecla: #6B6B6D;
+  --x-teclado-funcao: #464649;
+  --x-teclado-sombra: 0 1px 0 #1C1C1E;
+  --x-teclado-texto: #FFFFFF;
+  --x-teclado-apoio: #C7C7CC;
+  --x-teclado-ok: #0A84FF;
+  --x-mapa-verde: #1A2A33;
+  --x-mapa-verde-rotulo: #7FA6A0;
+  --x-mapa-agua: #141A2E;
+  --x-mapa-agua-rotulo: #7D93C4;
+  --x-mapa-local: #2A2F4D;
+  --x-mapa-local-contorno: #171A2E;
+  --x-mapa-rua: #2E3354;
+  --x-mapa-rua-contorno: #171A2E;
+  --x-mapa-avenida: #3A4172;
+  --x-mapa-avenida-contorno: #151829;
+  --x-mapa-arterial: #414979;
+  --x-mapa-arterial-contorno: #14172A;
+  --x-mapa-rodovia: #4B5384;
+  --x-mapa-rodovia-contorno: #131628;
+  --x-mapa-nome: #A3A9C2;
+  --x-mapa-nome-forte: #D5D8E6;
+  --x-mapa-nome-halo: #1C2036;
+  --x-mapa-bairro: #8288A3;
+  --x-mapa-bairro-halo: #1C2036;
+  --x-mapa-quadra: #1C2036;
+  --x-mapa-predio: #262B46;
+  --x-mapa-patio: #22263F;
+}

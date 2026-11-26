@@ -1,0 +1,164 @@
+/* O que o quadro não precisa (ele é parado) e o app precisa (ele é tocado): o reinício dos controles, a pressão, o foco,
+   o movimento e o aparelho. Toda cor, sombra e duração no token (03-design-system/tokens.css e movimento.md). */
+
+html, body { margin: 0; padding: 0; }
+body { background: var(--background); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overscroll-behavior: none; }
+#raiz { min-height: 100vh; min-height: 100dvh; }
+
+/* o aparelho: 390 × 844, o tema no elemento dele (PA-11) */
+.aparelho { position: relative; width: 390px; height: 844px; overflow: hidden; background: var(--background); color: var(--foreground);
+  font: var(--t-corpo); -webkit-font-smoothing: antialiased; font-feature-settings: 'cv11' 0; isolation: isolate;
+  transition: background-color var(--dur-slow) var(--ease), color var(--dur-slow) var(--ease); }
+:where(.aparelho) * { -webkit-tap-highlight-color: transparent; }
+.aparelho .camada { position: absolute; inset: 0; }
+.aparelho .camada > .ph { position: absolute; inset: 0; }
+
+/* no celular de verdade o app ocupa a tela e usa as margens seguras do sistema no lugar dos 44 e dos 34 (palco.md) */
+.aparelho.cheio { width: 100vw; height: 100vh; height: 100dvh; }
+.aparelho.cheio .ph { width: 100%; height: 100%; }
+.aparelho.cheio .sb { height: env(safe-area-inset-top, 0px); flex-basis: env(safe-area-inset-top, 0px); }
+.aparelho.cheio .sb > * { display: none; }
+.aparelho.cheio .barra-global, .aparelho.cheio .hi { display: none; }
+.aparelho.cheio .dk { padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+.aparelho.cheio .dk.gl, .aparelho.cheio .eta { bottom: max(var(--glass-inset), calc(env(safe-area-inset-bottom, 0px) - var(--glass-inset))); }
+.aparelho.cheio .dk.gl { padding-bottom: var(--glass-inset); }
+/* com o teclado do aparelho aberto, o app fica na altura que sobra acima dele (App.jsx), e o pé não guarda a margem do
+   indicador: a barra de ação fica colada no teclado (PA-10) */
+.aparelho.cheio.teclado-aberto .dk { padding-bottom: 12px; }
+.aparelho.cheio .tkc { padding-bottom: env(safe-area-inset-bottom, 0px); }
+.aparelho.cheio.teclado-aberto .tkc { padding-bottom: 0; }
+
+/* o campo de verdade do código de 6 dígitos: invisível por cima das casas, que desenham o que foi digitado */
+.otp-campo { position: absolute; inset: 0; opacity: 0; font-size: 16px; caret-color: transparent; cursor: text; }
+
+/* a barra de status e o indicador do aparelho ficam por cima de tudo: não andam com a troca de tela */
+.barra-global { position: absolute; left: 0; right: 0; top: 0; z-index: 60; pointer-events: none; background: none; }
+.barra-global.clara { color: var(--x-camera-texto); }
+.hi.global { z-index: 60; pointer-events: none; }
+.hi.global.clara { background: var(--x-camera-texto); }
+
+/* reinício dos controles: o quadro desenha divs; o app usa botões e campos de verdade */
+:where(.aparelho) button { font: inherit; color: inherit; margin: 0; border: 0; background: none; padding: 0; cursor: pointer; -webkit-appearance: none; appearance: none; }
+:where(.aparelho) button.rw1, :where(.aparelho) button.toque { width: 100%; border: 0; background: transparent; text-align: left; font: inherit; color: inherit; padding-top: 10px; padding-bottom: 10px; }
+:where(.aparelho) button.rw1.sl { background: var(--primary-soft); }
+:where(.aparelho) input, :where(.aparelho) textarea { font: inherit; color: inherit; background: transparent; border: 0; outline: 0; padding: 0; margin: 0; min-width: 0; width: 100%; }
+:where(.aparelho) input::placeholder, :where(.aparelho) textarea::placeholder { color: var(--muted-foreground); opacity: 1; }
+:where(.aparelho) textarea { resize: none; display: block; }
+.fi > input.vl { flex: 1; height: 24px; font: 400 17px/24px Inter, system-ui, sans-serif; }
+.fi.ta > textarea.vl { font: 400 17px/24px Inter, system-ui, sans-serif; min-height: 72px; }
+.fi:focus-within { box-shadow: inset 0 0 0 2px var(--primary), 0 0 0 4px var(--primary-soft); }
+.fi.err:focus-within { box-shadow: inset 0 0 0 2px var(--destructive); }
+.fi.ro:focus-within { box-shadow: inset 0 0 0 1.5px var(--border); }
+.olho { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin: 0 -13px 0 -12px; border: 0; background: none; color: var(--muted-foreground); padding: 0; }
+
+/* a pressão: escala 0,97 em 120 ms; o principal escurece */
+.bt, .ib, .ib2, .chc, .rw1.toque, .tecla, .linha-palco, .fab, .mc .gl, .mc .grp > button, .btp, .lk, .ac {
+  transition: transform var(--dur-fast) var(--ease), background-color var(--dur-base) var(--ease), color var(--dur-base) var(--ease), box-shadow var(--dur-base) var(--ease); }
+.bt:active, .ib:active, .ib2:active, .chc:active, .fab:active, .mc .gl:active, .btp:active { transform: scale(0.97); }
+.rw1.toque:active { background: var(--surface-muted); }
+.rw1.toque.sl:active { background: var(--primary-soft); }
+.bt.pri:active { background: var(--primary-press); }
+.bt.dis, .bt.dis:active { transform: none; cursor: default; }
+
+/* o foco do teclado, à vista: o anel de 2 em primary com o halo de 4 */
+.aparelho :focus { outline: none; }
+.aparelho :focus-visible { outline: none; box-shadow: 0 0 0 2px var(--primary), 0 0 0 6px var(--primary-soft); border-radius: var(--radius-md); }
+.aparelho .rw1:focus-visible { box-shadow: inset 0 0 0 2px var(--primary); border-radius: 0; }
+/* o campo já tem o foco desenhado na caixa (.fi e a busca, A06): o texto de dentro não ganha um segundo anel */
+.aparelho input:focus-visible, .aparelho textarea:focus-visible { box-shadow: none; }
+
+/* o alvo de 48 cresce por fora do desenho onde ele é menor (o Retomar e o Ver fila de 44, o botão do cartão e o chip de 44).
+   O link de texto fica em 44, com a folga devolvida na margem: perto de um campo, 48 cobriria o vizinho (A01) */
+.alvo48 { position: relative; }
+/* a área de toque de 48 por fora, sem mudar o que se vê (lei do toque) */
+.alvo48::after { content: ''; position: absolute; left: 50%; top: 50%; width: 48px; min-width: 100%; height: 48px; min-height: 100%; transform: translate(-50%, -50%); }
+
+/* o nome que só o leitor de tela lê (o Entrar do login, C-113) */
+.so-leitor { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* o carregando gira na duração do veículo, linear */
+@keyframes girar { to { transform: rotate(360deg); } }
+.spin { animation: girar var(--dur-marker) linear infinite; }
+
+/* a rolagem: o corpo rola por baixo da barra de ação (C-88) */
+.sc.rola { overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; overscroll-behavior: contain; }
+.sc.rola::-webkit-scrollbar { display: none; }
+/* no aparelho, nada rola com a barra do navegador do computador: no celular ela não ocupa lugar e só aparece ao rolar.
+   Toda rolagem do app (o corpo, as listas da M05 e da M07-02, as folhas) fica sem a barra; rola pelo dedo, pela roda e pelo trackpad. */
+.aparelho, .aparelho * { scrollbar-width: none; }
+.aparelho ::-webkit-scrollbar { display: none; width: 0; height: 0; }
+.ls.rola { overscroll-behavior: contain; }
+
+/* a troca de tela (A05): avançar entra da direita e a de baixo recua um terço; voltar faz o contrário;
+   a tarefa sobe do pé e desce ao fechar; a folha sobe do pé com o véu. 220 ms, a curva única. */
+@keyframes entra-direita { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes sai-terco { from { transform: translateX(0); } to { transform: translateX(-33.333%); } }
+@keyframes volta-terco { from { transform: translateX(-33.333%); } to { transform: translateX(0); } }
+@keyframes sai-direita { from { transform: translateX(0); } to { transform: translateX(100%); } }
+@keyframes sobe-pe { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@keyframes desce-pe { from { transform: translateY(0); } to { transform: translateY(100%); } }
+@keyframes aparece { from { opacity: 0; } to { opacity: 1; } }
+@keyframes some { from { opacity: 1; } to { opacity: 0; } }
+@keyframes aviso-entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes dlg-entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes dlg-sai { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(8px); } }
+@keyframes toast-entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.mv-entra-direita { animation: entra-direita var(--dur-slow) var(--ease) backwards; z-index: 2; }
+.mv-sai-terco { animation: sai-terco var(--dur-slow) var(--ease) both; }
+.mv-volta-terco { animation: volta-terco var(--dur-slow) var(--ease) backwards; }
+.mv-sai-direita { animation: sai-direita var(--dur-slow) var(--ease) both; z-index: 2; }
+.mv-sobe { animation: sobe-pe var(--dur-slow) var(--ease) backwards; z-index: 2; }
+.mv-desce { animation: desce-pe var(--dur-slow) var(--ease) both; z-index: 2; }
+.mv-aparece { animation: aparece var(--dur-slow) var(--ease) backwards; }
+.mv-some { animation: some var(--dur-slow) var(--ease) both; }
+.mv-aviso { animation: aviso-entra var(--dur-base) var(--ease) var(--x-atraso-chegada) backwards; }
+.mv-toast { animation: toast-entra var(--dur-base) var(--ease) backwards; }
+.mv-troca { transition: opacity var(--dur-base) var(--ease); }
+/* o texto que troca por dentro (a câmera do próximo canhoto, M10-13): o da conferência sai em --dur-fast; o da câmera entra
+   em --dur-base, com o atraso do que chega, como o aviso */
+.mv-texto-sai { animation: some var(--dur-fast) var(--ease) both; }
+.mv-texto-entra { animation: aparece var(--dur-base) var(--ease) var(--x-atraso-chegada) backwards; }
+
+/* a camada da folha: o véu e a folha por cima da tela de baixo */
+.camada-folha { position: absolute; inset: 0; z-index: 30; }
+.camada-folha > .scrim { position: absolute; inset: 0; z-index: 24; }
+.veu-total { position: absolute; inset: 0; background: var(--scrim); z-index: 24; }
+
+@media (prefers-reduced-motion: reduce) {
+  .aparelho *, .aparelho *::before, .aparelho *::after, .palco *, .palco *::before, .palco *::after {
+    animation-duration: 1ms !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
+  .spin { animation: none; }
+}
+
+/* a vitrine e os testes: nada de barra de rolagem fora do aparelho */
+.so-app { width: 390px; height: 844px; overflow: hidden; }
+
+/* a folha entra com o véu e sobe do pé; sai do mesmo jeito, ao contrário */
+.entrando-folha .scrim, .entrando-folha .veu-total { animation: aparece var(--dur-slow) var(--ease) backwards; }
+.entrando-folha .sh { animation: sobe-pe var(--dur-slow) var(--ease) backwards; }
+/* o diálogo aparece no meio, subindo 8, junto com o véu (movimento.md, Folha e diálogo) */
+.entrando-folha .dlg { animation: dlg-entra var(--dur-slow) var(--ease) backwards; }
+.saindo-folha .scrim, .saindo-folha .veu-total { animation: some var(--dur-slow) var(--ease) both; }
+.saindo-folha .sh { animation: desce-pe var(--dur-slow) var(--ease) both; }
+.saindo-folha .dlg { animation: dlg-sai var(--dur-slow) var(--ease) both; }
+
+/* o teclado do código: as teclas são botões, com a medida das teclas do quadro */
+
+/* a senha escondida: os pontos do quadro (20 de tamanho, 3 de espaço) */
+.fi > input.vl.pontos { font-size: 20px; letter-spacing: 3px; }
+.se > input.vl { flex: 1; font: 400 16px/24px Inter, system-ui, sans-serif; color: var(--foreground); }
+.mv-sobe-folha { animation: sobe-pe var(--dur-slow) var(--ease) backwards; }
+.mv-veu { animation: aparece var(--dur-slow) var(--ease) backwards; }
+.camada-folha > .scrim.top { z-index: 26; }
+:where(.aparelho) p { margin: 0; }
+
+/* os controles do mapa e a faixa são botões: a medida é a do quadro */
+.mc > button { width: 48px; height: 48px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; color: var(--foreground); padding: 0; }
+.mc .grp > button { height: 48px; width: 48px; display: flex; align-items: center; justify-content: center; color: var(--foreground); padding: 0; border: 0; background: none; }
+.mc .grp > button + button { position: relative; }
+.mc .grp > button + button::before { content: ""; position: absolute; left: 8px; right: 8px; top: 0; height: 1px; background: var(--glass-brd); }
+.band { cursor: pointer; font: inherit; }
+.se:focus-within { background: var(--surface); box-shadow: inset 0 0 0 2px var(--primary); }
+.ls.rola .rw1, .ls.rola > div { flex-shrink: 0; }
+.gira { animation: girar var(--dur-marker) linear infinite; }
+@media (prefers-reduced-motion: reduce) { .gira { animation: none; } }

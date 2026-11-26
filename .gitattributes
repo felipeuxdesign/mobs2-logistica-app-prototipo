@@ -1,0 +1,4 @@
+# os quadros e as folhas em HTML são referência do desenho, não código: o GitHub não conta eles na linguagem do repositório
+02-telas/**/quadros/** linguist-documentation
+03-design-system/folhas/html/** linguist-documentation
+05-recursos/quadros/** linguist-documentation

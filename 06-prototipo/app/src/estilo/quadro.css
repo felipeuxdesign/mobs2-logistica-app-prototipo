@@ -1,0 +1,325 @@
+/* As peças das telas do app, com as medidas dos quadros (05-recursos/quadros/app.css) e toda cor, sombra e duração no token do papel.
+   O que não é token mora em excecoes.css, com o nome do papel (03-design-system/notas-de-construcao.md).
+   Os nomes das classes são os dos quadros, pra a marcação das telas ler igual à do gabarito. */
+.ph{position:relative;width:390px;height:844px;overflow:hidden;background:var(--background);color:var(--foreground);font:var(--t-corpo);
+  display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;font-feature-settings:'cv11' 0}
+.ph *,.ph *::before,.ph *::after{box-sizing:border-box}
+.ph p{margin:0}
+.ph b{font-weight:600}
+.tn{font-variant-numeric:tabular-nums}
+.mu{color:var(--muted-foreground)}
+/* system bars */
+.sb{height:44px;flex:0 0 44px;display:flex;align-items:center;justify-content:space-between;padding:0 24px 0 32px;font:600 15px/20px Inter,system-ui,sans-serif;
+  letter-spacing:-0.01em;position:relative;z-index:30;font-variant-numeric:tabular-nums}
+.sb .ico{display:flex;align-items:center;gap:6px}
+.sb.on-map{color:var(--foreground)}
+.hi{position:absolute;left:50%;bottom:8px;width:134px;height:5px;margin-left:-67px;border-radius:var(--radius-full);background:var(--foreground);z-index:40}
+/* headers */
+.hd{min-height:64px;flex:0 0 auto;display:flex;align-items:center;gap:var(--glass-gap);padding:8px 16px;background:var(--background);position:relative;z-index:5}
+.hd .tt{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:0}
+.hd .tt h1{margin:0;font:var(--t-titulo);letter-spacing:-0.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hd .tt > span{font:var(--t-secundario);color:var(--muted-foreground);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hd .tt .tr{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-right:8px}
+.hd .tt .tr h1{min-width:0}
+.hd .tt .tr .opill{flex:0 0 auto}
+.hd.ln{border-bottom:1px solid var(--border)}
+.ib{width:48px;height:48px;flex:0 0 48px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:var(--radius-full);
+  background:transparent;color:var(--foreground);padding:0}
+.ib.mu{color:var(--muted-foreground)}
+.hdx{flex:0 0 auto;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px 16px 16px 20px;background:var(--background)}
+.hdx h1{margin:0;font:var(--t-titulo-xl);letter-spacing:-0.02em}
+.hdx p{font:var(--t-secundario);color:var(--muted-foreground);margin-top:2px}
+.av{width:44px;height:44px;flex:0 0 44px;border-radius:var(--radius-full);background:var(--primary-soft);color:var(--primary-soft-fg);display:flex;
+  align-items:center;justify-content:center;font:600 15px/20px Inter,system-ui,sans-serif;margin:2px 0 0;box-shadow:0 0 0 2px var(--background)}
+/* body */
+.bd{flex:1;min-height:0;position:relative;overflow:hidden}
+.sc{position:absolute;inset:0;overflow:hidden;padding:4px 16px 0;display:flex;flex-direction:column;gap:16px}
+.sc>*{flex-shrink:0}
+.sc.p0{padding:0}
+.sc.pt{padding-top:16px}
+/* bars of action (dock) */
+.dk{position:absolute;left:0;right:0;bottom:0;padding:12px 16px 34px;display:flex;flex-direction:column;gap:8px;z-index:20}
+.dk.gl{left:var(--glass-inset);right:var(--glass-inset);bottom:var(--glass-bar-bottom);border-radius:var(--glass-radius-sm);padding:var(--glass-inset);border-top:0}
+.dk.so{background:var(--background);border-top:1px solid var(--border)}
+.dk.rp{background:transparent;border-top-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.dk .rw{display:flex;gap:12px}
+.dk .rw > *{flex:1}
+.dk .rw > .ib2{flex:0 0 56px}
+.spacer-dk{flex:0 0 102px}
+/* buttons */
+.bt{height:var(--button-h);border-radius:var(--radius-md);display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 20px;
+  font:var(--t-titulo-sm);border:0;white-space:nowrap;letter-spacing:-0.005em;width:100%;position:relative}
+.bt svg{flex:0 0 auto}
+.bt.pri{background:var(--primary-fill);color:var(--primary-foreground)}
+.bt.pri.pr{background:var(--primary-press);transform:scale(0.97)}
+.bt.sec{background:var(--surface);color:var(--foreground);box-shadow:inset 0 0 0 1.5px var(--border-strong)}
+.bt.ghost{background:transparent;color:var(--primary);height:48px}
+.bt.ghost.mu{color:var(--muted-foreground)}
+.bt.dis{background:var(--border);color:var(--muted-foreground)}
+.bt.dng{background:var(--destructive);color:var(--on-signal)}
+.bt.dsec{background:var(--surface);color:var(--destructive);box-shadow:inset 0 0 0 1.5px var(--destructive-brd)}
+.bt.sm{height:var(--button-sm-h);font:600 16px/22px Inter,system-ui,sans-serif;border-radius:var(--radius-well);padding:0 16px;gap:8px}
+.bt.w-auto{width:auto}
+.ib2{height:var(--button-h);width:56px;border-radius:var(--radius-md);display:inline-flex;align-items:center;justify-content:center;background:var(--surface);
+  color:var(--foreground);box-shadow:inset 0 0 0 1.5px var(--border-strong);border:0;padding:0}
+.spin{width:22px;height:22px;border-radius:50%;border:2.5px solid currentColor;border-right-color:transparent;display:inline-block;opacity:0.9}
+/* cards */
+.cd{background:var(--surface);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);border:1px solid var(--card-brd);position:relative}
+.cd.pd{padding:16px}
+.cd.sel{box-shadow:inset 0 0 0 2px var(--primary),var(--shadow-card);border-color:transparent;background:var(--surface)}
+.cd.dim{opacity:0.62}
+.eb{font:var(--t-eyebrow);letter-spacing:0.06em;text-transform:uppercase;color:var(--muted-foreground);margin:4px 4px -6px}
+.eb.pr{color:var(--primary)}
+/* key-value rows */
+.kv{display:flex;flex-direction:column}
+.kv > div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--border)}
+.kv > div:last-child{border-bottom:0}
+.kv > div > span:first-child{font:var(--t-secundario);font-size:15px;color:var(--muted-foreground);white-space:nowrap}
+.kv > div > span:last-child{font:500 16px/24px Inter,system-ui,sans-serif;text-align:right}
+.nw{white-space:nowrap}
+/* lists */
+.ls{display:flex;flex-direction:column}
+.rw1{min-height:var(--row-min);display:flex;align-items:center;gap:14px;padding:10px 16px;position:relative}
+.ls .rw1 + .rw1::before{content:'';position:absolute;left:16px;right:16px;top:0;height:1px;background:var(--border)}
+.ls.ind .rw1 + .rw1::before{left:70px}
+.rw1 .tx{flex:1;min-width:0;display:flex;flex-direction:column}
+.rw1 .tx b{font:600 16px/22px Inter,system-ui,sans-serif}
+.rw1 .tx > span{font:var(--t-secundario);color:var(--muted-foreground)}
+.rw1 .tx > span.wr{white-space:normal}
+.rw1.sl{background:var(--primary-soft)}
+/* the chosen row paints to the card's edge and follows its corner; the dividers around it go away; the well turns surface so it stays visible */
+.cd > .ls > .rw1.sl:first-child{border-top-left-radius:calc(var(--radius-lg) - 1px);border-top-right-radius:calc(var(--radius-lg) - 1px)}
+.cd > .ls > .rw1.sl:last-child{border-bottom-left-radius:calc(var(--radius-lg) - 1px);border-bottom-right-radius:calc(var(--radius-lg) - 1px)}
+.ls .rw1.sl::before,.ls .rw1.sl + .rw1::before{opacity:0}
+.rw1.sl .pc{background:var(--surface)}
+.rw1.sl .tx b{color:var(--foreground)}
+/* a linha travada (C-207): sem transparência; o nome fica na tinta de apoio, e o porquê e o cadeado se leem inteiros */
+.rw1.off .tx b{color:var(--muted-foreground)}
+.pc{width:40px;height:40px;flex:0 0 40px;border-radius:var(--radius-well);background:var(--primary-soft);color:var(--primary-soft-fg);display:flex;align-items:center;justify-content:center}
+.pc.ne{background:var(--neutral-bg);color:var(--muted-foreground)}
+.pc.wa{background:var(--warning-bg);color:var(--warning)}
+.pc.da{background:var(--destructive-bg);color:var(--destructive)}
+.pc.ok{background:var(--success-bg);color:var(--success)}
+.chk{width:24px;height:24px;flex:0 0 24px;border-radius:var(--radius-check);box-shadow:inset 0 0 0 2px var(--input);display:inline-flex;align-items:center;justify-content:center;color:var(--primary-foreground)}
+.chk.on{background:var(--primary-fill);box-shadow:none}
+.rad{width:24px;height:24px;flex:0 0 24px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--input);display:inline-flex;align-items:center;justify-content:center}
+.rad.on{box-shadow:inset 0 0 0 2px var(--primary)}
+.rad.on::after{content:'';width:12px;height:12px;border-radius:50%;background:var(--primary)}
+.chs{display:flex;flex-wrap:wrap;gap:8px}
+.chc{height:48px;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border-radius:var(--radius-full);background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--input);font:500 16px/22px Inter,system-ui,sans-serif;color:var(--foreground);white-space:nowrap}
+.chc.on{background:var(--primary-soft);box-shadow:inset 0 0 0 2px var(--primary);color:var(--primary-soft-fg);font-weight:600}
+.tick{color:var(--primary);display:inline-flex}
+/* tags */
+.tg{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:var(--radius-full);font:var(--t-legenda);white-space:nowrap;flex:0 0 auto}
+.tg i{width:8px;height:8px;border-radius:50%;flex:0 0 8px}
+.tg.ne{background:var(--neutral-bg);color:var(--neutral-fg)}.tg.ne i{background:var(--neutral-dot)}
+.tg.in{background:var(--info-bg);color:var(--info-fg)}.tg.in i{background:var(--info)}
+.tg.ok{background:var(--success-bg);color:var(--success-fg)}.tg.ok i{background:var(--success)}
+.tg.wa{background:var(--warning-bg);color:var(--warning-fg)}.tg.wa i{background:var(--warning)}
+.tg.da{background:var(--destructive-bg);color:var(--destructive-fg)}.tg.da i{background:var(--destructive)}
+.tg.pr{background:var(--primary-soft);color:var(--primary-soft-fg)}
+.tg.ol{background:transparent;box-shadow:inset 0 0 0 1px var(--border-strong);color:var(--muted-foreground)}
+.tg svg{margin-left:-2px}
+/* notices */
+/* o aviso: raio 14, 12 entre o ícone e o texto (A06). Desde 22/11, o CSS da tela bloqueada dos quadros fica debaixo de
+   .sis e não pega mais o aviso do app */
+.nt{display:flex;gap:12px;padding:12px 14px;border-radius:var(--radius-md);font:400 15px/22px Inter,system-ui,sans-serif;align-items:flex-start}
+.nt > svg{flex:0 0 auto;margin-top:1px}
+.nt b{font-weight:600}
+.nt.in{background:var(--info-bg);color:var(--info-fg);box-shadow:inset 0 0 0 1px var(--info-brd)}
+.nt.wa{background:var(--warning-bg);color:var(--warning-fg);box-shadow:inset 0 0 0 1px var(--warning-brd)}
+.nt.da{background:var(--destructive-bg);color:var(--destructive-fg);box-shadow:inset 0 0 0 1px var(--destructive-brd)}
+.nt.ok{background:var(--success-bg);color:var(--success-fg);box-shadow:inset 0 0 0 1px var(--success-brd)}
+.nt .lk{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+/* fields */
+.fd{display:flex;flex-direction:column;gap:8px}
+.fd > label{font:500 15px/20px Inter,system-ui,sans-serif;color:var(--foreground)}
+.fd > .hp{font:var(--t-secundario);color:var(--muted-foreground)}
+.fd > .er{font:var(--t-secundario);color:var(--destructive-fg);display:flex;gap:6px;align-items:flex-start}
+.fd > .er svg{color:var(--destructive);flex:0 0 auto;margin-top:1px}
+.fi{height:var(--field-h);border-radius:var(--radius-md);background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--input);display:flex;align-items:center;gap:12px;
+  padding:0 16px;font:400 17px/24px Inter,system-ui,sans-serif;color:var(--foreground)}
+.fi > svg{color:var(--muted-foreground);flex:0 0 auto}
+.fi .vl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fi .ph-t{flex:1;color:var(--muted-foreground)}
+.fi.fc{box-shadow:inset 0 0 0 2px var(--primary),0 0 0 4px var(--primary-soft)}
+.fi.err{box-shadow:inset 0 0 0 2px var(--destructive)}
+.fi.ro{background:var(--surface-muted);box-shadow:inset 0 0 0 1.5px var(--border)}
+.fi.ta{height:auto;min-height:104px;align-items:flex-start;padding:14px 16px;white-space:normal}
+.fi.ta .vl{white-space:normal;overflow:visible;text-overflow:clip}
+.caret{display:inline-block;width:2px;height:22px;background:var(--primary);vertical-align:-4px;margin-left:1px;border-radius:var(--radius-full)}
+/* search */
+.se{height:52px;border-radius:var(--radius-md);background:var(--surface-muted);display:flex;align-items:center;gap:10px;padding:0 14px;color:var(--muted-foreground);
+  font:400 16px/24px Inter,system-ui,sans-serif;box-shadow:inset 0 0 0 1px var(--border)}
+.se.fc{background:var(--surface);box-shadow:inset 0 0 0 2px var(--primary)}
+.se .vl{color:var(--foreground)}
+/* OTP and keypad */
+.otp{display:flex;gap:8px;justify-content:space-between}
+.otp > div{width:50px;height:60px;border-radius:var(--radius-well);background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--input);display:flex;align-items:center;justify-content:center;
+  font:600 26px/32px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.otp > div.fc{box-shadow:inset 0 0 0 2px var(--primary),0 0 0 4px var(--primary-soft)}
+.otp > div.ok{box-shadow:inset 0 0 0 1.5px var(--success)}
+.otp > div.err{box-shadow:inset 0 0 0 2px var(--destructive);color:var(--destructive-fg)}
+/* steps (etapas da rota) */
+.stp{display:flex;padding:4px 8px 12px;position:relative;background:var(--background)}
+.stp > div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;position:relative;font:500 13px/18px Inter,system-ui,sans-serif;color:var(--muted-foreground);white-space:nowrap}
+.stp > div::before{content:'';position:absolute;top:11px;left:-50%;right:50%;height:2px;background:var(--border)}
+.stp > div:first-child::before{display:none}
+.stp > div.dn::before,.stp > div.cu::before{background:var(--primary)}
+.stp .d{width:24px;height:24px;border-radius:50%;background:var(--background);box-shadow:inset 0 0 0 2px var(--border-strong);position:relative;z-index:1;display:flex;
+  align-items:center;justify-content:center;color:var(--primary-foreground)}
+.stp .dn .d{background:var(--primary-fill);box-shadow:none}
+.stp .cu .d{box-shadow:inset 0 0 0 2px var(--primary),0 0 0 4px var(--primary-soft)}
+.stp .cu .d::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--primary)}
+.stp .cu{color:var(--primary);font-weight:600}
+.stp .dn{color:var(--foreground)}
+/* progress */
+.pg{display:flex;flex-direction:column;gap:8px}
+.pg .top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.pg .top b{font:600 17px/24px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.pg .top > span{font:var(--t-secundario);color:var(--muted-foreground);font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:var(--radius-2xs);background:var(--surface-sunken);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.bar i.ok{background:var(--success)}
+.bar i.da{background:var(--destructive)}
+.bar i.pr{background:var(--primary)}
+/* offline */
+.opill{height:32px;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-radius:var(--radius-full);background:var(--warning-bg);color:var(--warning-fg);
+  box-shadow:inset 0 0 0 1px var(--warning-brd);font:600 13px/18px Inter,system-ui,sans-serif;white-space:nowrap;flex:0 0 auto}
+.opill svg{color:var(--warning)}
+.fila{display:flex;align-items:center;gap:10px;padding:6px 8px 6px 16px;background:var(--warning-bg);color:var(--warning-fg);box-shadow:inset 0 -1px 0 var(--warning-brd),
+  inset 0 1px 0 var(--warning-brd);font:400 15px/20px Inter,system-ui,sans-serif;flex:0 0 auto}
+.fila svg{color:var(--warning);flex:0 0 auto}
+.fila .tx{flex:1;min-width:0}
+.fila b{font-weight:600}
+.fila .lk{height:44px;display:inline-flex;align-items:center;gap:2px;padding:0 6px 0 10px;font:600 15px/20px Inter,system-ui,sans-serif;color:var(--warning-fg);white-space:nowrap}
+/* pause bar */
+.pz{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 16px;background:var(--warning-bg);color:var(--warning-fg);box-shadow:inset 0 -1px 0 var(--warning-brd);flex:0 0 auto;
+  font:400 15px/20px Inter,system-ui,sans-serif}
+.pz .tx{flex:1}
+.pz b{font-weight:600;font-variant-numeric:tabular-nums}
+.pz .btp{height:44px;padding:0 14px;border-radius:var(--radius-well);background:var(--warning);color:var(--on-signal);font:600 15px/20px Inter,system-ui,sans-serif;display:inline-flex;align-items:center;gap:6px}
+/* glass pieces over the map */
+/* o vidro: a peça do vidro desenha (ds/vidro.css) */
+.mc{position:absolute;right:var(--glass-inset);display:flex;flex-direction:column;gap:var(--glass-gap);z-index:12}
+/* a régua do vidro (C-152): com cabeçalho na tela, os controles do mapa se alinham com o círculo dele, a 16; sem cabeçalho
+   (a navegação), ficam a 8. É regra da peça, não da tela */
+.ph:has(> .hd) .mc{right:var(--gutter)}
+.mc > div{width:48px;height:48px;border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;color:var(--foreground)}
+.mc .grp{height:96px;flex-direction:column;padding:0;border-radius:var(--radius-full)}
+.mc .grp > span{height:48px;width:48px;display:flex;align-items:center;justify-content:center}
+.mc .grp > span + span{position:relative}
+.mc .grp > span + span::before{content:"";position:absolute;left:8px;right:8px;top:0;height:1px;background:var(--glass-brd)}
+.fab{position:absolute;width:48px;height:48px;border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;color:var(--foreground);z-index:12}
+.mn{position:absolute;left:var(--glass-inset);right:var(--glass-inset);border-radius:var(--glass-radius);color:var(--nav-fg);box-shadow:var(--glass-shadow);z-index:14;overflow:hidden}
+.mn .m1{display:flex;align-items:center;gap:14px;padding:14px 18px 14px 14px}
+.mn .m1 .d{font:600 28px/32px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-0.01em}
+/* o nome da rua em 22, com as linhas equilibradas quando quebra (C-208); a frase dos avisos fica em 18, na tela */
+.mn .m1 .s{font:600 22px/24px Inter,system-ui,sans-serif;margin-top:2px;text-wrap:balance}
+.mn .m2{display:flex;align-items:center;gap:8px;padding:9px 18px;font:500 15px/20px Inter,system-ui,sans-serif;color:var(--nav-muted);box-shadow:inset 0 1px 0 var(--nav-divider)}
+.spd{position:absolute;display:flex;align-items:center;gap:10px;z-index:12}
+.spd .v{width:72px;height:72px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--foreground)}
+.spd .v b{font:700 28px/30px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.spd .v > span{font:600 13px/16px Inter,system-ui,sans-serif;letter-spacing:0.02em;color:var(--muted-foreground)}
+.spd .v.ov{background:none;color:var(--nav-fg);box-shadow:var(--glass-shadow)}
+.spd .v.ov > span{color:var(--nav-fg)}
+.lim{width:56px;height:56px;border-radius:50%;background:var(--x-placa-fundo);box-shadow:inset 0 0 0 5px var(--x-placa-anel),var(--x-placa-sombra);display:flex;align-items:center;justify-content:center;
+  font:700 22px/24px Inter,system-ui,sans-serif;color:var(--x-placa-numero);font-variant-numeric:tabular-nums}
+.eta{position:absolute;left:var(--glass-inset);right:var(--glass-inset);bottom:var(--glass-bar-bottom);z-index:16;border-radius:var(--glass-radius);padding:12px}
+.eta .rw{display:flex;align-items:center;gap:8px}
+.eta .mid{flex:1;display:flex;flex-direction:column;align-items:center}
+.eta .mid b{font:600 22px/28px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.eta .mid > span{font:var(--t-secundario);color:var(--muted-foreground);font-variant-numeric:tabular-nums}
+/* a barra da navegação com os três números: a chegada, os minutos e a distância lado a lado, cada um com o nome embaixo (C-204) */
+.eta .mid.tres{flex-direction:row;justify-content:space-around;align-items:flex-start}
+.eta .mid.tres > div{display:flex;flex-direction:column;align-items:center;min-width:0}
+.eta .mid.tres b{font:600 24px/28px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.eta .mid.tres > div > span{font:var(--t-legenda);color:var(--muted-foreground)}
+/* os três números do cartão da próxima parada e da volta à UO (C-206): os mesmos da barra, presos à esquerda */
+.nm3{display:flex;align-items:flex-start;gap:28px}
+.nm3 > div{display:flex;flex-direction:column;min-width:0}
+.nm3 b{font:600 24px/28px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--foreground)}
+.nm3 > div > span{font:var(--t-legenda);color:var(--muted-foreground)}
+.chip-m{position:absolute;z-index:13;height:36px;display:inline-flex;align-items:center;gap:8px;padding:0 14px 0 12px;border-radius:var(--radius-full);font:600 14px/20px Inter,system-ui,sans-serif;white-space:nowrap}
+.band{position:absolute;left:var(--glass-inset);right:var(--glass-inset);z-index:15;border-radius:var(--glass-radius-sm);color:var(--nav-fg);display:flex;align-items:center;gap:12px;padding:10px 8px 10px 14px;
+  box-shadow:var(--glass-shadow)}
+.band .tx{flex:1;min-width:0;display:flex;flex-direction:column}
+.band b{font:600 16px/22px Inter,system-ui,sans-serif}
+.band .tx > span{font:400 14px/20px Inter,system-ui,sans-serif;opacity:0.92}
+/* sheet */
+.scrim{position:absolute;inset:0;background:var(--scrim);z-index:24}
+.scrim.top{z-index:26}
+/* a modal over the body dims the whole screen: the header, the steps and the bars above the body too; the status bar keeps its text */
+.ph:has(.bd .scrim) :is(.hd,.hdx,.stp,.pz,.fila){position:relative}
+.ph:has(.bd .scrim) :is(.hd,.hdx,.stp,.pz,.fila)::after{content:'';position:absolute;inset:0;background:var(--scrim);z-index:30;pointer-events:none}
+.ph:has(.bd .scrim) .sb::before{content:'';position:absolute;inset:0;background:var(--scrim);z-index:-1;pointer-events:none}
+.sh{position:absolute;left:var(--glass-inset);right:var(--glass-inset);bottom:var(--glass-inset);background:var(--surface);border-radius:var(--glass-radius);z-index:25;display:flex;flex-direction:column;overflow:hidden}
+.sh .grip{width:40px;height:5px;border-radius:var(--radius-full);background:var(--border-strong);margin:8px auto 4px;flex:0 0 auto}
+/* a alça da lista das paradas (M07-02, C-157): a folha corta o que passa do topo dela, então o alvo de 48 (.alvo48) começa
+   no topo da folha, 8 acima do traço, e desce, em vez de ficar centrado nele (centrado, sobravam 35 de altura) */
+.sh > .grip.alvo48::after{top:-8px;transform:translateX(-50%)}
+.sh .shh{display:flex;align-items:center;gap:8px;padding:8px 16px}
+.sh .shh h2{margin:0;flex:1;font:var(--t-titulo);letter-spacing:-0.01em}
+.sh.om{box-shadow:var(--shadow-sheet-map),0 -1px 0 var(--card-brd)}
+.sh:has(~ .scrim){z-index:23}
+.sh .bt + .bt,.sh .bt:has(+ .bt){padding-left:16px;padding-right:16px}
+.sh .dk.gl{left:0;right:0;bottom:0;border-radius:0;padding:12px 16px var(--glass-bar-bottom);box-shadow:none}
+/* o respiro no pé de toda folha que flutua (C-152): 26, a área do indicador menos os 8 da margem da folha; o botão de
+   baixo, ou a última linha, fica a 34 do pé */
+.sh > .pe{flex:0 0 var(--glass-bar-bottom)}
+/* toast */
+.toast{position:absolute;left:var(--glass-inset);right:var(--glass-inset);z-index:28;border-radius:var(--glass-radius-sm);border:0;display:flex;align-items:center;gap:12px;padding:14px 16px;font:500 15px/20px Inter,system-ui,sans-serif;color:var(--foreground)}
+.toast > svg{flex:0 0 auto}
+.toast .tx{flex:1}
+.toast .tx > span{display:block;font:400 14px/20px Inter,system-ui,sans-serif;color:var(--muted-foreground)}
+.toast .ac{font:600 15px/20px Inter,system-ui,sans-serif;color:var(--primary);padding:6px 4px}
+/* dialog */
+.dlg{position:absolute;left:24px;right:24px;z-index:27;background:var(--surface);border-radius:var(--glass-radius);padding:24px 20px 16px;border:0}
+.dlg h2{margin:0 0 8px;font:var(--t-titulo);letter-spacing:-0.01em}
+.dlg p{font:400 16px/24px Inter,system-ui,sans-serif;color:var(--muted-foreground)}
+/* map area */
+.map{position:absolute;inset:0;overflow:hidden;background:var(--map-land)}
+/* camera */
+.cam{position:absolute;inset:0;background:var(--x-camera-pe);color:var(--x-camera-texto);z-index:3}
+/* skeleton */
+.sk{background:var(--border);border-radius:var(--radius-skel);display:block}
+/* misc */
+.row{display:flex;align-items:center;gap:8px}
+.gap4{display:flex;flex-direction:column;gap:4px}
+.gap8{display:flex;flex-direction:column;gap:8px}
+.gap12{display:flex;flex-direction:column;gap:12px}
+.gap16{display:flex;flex-direction:column;gap:16px}
+.dv{height:1px;background:var(--border)}
+.lnk{color:var(--primary);font:600 16px/22px Inter,system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.big{font:var(--t-display);font-variant-numeric:tabular-nums;letter-spacing:-0.02em}
+.t-num{font:var(--t-numero);font-variant-numeric:tabular-nums;letter-spacing:-0.01em}
+.t-tit{font:var(--t-titulo)}
+.t-tsm{font:var(--t-titulo-sm)}
+.t-sec{font:var(--t-secundario);color:var(--muted-foreground)}
+.t-leg{font:var(--t-legenda)}
+/* o teclado do iPhone (PA-10, A06): é do sistema; as cores são as do iOS, em excecoes.css (--x-teclado-*) */
+.tkw{position:absolute;left:0;right:0;bottom:0;z-index:30}
+.tkw-b{padding:12px 16px;background:var(--background);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px}
+.tkw-b.rp{border-top-color:transparent}
+.tki,.tkn{height:291px;box-sizing:border-box;background:var(--x-teclado-fundo);color:var(--x-teclado-texto);font-family:-apple-system,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.tki{padding:6px 0 0;display:flex;flex-direction:column;gap:12px}
+.tki-r{display:flex;justify-content:center;gap:6px;padding:0 3px}
+.tki-k{flex:0 0 32.4px;height:42px;border-radius:5px;background:var(--x-teclado-tecla);box-shadow:var(--x-teclado-sombra);font-size:23px;line-height:40px;text-align:center}
+.tki-k.f{background:var(--x-teclado-funcao);display:flex;align-items:center;justify-content:center;font-size:16px;line-height:42px}
+.tki-k.w1{flex-basis:42px}
+.tki-k.w2{flex-basis:88px}
+.tki-k.sp{flex:1 1 auto;font-size:16px;line-height:42px}
+.tki-k.f.ok{background:var(--x-teclado-ok);color:var(--x-teclado-ok-texto);font-weight:400}
+.tki-g{flex:0 0 8px}
+.tk-pe{display:flex;justify-content:space-between;align-items:flex-start;padding:10px 30px 0;color:var(--x-teclado-apoio)}
+.tkn{padding:6px 6px 0}
+.tkn-g{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 6px}
+.tkn-k{height:46px;border-radius:5px;background:var(--x-teclado-tecla);box-shadow:var(--x-teclado-sombra);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:25px;line-height:27px;
+  border:0;padding:0;color:inherit;font-family:inherit;font-weight:400}
+.tkn-k small{font-size:10px;line-height:11px;font-weight:700;letter-spacing:2px;margin-right:-2px}
+.tkn-k.v{background:transparent;box-shadow:none}
+.tkq{height:44px;width:100%;box-sizing:border-box;background:var(--x-teclado-fundo);color:var(--x-teclado-texto);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-family:-apple-system,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;border:0;padding:0}
+.tkq small{font-size:11px;line-height:13px;color:var(--x-teclado-apoio)}
+.tkq b{font-size:17px;line-height:21px;font-weight:400;letter-spacing:.2px}

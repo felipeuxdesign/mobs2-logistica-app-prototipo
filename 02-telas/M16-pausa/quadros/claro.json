@@ -1,0 +1,56 @@
+[
+ {
+  "ref": "M16-00",
+  "kind": "tela",
+  "desc": "os três tipos",
+  "file": "00-tela-iniciar-pausa-os-tres-tipos",
+  "uses_map": true,
+  "tela": "M16",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M16-01",
+  "kind": "tela",
+  "desc": "a pausa correndo",
+  "file": "01-tela-em-pausa-a-pausa-correndo",
+  "uses_map": false,
+  "tela": "M16-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M16-02",
+  "kind": "momento",
+  "desc": "a barra nas outras telas",
+  "file": "02-momento-a-barra-nas-outras-telas",
+  "uses_map": true,
+  "tela": "M16-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M16-03",
+  "kind": "momento",
+  "desc": "retomada",
+  "file": "03-momento-retomada",
+  "uses_map": true,
+  "tela": "M16-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M16-04",
+  "kind": "estado",
+  "desc": "passou da prevista",
+  "file": "04-estado-passou-da-prevista",
+  "uses_map": false,
+  "tela": "M16-01",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M16-05",
+  "kind": "estado",
+  "desc": "fora da janela",
+  "file": "05-estado-fora-da-janela",
+  "uses_map": false,
+  "tela": "M16-01",
+  "contra_o_canvas_px": 0
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "ref": "M06-00",
+  "kind": "tela",
+  "desc": "checklist 0 de 2",
+  "file": "00-tela-checklist-0-de-2",
+  "uses_map": false,
+  "tela": "M06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M06-01",
+  "kind": "momento",
+  "desc": "checklist 2 de 2",
+  "file": "01-momento-checklist-2-de-2",
+  "uses_map": false,
+  "tela": "M06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M06-02",
+  "kind": "momento",
+  "desc": "saindo do pátio",
+  "file": "02-momento-saindo-do-patio",
+  "uses_map": true,
+  "tela": "M06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M06-03",
+  "kind": "momento",
+  "desc": "saída registrada",
+  "file": "03-momento-saida-registrada",
+  "uses_map": true,
+  "tela": "M06",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M06-04",
+  "kind": "estado",
+  "desc": "sem GPS",
+  "file": "04-estado-sem-gps",
+  "uses_map": false,
+  "tela": "M06",
+  "contra_o_canvas_px": 0
+ }
+]

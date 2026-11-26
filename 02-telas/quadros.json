@@ -1,0 +1,2878 @@
+[
+ {
+  "ref": "M01-00",
+  "linha": "M01",
+  "tela": "M01",
+  "tela_nome": "Login",
+  "kind": "tela",
+  "desc": "código gravado, usuário lembrado",
+  "file": "00-tela-codigo-gravado-usuario-lembrado",
+  "uses_map": false,
+  "claro": "M01-login/quadros/claro/png/00-tela-codigo-gravado-usuario-lembrado.png",
+  "escuro": "M01-login/quadros/escuro/png/00-tela-codigo-gravado-usuario-lembrado.png",
+  "antes": "M01-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M01-01",
+  "linha": "M01",
+  "tela": "M01",
+  "tela_nome": "Login",
+  "kind": "momento",
+  "desc": "teclado na senha, o ícone e o nome encolhem",
+  "file": "01-momento-teclado-na-senha-o-icone-e-o-nome-encolhem",
+  "uses_map": false,
+  "claro": "M01-login/quadros/claro/png/01-momento-teclado-na-senha-o-icone-e-o-nome-encolhem.png",
+  "escuro": "M01-login/quadros/escuro/png/01-momento-teclado-na-senha-o-icone-e-o-nome-encolhem.png",
+  "antes": "M01-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M01-02",
+  "linha": "M01",
+  "tela": "M01",
+  "tela_nome": "Login",
+  "kind": "momento",
+  "desc": "entrando",
+  "file": "02-momento-entrando",
+  "uses_map": false,
+  "claro": "M01-login/quadros/claro/png/02-momento-entrando.png",
+  "escuro": "M01-login/quadros/escuro/png/02-momento-entrando.png",
+  "antes": "M01-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M01-03",
+  "linha": "M01",
+  "tela": "M01",
+  "tela_nome": "Login",
+  "kind": "estado",
+  "desc": "usuário ou senha não conferem",
+  "file": "03-estado-usuario-ou-senha-nao-conferem",
+  "uses_map": false,
+  "claro": "M01-login/quadros/claro/png/03-estado-usuario-ou-senha-nao-conferem.png",
+  "escuro": "M01-login/quadros/escuro/png/03-estado-usuario-ou-senha-nao-conferem.png",
+  "antes": "M01-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M01-04",
+  "linha": "M01",
+  "tela": "M01",
+  "tela_nome": "Login",
+  "kind": "estado",
+  "desc": "código da empresa não encontrado",
+  "file": "04-estado-codigo-da-empresa-nao-encontrado",
+  "uses_map": false,
+  "claro": "M01-login/quadros/claro/png/04-estado-codigo-da-empresa-nao-encontrado.png",
+  "escuro": "M01-login/quadros/escuro/png/04-estado-codigo-da-empresa-nao-encontrado.png",
+  "antes": "M01-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M01-05",
+  "linha": "M01",
+  "tela": "M01",
+  "tela_nome": "Login",
+  "kind": "estado",
+  "desc": "sem rede",
+  "file": "05-estado-sem-rede",
+  "uses_map": false,
+  "claro": "M01-login/quadros/claro/png/05-estado-sem-rede.png",
+  "escuro": "M01-login/quadros/escuro/png/05-estado-sem-rede.png",
+  "antes": "M01-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M01-06",
+  "linha": "M01",
+  "tela": "M01",
+  "tela_nome": "Login",
+  "kind": "estado",
+  "desc": "antes de abrir o app: o ícone e o nome na tela de início, que é do iPhone (A11)",
+  "file": "06-estado-antes-de-abrir-o-app-o-icone-e-o-nome-na-tela-de-inicio-que-e",
+  "uses_map": false,
+  "claro": "M01-login/quadros/claro/png/06-estado-antes-de-abrir-o-app-o-icone-e-o-nome-na-tela-de-inicio-que-e.png",
+  "escuro": "M01-login/quadros/escuro/png/06-estado-antes-de-abrir-o-app-o-icone-e-o-nome-na-tela-de-inicio-que-e.png",
+  "antes": "M01-06",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  },
+  "fora_do_prototipo": "cenário do sistema: a tela é do iPhone, e do app só o ícone, o nome e o texto do aviso (A11)"
+ },
+ {
+  "ref": "M02-00",
+  "linha": "M02",
+  "tela": "M02",
+  "tela_nome": "Telefone",
+  "kind": "tela",
+  "desc": "o telefone do cadastro",
+  "file": "00-tela-telefone-o-telefone-do-cadastro",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/00-tela-telefone-o-telefone-do-cadastro.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/00-tela-telefone-o-telefone-do-cadastro.png",
+  "antes": "M02-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-01",
+  "linha": "M02",
+  "tela": "M02",
+  "tela_nome": "Telefone",
+  "kind": "momento",
+  "desc": "enviando o código",
+  "file": "01-momento-enviando-o-codigo",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/01-momento-enviando-o-codigo.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/01-momento-enviando-o-codigo.png",
+  "antes": "M02-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-02",
+  "linha": "M02",
+  "tela": "M02-02",
+  "tela_nome": "Código",
+  "kind": "tela",
+  "desc": "aguardando os 6 dígitos",
+  "file": "02-tela-codigo-aguardando-os-6-digitos",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/02-tela-codigo-aguardando-os-6-digitos.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/02-tela-codigo-aguardando-os-6-digitos.png",
+  "antes": "M02-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-03",
+  "linha": "M02",
+  "tela": "M02-02",
+  "tela_nome": "Código",
+  "kind": "momento",
+  "desc": "três digitados",
+  "file": "03-momento-tres-digitados",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/03-momento-tres-digitados.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/03-momento-tres-digitados.png",
+  "antes": "M02-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-04",
+  "linha": "M02",
+  "tela": "M02-02",
+  "tela_nome": "Código",
+  "kind": "momento",
+  "desc": "conferindo",
+  "file": "04-momento-conferindo",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/04-momento-conferindo.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/04-momento-conferindo.png",
+  "antes": "M02-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-05",
+  "linha": "M02",
+  "tela": "M02-02",
+  "tela_nome": "Código",
+  "kind": "momento",
+  "desc": "reenviar liberado",
+  "file": "05-momento-reenviar-liberado",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/05-momento-reenviar-liberado.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/05-momento-reenviar-liberado.png",
+  "antes": "M02-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-06",
+  "linha": "M02",
+  "tela": "M02-06",
+  "tela_nome": "Senha",
+  "kind": "tela",
+  "desc": "senha vazia",
+  "file": "06-tela-senha-senha-vazia",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/06-tela-senha-senha-vazia.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/06-tela-senha-senha-vazia.png",
+  "antes": "M02-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-07",
+  "linha": "M02",
+  "tela": "M02-06",
+  "tela_nome": "Senha",
+  "kind": "momento",
+  "desc": "3 de 5 regras",
+  "file": "07-momento-3-de-5-regras",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/07-momento-3-de-5-regras.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/07-momento-3-de-5-regras.png",
+  "antes": "M02-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-08",
+  "linha": "M02",
+  "tela": "M02-06",
+  "tela_nome": "Senha",
+  "kind": "momento",
+  "desc": "pronta pra salvar",
+  "file": "08-momento-pronta-pra-salvar",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/08-momento-pronta-pra-salvar.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/08-momento-pronta-pra-salvar.png",
+  "antes": "M02-08",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-09",
+  "linha": "M02",
+  "tela": "M02",
+  "tela_nome": "Telefone",
+  "kind": "estado",
+  "desc": "cadastro sem telefone",
+  "file": "09-estado-cadastro-sem-telefone",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/09-estado-cadastro-sem-telefone.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/09-estado-cadastro-sem-telefone.png",
+  "antes": "M02-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-10",
+  "linha": "M02",
+  "tela": "M02-02",
+  "tela_nome": "Código",
+  "kind": "estado",
+  "desc": "código errado",
+  "file": "10-estado-codigo-errado",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/10-estado-codigo-errado.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/10-estado-codigo-errado.png",
+  "antes": "M02-10",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-11",
+  "linha": "M02",
+  "tela": "M02-02",
+  "tela_nome": "Código",
+  "kind": "estado",
+  "desc": "três tentativas sem sucesso",
+  "file": "11-estado-tres-tentativas-sem-sucesso",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/11-estado-tres-tentativas-sem-sucesso.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/11-estado-tres-tentativas-sem-sucesso.png",
+  "antes": "M02-11",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M02-12",
+  "linha": "M02",
+  "tela": "M02-06",
+  "tela_nome": "Senha",
+  "kind": "estado",
+  "desc": "as duas não conferem",
+  "file": "12-estado-as-duas-nao-conferem",
+  "uses_map": false,
+  "claro": "M02-login-o-primeiro-acesso/quadros/claro/png/12-estado-as-duas-nao-conferem.png",
+  "escuro": "M02-login-o-primeiro-acesso/quadros/escuro/png/12-estado-as-duas-nao-conferem.png",
+  "antes": "M02-12",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M03-00",
+  "linha": "M03",
+  "tela": "M03",
+  "tela_nome": "Identificação",
+  "kind": "tela",
+  "desc": "preenchida",
+  "file": "00-tela-identificacao-preenchida",
+  "uses_map": false,
+  "claro": "M03-login-recuperar-a-senha/quadros/claro/png/00-tela-identificacao-preenchida.png",
+  "escuro": "M03-login-recuperar-a-senha/quadros/escuro/png/00-tela-identificacao-preenchida.png",
+  "antes": "M03-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M03-01",
+  "linha": "M03",
+  "tela": "M03-01",
+  "tela_nome": "Código",
+  "kind": "tela",
+  "desc": "aguardando os 6 dígitos",
+  "file": "01-tela-codigo-aguardando-os-6-digitos",
+  "uses_map": false,
+  "claro": "M03-login-recuperar-a-senha/quadros/claro/png/01-tela-codigo-aguardando-os-6-digitos.png",
+  "escuro": "M03-login-recuperar-a-senha/quadros/escuro/png/01-tela-codigo-aguardando-os-6-digitos.png",
+  "antes": "M03-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M03-02",
+  "linha": "M03",
+  "tela": "M03-02",
+  "tela_nome": "Nova senha",
+  "kind": "tela",
+  "desc": "pronta pra salvar",
+  "file": "02-tela-nova-senha-pronta-pra-salvar",
+  "uses_map": false,
+  "claro": "M03-login-recuperar-a-senha/quadros/claro/png/02-tela-nova-senha-pronta-pra-salvar.png",
+  "escuro": "M03-login-recuperar-a-senha/quadros/escuro/png/02-tela-nova-senha-pronta-pra-salvar.png",
+  "antes": "M03-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M03-03",
+  "linha": "M03",
+  "tela": "M03-02",
+  "tela_nome": "Nova senha",
+  "kind": "momento",
+  "desc": "de volta ao login",
+  "file": "03-momento-de-volta-ao-login",
+  "uses_map": false,
+  "claro": "M03-login-recuperar-a-senha/quadros/claro/png/03-momento-de-volta-ao-login.png",
+  "escuro": "M03-login-recuperar-a-senha/quadros/escuro/png/03-momento-de-volta-ao-login.png",
+  "antes": "M03-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M03-04",
+  "linha": "M03",
+  "tela": "M03",
+  "tela_nome": "Identificação",
+  "kind": "estado",
+  "desc": "dados não conferem",
+  "file": "04-estado-dados-nao-conferem",
+  "uses_map": false,
+  "claro": "M03-login-recuperar-a-senha/quadros/claro/png/04-estado-dados-nao-conferem.png",
+  "escuro": "M03-login-recuperar-a-senha/quadros/escuro/png/04-estado-dados-nao-conferem.png",
+  "antes": "M03-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M03-05",
+  "linha": "M03",
+  "tela": "M03-01",
+  "tela_nome": "Código",
+  "kind": "estado",
+  "desc": "código errado",
+  "file": "05-estado-codigo-errado",
+  "uses_map": false,
+  "claro": "M03-login-recuperar-a-senha/quadros/claro/png/05-estado-codigo-errado.png",
+  "escuro": "M03-login-recuperar-a-senha/quadros/escuro/png/05-estado-codigo-errado.png",
+  "antes": "M03-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-00",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "tela",
+  "desc": "06:32, a R-014 não iniciada",
+  "file": "00-tela-atividades-do-dia-06-32-a-r-014-nao-iniciada",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/00-tela-atividades-do-dia-06-32-a-r-014-nao-iniciada.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/00-tela-atividades-do-dia-06-32-a-r-014-nao-iniciada.png",
+  "antes": "M04-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-01",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "momento",
+  "desc": "11:21, em andamento",
+  "file": "01-momento-11-21-em-andamento",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/01-momento-11-21-em-andamento.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/01-momento-11-21-em-andamento.png",
+  "antes": "M04-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-02",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "momento",
+  "desc": "12:51, concluída",
+  "file": "02-momento-12-51-concluida",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/02-momento-12-51-concluida.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/02-momento-12-51-concluida.png",
+  "antes": "M04-02",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-03",
+  "linha": "M04",
+  "tela": "M04-03",
+  "tela_nome": "Perfil",
+  "kind": "tela",
+  "desc": "12:51, a rota concluída",
+  "file": "03-tela-perfil-12-51-a-rota-concluida",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/03-tela-perfil-12-51-a-rota-concluida.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/03-tela-perfil-12-51-a-rota-concluida.png",
+  "antes": "M04-03",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-04",
+  "linha": "M04",
+  "tela": "M04-03",
+  "tela_nome": "Perfil",
+  "kind": "momento",
+  "desc": "Escuro escolhido",
+  "file": "04-momento-escuro-escolhido",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/04-momento-escuro-escolhido.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/04-momento-escuro-escolhido.png",
+  "antes": "M04-04",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-05",
+  "linha": "M04",
+  "tela": "M04-03",
+  "tela_nome": "Perfil",
+  "kind": "momento",
+  "desc": "sair, confirmar",
+  "file": "05-momento-sair-confirmar",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/05-momento-sair-confirmar.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/05-momento-sair-confirmar.png",
+  "antes": "M04-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-06",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "sem rede, 2 na fila",
+  "file": "06-estado-sem-rede-2-na-fila",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/06-estado-sem-rede-2-na-fila.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/06-estado-sem-rede-2-na-fila.png",
+  "antes": "M04-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-07",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "sem rota hoje",
+  "file": "07-estado-sem-rota-hoje",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/07-estado-sem-rota-hoje.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/07-estado-sem-rota-hoje.png",
+  "antes": "M04-07",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-08",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "carregando",
+  "file": "08-estado-carregando",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/08-estado-carregando.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/08-estado-carregando.png",
+  "antes": "M04-08",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-09",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "viagem já assumida",
+  "file": "09-estado-viagem-ja-assumida",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/09-estado-viagem-ja-assumida.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/09-estado-viagem-ja-assumida.png",
+  "antes": "M04-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-10",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "três rotas no dia",
+  "file": "10-estado-tres-rotas-no-dia",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/10-estado-tres-rotas-no-dia.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/10-estado-tres-rotas-no-dia.png",
+  "antes": "M04-10",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-11",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "cinco rotas, nenhuma iniciada",
+  "file": "11-estado-cinco-rotas-nenhuma-iniciada",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/11-estado-cinco-rotas-nenhuma-iniciada.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/11-estado-cinco-rotas-nenhuma-iniciada.png",
+  "antes": "M04-11",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-12",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "cinco rotas, o fim da lista",
+  "file": "12-estado-cinco-rotas-o-fim-da-lista",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/12-estado-cinco-rotas-o-fim-da-lista.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/12-estado-cinco-rotas-o-fim-da-lista.png",
+  "antes": "M04-12",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-13",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "cinco rotas, com o filtro",
+  "file": "13-estado-cinco-rotas-com-o-filtro",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/13-estado-cinco-rotas-com-o-filtro.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/13-estado-cinco-rotas-com-o-filtro.png",
+  "antes": "M04-13",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-14",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "reprogramada",
+  "file": "14-estado-reprogramada",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/14-estado-reprogramada.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/14-estado-reprogramada.png",
+  "antes": "M04-14",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-15",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "rota cancelada",
+  "file": "15-estado-rota-cancelada",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/15-estado-rota-cancelada.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/15-estado-rota-cancelada.png",
+  "antes": "M04-15",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-16",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "sem a localização",
+  "file": "16-estado-sem-a-localizacao",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/16-estado-sem-a-localizacao.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/16-estado-sem-a-localizacao.png",
+  "antes": "M04-16",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-17",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "a agenda não carrega",
+  "file": "17-estado-a-agenda-nao-carrega",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/17-estado-a-agenda-nao-carrega.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/17-estado-a-agenda-nao-carrega.png",
+  "antes": "M04-17",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-18",
+  "linha": "M04",
+  "tela": "M04-03",
+  "tela_nome": "Perfil",
+  "kind": "estado",
+  "desc": "rota em andamento",
+  "file": "18-estado-rota-em-andamento",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/18-estado-rota-em-andamento.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/18-estado-rota-em-andamento.png",
+  "antes": "M04-18",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-19",
+  "linha": "M04",
+  "tela": "M04-03",
+  "tela_nome": "Perfil",
+  "kind": "estado",
+  "desc": "registros no aparelho",
+  "file": "19-estado-registros-no-aparelho",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/19-estado-registros-no-aparelho.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/19-estado-registros-no-aparelho.png",
+  "antes": "M04-19",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M04-20",
+  "linha": "M04",
+  "tela": "M04",
+  "tela_nome": "Atividades do dia",
+  "kind": "estado",
+  "desc": "rota com coleta pelo embarcado",
+  "file": "20-estado-rota-com-coleta-pelo-embarcado",
+  "uses_map": false,
+  "claro": "M04-atividades-do-dia/quadros/claro/png/20-estado-rota-com-coleta-pelo-embarcado.png",
+  "escuro": "M04-atividades-do-dia/quadros/escuro/png/20-estado-rota-com-coleta-pelo-embarcado.png",
+  "antes": "M04-20",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-00",
+  "linha": "M05",
+  "tela": "M05",
+  "tela_nome": "Preview da rota",
+  "kind": "tela",
+  "desc": "o traçado inteiro",
+  "file": "00-tela-preview-da-rota-o-tracado-inteiro",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/00-tela-preview-da-rota-o-tracado-inteiro.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/00-tela-preview-da-rota-o-tracado-inteiro.png",
+  "antes": "M05-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-01",
+  "linha": "M05",
+  "tela": "M05",
+  "tela_nome": "Preview da rota",
+  "kind": "momento",
+  "desc": "as 10 paradas abertas",
+  "file": "01-momento-as-10-paradas-abertas",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/01-momento-as-10-paradas-abertas.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/01-momento-as-10-paradas-abertas.png",
+  "antes": "M05-01",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-02",
+  "linha": "M05",
+  "tela": "M05-02",
+  "tela_nome": "Selecionar veículo",
+  "kind": "tela",
+  "desc": "o previsto marcado",
+  "file": "02-tela-selecionar-veiculo-o-previsto-marcado",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/02-tela-selecionar-veiculo-o-previsto-marcado.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/02-tela-selecionar-veiculo-o-previsto-marcado.png",
+  "antes": "M05-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-03",
+  "linha": "M05",
+  "tela": "M05-02",
+  "tela_nome": "Selecionar veículo",
+  "kind": "momento",
+  "desc": "outro veículo",
+  "file": "03-momento-outro-veiculo",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/03-momento-outro-veiculo.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/03-momento-outro-veiculo.png",
+  "antes": "M05-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-04",
+  "linha": "M05",
+  "tela": "M05-02",
+  "tela_nome": "Selecionar veículo",
+  "kind": "momento",
+  "desc": "teclado no hodômetro",
+  "file": "04-momento-teclado-no-hodometro",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/04-momento-teclado-no-hodometro.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/04-momento-teclado-no-hodometro.png",
+  "antes": "M05-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-05",
+  "linha": "M05",
+  "tela": "M05-05",
+  "tela_nome": "Selecionar equipe",
+  "kind": "tela",
+  "desc": "o auxiliar da escala",
+  "file": "05-tela-selecionar-equipe-o-auxiliar-da-escala",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/05-tela-selecionar-equipe-o-auxiliar-da-escala.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/05-tela-selecionar-equipe-o-auxiliar-da-escala.png",
+  "antes": "M05-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-06",
+  "linha": "M05",
+  "tela": "M05-05",
+  "tela_nome": "Selecionar equipe",
+  "kind": "momento",
+  "desc": "dois auxiliares",
+  "file": "06-momento-dois-auxiliares",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/06-momento-dois-auxiliares.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/06-momento-dois-auxiliares.png",
+  "antes": "M05-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-07",
+  "linha": "M05",
+  "tela": "M05-05",
+  "tela_nome": "Selecionar equipe",
+  "kind": "momento",
+  "desc": "sem auxiliar",
+  "file": "07-momento-sem-auxiliar",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/07-momento-sem-auxiliar.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/07-momento-sem-auxiliar.png",
+  "antes": "M05-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-08",
+  "linha": "M05",
+  "tela": "M05-02",
+  "tela_nome": "Selecionar veículo",
+  "kind": "estado",
+  "desc": "hodômetro fora da conta",
+  "file": "08-estado-hodometro-fora-da-conta",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/08-estado-hodometro-fora-da-conta.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/08-estado-hodometro-fora-da-conta.png",
+  "antes": "M05-08",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-09",
+  "linha": "M05",
+  "tela": "M05-02",
+  "tela_nome": "Selecionar veículo",
+  "kind": "estado",
+  "desc": "teclado na justificativa",
+  "file": "09-estado-teclado-na-justificativa",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/09-estado-teclado-na-justificativa.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/09-estado-teclado-na-justificativa.png",
+  "antes": "M05-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M05-10",
+  "linha": "M05",
+  "tela": "M05-02",
+  "tela_nome": "Selecionar veículo",
+  "kind": "estado",
+  "desc": "veículo em outra viagem",
+  "file": "10-estado-veiculo-em-outra-viagem",
+  "uses_map": false,
+  "claro": "M05-pre-rota/quadros/claro/png/10-estado-veiculo-em-outra-viagem.png",
+  "escuro": "M05-pre-rota/quadros/escuro/png/10-estado-veiculo-em-outra-viagem.png",
+  "antes": "M05-10",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M06-00",
+  "linha": "M06",
+  "tela": "M06",
+  "tela_nome": "Saída da UO",
+  "kind": "tela",
+  "desc": "checklist 0 de 2",
+  "file": "00-tela-checklist-0-de-2",
+  "uses_map": false,
+  "claro": "M06-saida-da-uo/quadros/claro/png/00-tela-checklist-0-de-2.png",
+  "escuro": "M06-saida-da-uo/quadros/escuro/png/00-tela-checklist-0-de-2.png",
+  "antes": "M06-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M06-01",
+  "linha": "M06",
+  "tela": "M06",
+  "tela_nome": "Saída da UO",
+  "kind": "momento",
+  "desc": "checklist 2 de 2",
+  "file": "01-momento-checklist-2-de-2",
+  "uses_map": false,
+  "claro": "M06-saida-da-uo/quadros/claro/png/01-momento-checklist-2-de-2.png",
+  "escuro": "M06-saida-da-uo/quadros/escuro/png/01-momento-checklist-2-de-2.png",
+  "antes": "M06-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M06-02",
+  "linha": "M06",
+  "tela": "M06",
+  "tela_nome": "Saída da UO",
+  "kind": "momento",
+  "desc": "saindo do pátio",
+  "file": "02-momento-saindo-do-patio",
+  "uses_map": true,
+  "claro": "M06-saida-da-uo/quadros/claro/png/02-momento-saindo-do-patio.png",
+  "escuro": "M06-saida-da-uo/quadros/escuro/png/02-momento-saindo-do-patio.png",
+  "antes": "M06-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M06-03",
+  "linha": "M06",
+  "tela": "M06",
+  "tela_nome": "Saída da UO",
+  "kind": "momento",
+  "desc": "saída registrada",
+  "file": "03-momento-saida-registrada",
+  "uses_map": true,
+  "claro": "M06-saida-da-uo/quadros/claro/png/03-momento-saida-registrada.png",
+  "escuro": "M06-saida-da-uo/quadros/escuro/png/03-momento-saida-registrada.png",
+  "antes": "M06-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M06-04",
+  "linha": "M06",
+  "tela": "M06",
+  "tela_nome": "Saída da UO",
+  "kind": "estado",
+  "desc": "sem GPS",
+  "file": "04-estado-sem-gps",
+  "uses_map": false,
+  "claro": "M06-saida-da-uo/quadros/claro/png/04-estado-sem-gps.png",
+  "escuro": "M06-saida-da-uo/quadros/escuro/png/04-estado-sem-gps.png",
+  "antes": "M06-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-00",
+  "linha": "M07",
+  "tela": "M07",
+  "tela_nome": "Em deslocamento",
+  "kind": "tela",
+  "desc": "rumo à parada 9",
+  "file": "00-tela-em-deslocamento-rumo-a-parada-9",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/00-tela-em-deslocamento-rumo-a-parada-9.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/00-tela-em-deslocamento-rumo-a-parada-9.png",
+  "antes": "M07-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-01",
+  "linha": "M07",
+  "tela": "M07",
+  "tela_nome": "Em deslocamento",
+  "kind": "momento",
+  "desc": "cheguei longe da parada",
+  "file": "01-momento-cheguei-longe-da-parada",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/01-momento-cheguei-longe-da-parada.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/01-momento-cheguei-longe-da-parada.png",
+  "antes": "M07-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-02",
+  "linha": "M07",
+  "tela": "M07-02",
+  "tela_nome": "Acompanhamento",
+  "kind": "tela",
+  "desc": "lista de paradas no meio",
+  "file": "02-tela-acompanhamento-lista-de-paradas-no-meio",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/02-tela-acompanhamento-lista-de-paradas-no-meio.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/02-tela-acompanhamento-lista-de-paradas-no-meio.png",
+  "antes": "M07-02",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-03",
+  "linha": "M07",
+  "tela": "M07-02",
+  "tela_nome": "Acompanhamento",
+  "kind": "momento",
+  "desc": "lista de paradas recolhida",
+  "file": "03-momento-lista-de-paradas-recolhida",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/03-momento-lista-de-paradas-recolhida.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/03-momento-lista-de-paradas-recolhida.png",
+  "antes": "M07-03",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-04",
+  "linha": "M07",
+  "tela": "M07-02",
+  "tela_nome": "Acompanhamento",
+  "kind": "momento",
+  "desc": "lista de paradas aberta",
+  "file": "04-momento-lista-de-paradas-aberta",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/04-momento-lista-de-paradas-aberta.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/04-momento-lista-de-paradas-aberta.png",
+  "antes": "M07-04",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-05",
+  "linha": "M07",
+  "tela": "M07-02",
+  "tela_nome": "Acompanhamento",
+  "kind": "momento",
+  "desc": "parada tocada no mapa",
+  "file": "05-momento-parada-tocada-no-mapa",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/05-momento-parada-tocada-no-mapa.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/05-momento-parada-tocada-no-mapa.png",
+  "antes": "M07-05",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-06",
+  "linha": "M07",
+  "tela": "M07",
+  "tela_nome": "Em deslocamento",
+  "kind": "estado",
+  "desc": "a próxima passa da janela",
+  "file": "06-estado-a-proxima-passa-da-janela",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/06-estado-a-proxima-passa-da-janela.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/06-estado-a-proxima-passa-da-janela.png",
+  "antes": "M07-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-07",
+  "linha": "M07",
+  "tela": "M07-02",
+  "tela_nome": "Acompanhamento",
+  "kind": "estado",
+  "desc": "parada 4 fechada pelo embarcado",
+  "file": "07-estado-parada-4-fechada-pelo-embarcado",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/07-estado-parada-4-fechada-pelo-embarcado.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/07-estado-parada-4-fechada-pelo-embarcado.png",
+  "antes": "M07-07",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-08",
+  "linha": "M07",
+  "tela": "M07",
+  "tela_nome": "Em deslocamento",
+  "kind": "estado",
+  "desc": "antes da refeição prevista",
+  "file": "08-estado-antes-da-refeicao-prevista",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/08-estado-antes-da-refeicao-prevista.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/08-estado-antes-da-refeicao-prevista.png",
+  "antes": "M07-08",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-09",
+  "linha": "M07",
+  "tela": "M07",
+  "tela_nome": "Em deslocamento",
+  "kind": "estado",
+  "desc": "parado, perto da hora da refeição",
+  "file": "09-estado-parado-perto-da-hora-da-refeicao",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/09-estado-parado-perto-da-hora-da-refeicao.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/09-estado-parado-perto-da-hora-da-refeicao.png",
+  "antes": "M07-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M07-10",
+  "linha": "M07",
+  "tela": "M07-02",
+  "tela_nome": "Acompanhamento",
+  "kind": "estado",
+  "desc": "na parada, depois do Voltar",
+  "file": "10-estado-na-parada-depois-do-voltar",
+  "uses_map": true,
+  "claro": "M07-em-deslocamento/quadros/claro/png/10-estado-na-parada-depois-do-voltar.png",
+  "escuro": "M07-em-deslocamento/quadros/escuro/png/10-estado-na-parada-depois-do-voltar.png",
+  "antes": "M07-10",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-00",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "tela",
+  "desc": "rumo à parada 9",
+  "file": "00-tela-navegacao-no-mapa-rumo-a-parada-9",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/00-tela-navegacao-no-mapa-rumo-a-parada-9.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/00-tela-navegacao-no-mapa-rumo-a-parada-9.png",
+  "antes": "M08-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-01",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "momento",
+  "desc": "ocioso até a 1ª parada",
+  "file": "01-momento-ocioso-ate-a-1a-parada",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/01-momento-ocioso-ate-a-1a-parada.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/01-momento-ocioso-ate-a-1a-parada.png",
+  "antes": "M08-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-02",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "momento",
+  "desc": "acima do limite",
+  "file": "02-momento-acima-do-limite",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/02-momento-acima-do-limite.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/02-momento-acima-do-limite.png",
+  "antes": "M08-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-03",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "momento",
+  "desc": "chegada na cerca",
+  "file": "03-momento-chegada-na-cerca",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/03-momento-chegada-na-cerca.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/03-momento-chegada-na-cerca.png",
+  "antes": "M08-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-04",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "momento",
+  "desc": "rumo à UO",
+  "file": "04-momento-rumo-a-uo",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/04-momento-rumo-a-uo.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/04-momento-rumo-a-uo.png",
+  "antes": "M08-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-05",
+  "linha": "M08",
+  "tela": "M08-05",
+  "tela_nome": "Alerta de área",
+  "kind": "tela",
+  "desc": "dentro da A-01",
+  "file": "05-tela-alerta-de-area-dentro-da-a-01",
+  "uses_map": false,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/05-tela-alerta-de-area-dentro-da-a-01.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/05-tela-alerta-de-area-dentro-da-a-01.png",
+  "antes": "M08-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-06",
+  "linha": "M08",
+  "tela": "M08-05",
+  "tela_nome": "Alerta de área",
+  "kind": "momento",
+  "desc": "saiu da área",
+  "file": "06-momento-saiu-da-area",
+  "uses_map": false,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/06-momento-saiu-da-area.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/06-momento-saiu-da-area.png",
+  "antes": "M08-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-15",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "momento",
+  "desc": "chegada na cerca da 1ª parada",
+  "file": "15-momento-chegada-na-cerca-da-1a-parada",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/15-momento-chegada-na-cerca-da-1a-parada.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/15-momento-chegada-na-cerca-da-1a-parada.png",
+  "antes": "M08-15",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-07",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "estado",
+  "desc": "alerta de área, andando",
+  "file": "07-estado-alerta-de-area-andando",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/07-estado-alerta-de-area-andando.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/07-estado-alerta-de-area-andando.png",
+  "antes": "M08-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-08",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "estado",
+  "desc": "sem GPS",
+  "file": "08-estado-sem-gps",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/08-estado-sem-gps.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/08-estado-sem-gps.png",
+  "antes": "M08-08",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-09",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "estado",
+  "desc": "sem rede",
+  "file": "09-estado-sem-rede",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/09-estado-sem-rede.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/09-estado-sem-rede.png",
+  "antes": "M08-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-10",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "estado",
+  "desc": "fora da janela",
+  "file": "10-estado-fora-da-janela",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/10-estado-fora-da-janela.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/10-estado-fora-da-janela.png",
+  "antes": "M08-10",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-11",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "estado",
+  "desc": "recalculando a rota",
+  "file": "11-estado-recalculando-a-rota",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/11-estado-recalculando-a-rota.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/11-estado-recalculando-a-rota.png",
+  "antes": "M08-11",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-12",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "estado",
+  "desc": "via sem limite",
+  "file": "12-estado-via-sem-limite",
+  "uses_map": true,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/12-estado-via-sem-limite.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/12-estado-via-sem-limite.png",
+  "antes": "M08-12",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M08-13",
+  "linha": "M08",
+  "tela": "M08-05",
+  "tela_nome": "Alerta de área",
+  "kind": "estado",
+  "desc": "alerta de área com o app fechado: o aviso do sistema, na tela bloqueada",
+  "file": "13-estado-alerta-de-area-com-o-app-fechado-o-aviso-do-sistema-na-tela",
+  "uses_map": false,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/13-estado-alerta-de-area-com-o-app-fechado-o-aviso-do-sistema-na-tela.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/13-estado-alerta-de-area-com-o-app-fechado-o-aviso-do-sistema-na-tela.png",
+  "antes": "M08-13",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  },
+  "fora_do_prototipo": "cenário do sistema: a tela é do iPhone, e do app só o ícone, o nome e o texto do aviso (A11)"
+ },
+ {
+  "ref": "M08-14",
+  "linha": "M08",
+  "tela": "M08",
+  "tela_nome": "Navegação no mapa",
+  "kind": "estado",
+  "desc": "fora da janela com o app fechado: o aviso do sistema, na tela bloqueada",
+  "file": "14-estado-fora-da-janela-com-o-app-fechado-o-aviso-do-sistema-na-tela",
+  "uses_map": false,
+  "claro": "M08-em-deslocamento-a-navegacao/quadros/claro/png/14-estado-fora-da-janela-com-o-app-fechado-o-aviso-do-sistema-na-tela.png",
+  "escuro": "M08-em-deslocamento-a-navegacao/quadros/escuro/png/14-estado-fora-da-janela-com-o-app-fechado-o-aviso-do-sistema-na-tela.png",
+  "antes": "M08-14",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  },
+  "fora_do_prototipo": "cenário do sistema: a tela é do iPhone, e do app só o ícone, o nome e o texto do aviso (A11)"
+ },
+ {
+  "ref": "M09-00",
+  "linha": "M09",
+  "tela": "M09",
+  "tela_nome": "Na parada",
+  "kind": "tela",
+  "desc": "parada 9, chegou às 11:31",
+  "file": "00-tela-na-parada-parada-9-chegou-as-11-31",
+  "uses_map": false,
+  "claro": "M09-na-parada/quadros/claro/png/00-tela-na-parada-parada-9-chegou-as-11-31.png",
+  "escuro": "M09-na-parada/quadros/escuro/png/00-tela-na-parada-parada-9-chegou-as-11-31.png",
+  "antes": "M09-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M09-01",
+  "linha": "M09",
+  "tela": "M09",
+  "tela_nome": "Na parada",
+  "kind": "momento",
+  "desc": "uma de duas registrada",
+  "file": "01-momento-uma-de-duas-registrada",
+  "uses_map": false,
+  "claro": "M09-na-parada/quadros/claro/png/01-momento-uma-de-duas-registrada.png",
+  "escuro": "M09-na-parada/quadros/escuro/png/01-momento-uma-de-duas-registrada.png",
+  "antes": "M09-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M09-02",
+  "linha": "M09",
+  "tela": "M09",
+  "tela_nome": "Na parada",
+  "kind": "estado",
+  "desc": "chegou fora da cerca",
+  "file": "02-estado-chegou-fora-da-cerca",
+  "uses_map": false,
+  "claro": "M09-na-parada/quadros/claro/png/02-estado-chegou-fora-da-cerca.png",
+  "escuro": "M09-na-parada/quadros/escuro/png/02-estado-chegou-fora-da-cerca.png",
+  "antes": "M09-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M09-03",
+  "linha": "M09",
+  "tela": "M09",
+  "tela_nome": "Na parada",
+  "kind": "estado",
+  "desc": "chegou fora da janela",
+  "file": "03-estado-chegou-fora-da-janela",
+  "uses_map": false,
+  "claro": "M09-na-parada/quadros/claro/png/03-estado-chegou-fora-da-janela.png",
+  "escuro": "M09-na-parada/quadros/escuro/png/03-estado-chegou-fora-da-janela.png",
+  "antes": "M09-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M09-04",
+  "linha": "M09",
+  "tela": "M09",
+  "tela_nome": "Na parada",
+  "kind": "estado",
+  "desc": "parada fechada pelo embarcado",
+  "file": "04-estado-parada-fechada-pelo-embarcado",
+  "uses_map": false,
+  "claro": "M09-na-parada/quadros/claro/png/04-estado-parada-fechada-pelo-embarcado.png",
+  "escuro": "M09-na-parada/quadros/escuro/png/04-estado-parada-fechada-pelo-embarcado.png",
+  "antes": "M09-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-00",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "tela",
+  "desc": "canhotos e assinatura por fazer",
+  "file": "00-tela-registrar-entrega-canhotos-e-assinatura-por-fazer",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/00-tela-registrar-entrega-canhotos-e-assinatura-por-fazer.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/00-tela-registrar-entrega-canhotos-e-assinatura-por-fazer.png",
+  "antes": "M10-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-01",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "câmera do canhoto, 1 de 2",
+  "file": "01-momento-camera-do-canhoto-1-de-2",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/01-momento-camera-do-canhoto-1-de-2.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/01-momento-camera-do-canhoto-1-de-2.png",
+  "antes": "M10-01",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-02",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "a foto pra conferir",
+  "file": "02-momento-a-foto-pra-conferir",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/02-momento-a-foto-pra-conferir.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/02-momento-a-foto-pra-conferir.png",
+  "antes": "M10-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-03",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "um canhoto tirado, falta o outro",
+  "file": "03-momento-um-canhoto-tirado-falta-o-outro",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/03-momento-um-canhoto-tirado-falta-o-outro.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/03-momento-um-canhoto-tirado-falta-o-outro.png",
+  "antes": "M10-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-04",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "quem recebeu, em branco",
+  "file": "04-momento-quem-recebeu-em-branco",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/04-momento-quem-recebeu-em-branco.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/04-momento-quem-recebeu-em-branco.png",
+  "antes": "M10-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-05",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "teclado no nome",
+  "file": "05-momento-teclado-no-nome",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/05-momento-teclado-no-nome.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/05-momento-teclado-no-nome.png",
+  "antes": "M10-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-06",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "nome escrito e assinado",
+  "file": "06-momento-nome-escrito-e-assinado",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/06-momento-nome-escrito-e-assinado.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/06-momento-nome-escrito-e-assinado.png",
+  "antes": "M10-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-07",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "pronto pra registrar",
+  "file": "07-momento-pronto-pra-registrar",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/07-momento-pronto-pra-registrar.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/07-momento-pronto-pra-registrar.png",
+  "antes": "M10-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-08",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "a foto aberta, com o Tirar outra",
+  "file": "08-momento-a-foto-aberta-com-o-tirar-outra",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/08-momento-a-foto-aberta-com-o-tirar-outra.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/08-momento-a-foto-aberta-com-o-tirar-outra.png",
+  "antes": "M10-08",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-09",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "registrado",
+  "file": "09-momento-registrado",
+  "uses_map": true,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/09-momento-registrado.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/09-momento-registrado.png",
+  "antes": "M10-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-13",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "momento",
+  "desc": "câmera do canhoto, 2 de 2, com o primeiro guardado",
+  "file": "13-momento-camera-do-canhoto-2-de-2-com-o-primeiro-guardado",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/13-momento-camera-do-canhoto-2-de-2-com-o-primeiro-guardado.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/13-momento-camera-do-canhoto-2-de-2-com-o-primeiro-guardado.png",
+  "antes": "M10-13",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-10",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "estado",
+  "desc": "entrega parcial",
+  "file": "10-estado-entrega-parcial",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/10-estado-entrega-parcial.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/10-estado-entrega-parcial.png",
+  "antes": "M10-10",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-11",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "estado",
+  "desc": "nenhuma entregue",
+  "file": "11-estado-nenhuma-entregue",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/11-estado-nenhuma-entregue.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/11-estado-nenhuma-entregue.png",
+  "antes": "M10-11",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M10-12",
+  "linha": "M10",
+  "tela": "M10",
+  "tela_nome": "Registrar entrega",
+  "kind": "estado",
+  "desc": "sem rede",
+  "file": "12-estado-sem-rede",
+  "uses_map": false,
+  "claro": "M10-na-parada-a-entrega/quadros/claro/png/12-estado-sem-rede.png",
+  "escuro": "M10-na-parada-a-entrega/quadros/escuro/png/12-estado-sem-rede.png",
+  "antes": "M10-12",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-00",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "tela",
+  "desc": "os motivos",
+  "file": "00-tela-os-motivos",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/00-tela-os-motivos.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/00-tela-os-motivos.png",
+  "antes": "M11-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-01",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "busca",
+  "file": "01-momento-busca",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/01-momento-busca.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/01-momento-busca.png",
+  "antes": "M11-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-02",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "motivo com foto",
+  "file": "02-momento-motivo-com-foto",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/02-momento-motivo-com-foto.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/02-momento-motivo-com-foto.png",
+  "antes": "M11-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-03",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "câmera da situação",
+  "file": "03-momento-camera-da-situacao",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/03-momento-camera-da-situacao.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/03-momento-camera-da-situacao.png",
+  "antes": "M11-03",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-12",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "a foto da situação pra conferir",
+  "file": "12-momento-a-foto-da-situacao-pra-conferir",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/12-momento-a-foto-da-situacao-pra-conferir.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/12-momento-a-foto-da-situacao-pra-conferir.png",
+  "antes": null,
+  "mudou_nesta_rodada": "novo",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-04",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "câmera da fachada",
+  "file": "04-momento-camera-da-fachada",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/04-momento-camera-da-fachada.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/04-momento-camera-da-fachada.png",
+  "antes": "M11-04",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-13",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "a foto da fachada pra conferir",
+  "file": "13-momento-a-foto-da-fachada-pra-conferir",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/13-momento-a-foto-da-fachada-pra-conferir.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/13-momento-a-foto-da-fachada-pra-conferir.png",
+  "antes": null,
+  "mudou_nesta_rodada": "novo",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-05",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "teclado na observação",
+  "file": "05-momento-teclado-na-observacao",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/05-momento-teclado-na-observacao.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/05-momento-teclado-na-observacao.png",
+  "antes": "M11-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-06",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "pronto pra registrar",
+  "file": "06-momento-pronto-pra-registrar",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/06-momento-pronto-pra-registrar.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/06-momento-pronto-pra-registrar.png",
+  "antes": "M11-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-07",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "momento",
+  "desc": "registrado",
+  "file": "07-momento-registrado",
+  "uses_map": true,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/07-momento-registrado.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/07-momento-registrado.png",
+  "antes": "M11-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-08",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "estado",
+  "desc": "motivo sem foto",
+  "file": "08-estado-motivo-sem-foto",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/08-estado-motivo-sem-foto.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/08-estado-motivo-sem-foto.png",
+  "antes": "M11-08",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-09",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "estado",
+  "desc": "parada inteira: os pedidos e os motivos",
+  "file": "09-estado-parada-inteira-os-pedidos-e-os-motivos",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/09-estado-parada-inteira-os-pedidos-e-os-motivos.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/09-estado-parada-inteira-os-pedidos-e-os-motivos.png",
+  "antes": "M11-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-10",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "estado",
+  "desc": "parada inteira: pronto pra registrar",
+  "file": "10-estado-parada-inteira-pronto-pra-registrar",
+  "uses_map": false,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/10-estado-parada-inteira-pronto-pra-registrar.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/10-estado-parada-inteira-pronto-pra-registrar.png",
+  "antes": "M11-10",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M11-11",
+  "linha": "M11",
+  "tela": "M11",
+  "tela_nome": "Na parada · a não-entrega",
+  "kind": "estado",
+  "desc": "parada inteira: registrada",
+  "file": "11-estado-parada-inteira-registrada",
+  "uses_map": true,
+  "claro": "M11-na-parada-a-nao-entrega/quadros/claro/png/11-estado-parada-inteira-registrada.png",
+  "escuro": "M11-na-parada-a-nao-entrega/quadros/escuro/png/11-estado-parada-inteira-registrada.png",
+  "antes": "M11-11",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-00",
+  "linha": "M12",
+  "tela": "M12",
+  "tela_nome": "Retorno à UO",
+  "kind": "tela",
+  "desc": "rumo ao CD Barreiro",
+  "file": "00-tela-retorno-a-uo-rumo-ao-cd-barreiro",
+  "uses_map": false,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/00-tela-retorno-a-uo-rumo-ao-cd-barreiro.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/00-tela-retorno-a-uo-rumo-ao-cd-barreiro.png",
+  "antes": "M12-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-01",
+  "linha": "M12",
+  "tela": "M12",
+  "tela_nome": "Retorno à UO",
+  "kind": "momento",
+  "desc": "chegada na cerca da UO",
+  "file": "01-momento-chegada-na-cerca-da-uo",
+  "uses_map": true,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/01-momento-chegada-na-cerca-da-uo.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/01-momento-chegada-na-cerca-da-uo.png",
+  "antes": "M12-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-02",
+  "linha": "M12",
+  "tela": "M12-02",
+  "tela_nome": "Chegada na UO",
+  "kind": "tela",
+  "desc": "hodômetro e carga a conferir",
+  "file": "02-tela-chegada-na-uo-hodometro-e-carga-a-conferir",
+  "uses_map": false,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/02-tela-chegada-na-uo-hodometro-e-carga-a-conferir.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/02-tela-chegada-na-uo-hodometro-e-carga-a-conferir.png",
+  "antes": "M12-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-03",
+  "linha": "M12",
+  "tela": "M12-02",
+  "tela_nome": "Chegada na UO",
+  "kind": "momento",
+  "desc": "carga conferida",
+  "file": "03-momento-carga-conferida",
+  "uses_map": false,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/03-momento-carga-conferida.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/03-momento-carga-conferida.png",
+  "antes": "M12-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-04",
+  "linha": "M12",
+  "tela": "M12",
+  "tela_nome": "Retorno à UO",
+  "kind": "estado",
+  "desc": "sem rede, a fila no aparelho",
+  "file": "04-estado-sem-rede-a-fila-no-aparelho",
+  "uses_map": false,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/04-estado-sem-rede-a-fila-no-aparelho.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/04-estado-sem-rede-a-fila-no-aparelho.png",
+  "antes": "M12-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-05",
+  "linha": "M12",
+  "tela": "M12",
+  "tela_nome": "Retorno à UO",
+  "kind": "estado",
+  "desc": "sem GPS",
+  "file": "05-estado-sem-gps",
+  "uses_map": false,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/05-estado-sem-gps.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/05-estado-sem-gps.png",
+  "antes": "M12-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-06",
+  "linha": "M12",
+  "tela": "M12",
+  "tela_nome": "Retorno à UO",
+  "kind": "estado",
+  "desc": "chegada fora da janela",
+  "file": "06-estado-chegada-fora-da-janela",
+  "uses_map": true,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/06-estado-chegada-fora-da-janela.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/06-estado-chegada-fora-da-janela.png",
+  "antes": "M12-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M12-07",
+  "linha": "M12",
+  "tela": "M12-02",
+  "tela_nome": "Chegada na UO",
+  "kind": "estado",
+  "desc": "nada a devolver",
+  "file": "07-estado-nada-a-devolver",
+  "uses_map": false,
+  "claro": "M12-retorno-a-uo/quadros/claro/png/07-estado-nada-a-devolver.png",
+  "escuro": "M12-retorno-a-uo/quadros/escuro/png/07-estado-nada-a-devolver.png",
+  "antes": "M12-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M13-00",
+  "linha": "M13",
+  "tela": "M13",
+  "tela_nome": "Encerrar rota",
+  "kind": "tela",
+  "desc": "tudo pronto",
+  "file": "00-tela-encerrar-rota-tudo-pronto",
+  "uses_map": false,
+  "claro": "M13-encerramento/quadros/claro/png/00-tela-encerrar-rota-tudo-pronto.png",
+  "escuro": "M13-encerramento/quadros/escuro/png/00-tela-encerrar-rota-tudo-pronto.png",
+  "antes": "M13-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M13-01",
+  "linha": "M13",
+  "tela": "M13",
+  "tela_nome": "Encerrar rota",
+  "kind": "momento",
+  "desc": "confirmar",
+  "file": "01-momento-confirmar",
+  "uses_map": false,
+  "claro": "M13-encerramento/quadros/claro/png/01-momento-confirmar.png",
+  "escuro": "M13-encerramento/quadros/escuro/png/01-momento-confirmar.png",
+  "antes": "M13-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M13-02",
+  "linha": "M13",
+  "tela": "M13-02",
+  "tela_nome": "Resumo da rota",
+  "kind": "tela",
+  "desc": "o turno",
+  "file": "02-tela-resumo-da-rota-o-turno",
+  "uses_map": false,
+  "claro": "M13-encerramento/quadros/claro/png/02-tela-resumo-da-rota-o-turno.png",
+  "escuro": "M13-encerramento/quadros/escuro/png/02-tela-resumo-da-rota-o-turno.png",
+  "antes": "M13-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M13-03",
+  "linha": "M13",
+  "tela": "M13-02",
+  "tela_nome": "Resumo da rota",
+  "kind": "momento",
+  "desc": "a linha do tempo",
+  "file": "03-momento-a-linha-do-tempo",
+  "uses_map": false,
+  "claro": "M13-encerramento/quadros/claro/png/03-momento-a-linha-do-tempo.png",
+  "escuro": "M13-encerramento/quadros/escuro/png/03-momento-a-linha-do-tempo.png",
+  "antes": "M13-03",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M13-04",
+  "linha": "M13",
+  "tela": "M13-02",
+  "tela_nome": "Resumo da rota",
+  "kind": "momento",
+  "desc": "as 10 paradas",
+  "file": "04-momento-as-10-paradas",
+  "uses_map": false,
+  "claro": "M13-encerramento/quadros/claro/png/04-momento-as-10-paradas.png",
+  "escuro": "M13-encerramento/quadros/escuro/png/04-momento-as-10-paradas.png",
+  "antes": "M13-04",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M13-05",
+  "linha": "M13",
+  "tela": "M13",
+  "tela_nome": "Encerrar rota",
+  "kind": "estado",
+  "desc": "travado",
+  "file": "05-estado-travado",
+  "uses_map": false,
+  "claro": "M13-encerramento/quadros/claro/png/05-estado-travado.png",
+  "escuro": "M13-encerramento/quadros/escuro/png/05-estado-travado.png",
+  "antes": "M13-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M13-06",
+  "linha": "M13",
+  "tela": "M13-02",
+  "tela_nome": "Resumo da rota",
+  "kind": "estado",
+  "desc": "com fila pendente",
+  "file": "06-estado-com-fila-pendente",
+  "uses_map": false,
+  "claro": "M13-encerramento/quadros/claro/png/06-estado-com-fila-pendente.png",
+  "escuro": "M13-encerramento/quadros/escuro/png/06-estado-com-fila-pendente.png",
+  "antes": "M13-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-00",
+  "linha": "M14",
+  "tela": "M14",
+  "tela_nome": "Mais ações",
+  "kind": "tela",
+  "desc": "os dois grupos",
+  "file": "00-tela-mais-acoes-os-dois-grupos",
+  "uses_map": true,
+  "claro": "M14-mais-acoes/quadros/claro/png/00-tela-mais-acoes-os-dois-grupos.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/00-tela-mais-acoes-os-dois-grupos.png",
+  "antes": "M14-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-01",
+  "linha": "M14",
+  "tela": "M14-01",
+  "tela_nome": "Ocorrência",
+  "kind": "tela",
+  "desc": "vazia",
+  "file": "01-tela-ocorrencia-vazia",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/01-tela-ocorrencia-vazia.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/01-tela-ocorrencia-vazia.png",
+  "antes": "M14-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-02",
+  "linha": "M14",
+  "tela": "M14-01",
+  "tela_nome": "Ocorrência",
+  "kind": "momento",
+  "desc": "teclado no relato",
+  "file": "02-momento-teclado-no-relato",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/02-momento-teclado-no-relato.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/02-momento-teclado-no-relato.png",
+  "antes": "M14-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-03",
+  "linha": "M14",
+  "tela": "M14-01",
+  "tela_nome": "Ocorrência",
+  "kind": "momento",
+  "desc": "câmera do painel",
+  "file": "03-momento-camera-do-painel",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/03-momento-camera-do-painel.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/03-momento-camera-do-painel.png",
+  "antes": "M14-03",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-10",
+  "linha": "M14",
+  "tela": "M14-01",
+  "tela_nome": "Ocorrência",
+  "kind": "momento",
+  "desc": "a foto da ocorrência pra conferir",
+  "file": "10-momento-a-foto-da-ocorrencia-pra-conferir",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/10-momento-a-foto-da-ocorrencia-pra-conferir.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/10-momento-a-foto-da-ocorrencia-pra-conferir.png",
+  "antes": null,
+  "mudou_nesta_rodada": "novo",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-04",
+  "linha": "M14",
+  "tela": "M14-01",
+  "tela_nome": "Ocorrência",
+  "kind": "momento",
+  "desc": "pronta",
+  "file": "04-momento-pronta",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/04-momento-pronta.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/04-momento-pronta.png",
+  "antes": "M14-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-05",
+  "linha": "M14",
+  "tela": "M14-01",
+  "tela_nome": "Ocorrência",
+  "kind": "momento",
+  "desc": "enviada",
+  "file": "05-momento-enviada",
+  "uses_map": true,
+  "claro": "M14-mais-acoes/quadros/claro/png/05-momento-enviada.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/05-momento-enviada.png",
+  "antes": "M14-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-06",
+  "linha": "M14",
+  "tela": "M14-06",
+  "tela_nome": "Retorno à UO no meio do dia",
+  "kind": "tela",
+  "desc": "motivo obrigatório",
+  "file": "06-tela-retorno-a-uo-no-meio-do-dia-motivo-obrigatorio",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/06-tela-retorno-a-uo-no-meio-do-dia-motivo-obrigatorio.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/06-tela-retorno-a-uo-no-meio-do-dia-motivo-obrigatorio.png",
+  "antes": "M14-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-07",
+  "linha": "M14",
+  "tela": "M14-06",
+  "tela_nome": "Retorno à UO no meio do dia",
+  "kind": "momento",
+  "desc": "motivo escolhido",
+  "file": "07-momento-motivo-escolhido",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/07-momento-motivo-escolhido.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/07-momento-motivo-escolhido.png",
+  "antes": "M14-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-08",
+  "linha": "M14",
+  "tela": "M14-06",
+  "tela_nome": "Retorno à UO no meio do dia",
+  "kind": "momento",
+  "desc": "chegada, sair de novo",
+  "file": "08-momento-chegada-sair-de-novo",
+  "uses_map": true,
+  "claro": "M14-mais-acoes/quadros/claro/png/08-momento-chegada-sair-de-novo.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/08-momento-chegada-sair-de-novo.png",
+  "antes": "M14-08",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M14-09",
+  "linha": "M14",
+  "tela": "M14-01",
+  "tela_nome": "Ocorrência",
+  "kind": "estado",
+  "desc": "justificativa de alerta",
+  "file": "09-estado-justificativa-de-alerta",
+  "uses_map": false,
+  "claro": "M14-mais-acoes/quadros/claro/png/09-estado-justificativa-de-alerta.png",
+  "escuro": "M14-mais-acoes/quadros/escuro/png/09-estado-justificativa-de-alerta.png",
+  "antes": "M14-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-00",
+  "linha": "M15",
+  "tela": "M15",
+  "tela_nome": "Trocar veículo",
+  "kind": "tela",
+  "desc": "motivo e destino",
+  "file": "00-tela-trocar-veiculo-motivo-e-destino",
+  "uses_map": false,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/00-tela-trocar-veiculo-motivo-e-destino.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/00-tela-trocar-veiculo-motivo-e-destino.png",
+  "antes": "M15-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-01",
+  "linha": "M15",
+  "tela": "M15",
+  "tela_nome": "Trocar veículo",
+  "kind": "momento",
+  "desc": "pronta",
+  "file": "01-momento-pronta",
+  "uses_map": false,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/01-momento-pronta.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/01-momento-pronta.png",
+  "antes": "M15-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-02",
+  "linha": "M15",
+  "tela": "M15",
+  "tela_nome": "Trocar veículo",
+  "kind": "momento",
+  "desc": "registrada",
+  "file": "02-momento-registrada",
+  "uses_map": true,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/02-momento-registrada.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/02-momento-registrada.png",
+  "antes": "M15-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-03",
+  "linha": "M15",
+  "tela": "M15-03",
+  "tela_nome": "Trocar auxiliar",
+  "kind": "tela",
+  "desc": "quem sai e quem entra",
+  "file": "03-tela-trocar-auxiliar-quem-sai-e-quem-entra",
+  "uses_map": false,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/03-tela-trocar-auxiliar-quem-sai-e-quem-entra.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/03-tela-trocar-auxiliar-quem-sai-e-quem-entra.png",
+  "antes": "M15-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-04",
+  "linha": "M15",
+  "tela": "M15-03",
+  "tela_nome": "Trocar auxiliar",
+  "kind": "momento",
+  "desc": "registrada",
+  "file": "04-momento-registrada",
+  "uses_map": true,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/04-momento-registrada.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/04-momento-registrada.png",
+  "antes": "M15-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-05",
+  "linha": "M15",
+  "tela": "M15-05",
+  "tela_nome": "Trocar motorista",
+  "kind": "tela",
+  "desc": "quem assume",
+  "file": "05-tela-trocar-motorista-quem-assume",
+  "uses_map": false,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/05-tela-trocar-motorista-quem-assume.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/05-tela-trocar-motorista-quem-assume.png",
+  "antes": "M15-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-06",
+  "linha": "M15",
+  "tela": "M15-05",
+  "tela_nome": "Trocar motorista",
+  "kind": "momento",
+  "desc": "teclado na senha",
+  "file": "06-momento-teclado-na-senha",
+  "uses_map": false,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/06-momento-teclado-na-senha.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/06-momento-teclado-na-senha.png",
+  "antes": "M15-06",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-07",
+  "linha": "M15",
+  "tela": "M15-05",
+  "tela_nome": "Trocar motorista",
+  "kind": "momento",
+  "desc": "assumida",
+  "file": "07-momento-assumida",
+  "uses_map": true,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/07-momento-assumida.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/07-momento-assumida.png",
+  "antes": "M15-07",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-08",
+  "linha": "M15",
+  "tela": "M15-03",
+  "tela_nome": "Trocar auxiliar",
+  "kind": "estado",
+  "desc": "seguir sem auxiliar",
+  "file": "08-estado-seguir-sem-auxiliar",
+  "uses_map": false,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/08-estado-seguir-sem-auxiliar.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/08-estado-seguir-sem-auxiliar.png",
+  "antes": "M15-08",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M15-09",
+  "linha": "M15",
+  "tela": "M15-05",
+  "tela_nome": "Trocar motorista",
+  "kind": "estado",
+  "desc": "senha não confere",
+  "file": "09-estado-senha-nao-confere",
+  "uses_map": false,
+  "claro": "M15-mais-acoes-as-trocas/quadros/claro/png/09-estado-senha-nao-confere.png",
+  "escuro": "M15-mais-acoes-as-trocas/quadros/escuro/png/09-estado-senha-nao-confere.png",
+  "antes": "M15-09",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M16-00",
+  "linha": "M16",
+  "tela": "M16",
+  "tela_nome": "Iniciar pausa",
+  "kind": "tela",
+  "desc": "os três tipos",
+  "file": "00-tela-iniciar-pausa-os-tres-tipos",
+  "uses_map": true,
+  "claro": "M16-pausa/quadros/claro/png/00-tela-iniciar-pausa-os-tres-tipos.png",
+  "escuro": "M16-pausa/quadros/escuro/png/00-tela-iniciar-pausa-os-tres-tipos.png",
+  "antes": "M16-00",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M16-01",
+  "linha": "M16",
+  "tela": "M16-01",
+  "tela_nome": "Em pausa",
+  "kind": "tela",
+  "desc": "a pausa correndo",
+  "file": "01-tela-em-pausa-a-pausa-correndo",
+  "uses_map": false,
+  "claro": "M16-pausa/quadros/claro/png/01-tela-em-pausa-a-pausa-correndo.png",
+  "escuro": "M16-pausa/quadros/escuro/png/01-tela-em-pausa-a-pausa-correndo.png",
+  "antes": "M16-01",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M16-02",
+  "linha": "M16",
+  "tela": "M16-01",
+  "tela_nome": "Em pausa",
+  "kind": "momento",
+  "desc": "a barra nas outras telas",
+  "file": "02-momento-a-barra-nas-outras-telas",
+  "uses_map": true,
+  "claro": "M16-pausa/quadros/claro/png/02-momento-a-barra-nas-outras-telas.png",
+  "escuro": "M16-pausa/quadros/escuro/png/02-momento-a-barra-nas-outras-telas.png",
+  "antes": "M16-02",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M16-03",
+  "linha": "M16",
+  "tela": "M16-01",
+  "tela_nome": "Em pausa",
+  "kind": "momento",
+  "desc": "retomada",
+  "file": "03-momento-retomada",
+  "uses_map": true,
+  "claro": "M16-pausa/quadros/claro/png/03-momento-retomada.png",
+  "escuro": "M16-pausa/quadros/escuro/png/03-momento-retomada.png",
+  "antes": "M16-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M16-04",
+  "linha": "M16",
+  "tela": "M16-01",
+  "tela_nome": "Em pausa",
+  "kind": "estado",
+  "desc": "passou da prevista",
+  "file": "04-estado-passou-da-prevista",
+  "uses_map": false,
+  "claro": "M16-pausa/quadros/claro/png/04-estado-passou-da-prevista.png",
+  "escuro": "M16-pausa/quadros/escuro/png/04-estado-passou-da-prevista.png",
+  "antes": "M16-04",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M16-05",
+  "linha": "M16",
+  "tela": "M16-01",
+  "tela_nome": "Em pausa",
+  "kind": "estado",
+  "desc": "fora da janela",
+  "file": "05-estado-fora-da-janela",
+  "uses_map": false,
+  "claro": "M16-pausa/quadros/claro/png/05-estado-fora-da-janela.png",
+  "escuro": "M16-pausa/quadros/escuro/png/05-estado-fora-da-janela.png",
+  "antes": "M16-05",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M17-00",
+  "linha": "M17",
+  "tela": "M17",
+  "tela_nome": "Fila de sincronização",
+  "kind": "tela",
+  "desc": "sem rede, 2 no aparelho",
+  "file": "00-tela-sem-rede-2-no-aparelho",
+  "uses_map": false,
+  "claro": "M17-fila-de-sincronizacao/quadros/claro/png/00-tela-sem-rede-2-no-aparelho.png",
+  "escuro": "M17-fila-de-sincronizacao/quadros/escuro/png/00-tela-sem-rede-2-no-aparelho.png",
+  "antes": "M17-00",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M17-01",
+  "linha": "M17",
+  "tela": "M17",
+  "tela_nome": "Fila de sincronização",
+  "kind": "momento",
+  "desc": "enviando",
+  "file": "01-momento-enviando",
+  "uses_map": false,
+  "claro": "M17-fila-de-sincronizacao/quadros/claro/png/01-momento-enviando.png",
+  "escuro": "M17-fila-de-sincronizacao/quadros/escuro/png/01-momento-enviando.png",
+  "antes": "M17-01",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M17-02",
+  "linha": "M17",
+  "tela": "M17",
+  "tela_nome": "Fila de sincronização",
+  "kind": "momento",
+  "desc": "tudo enviado",
+  "file": "02-momento-tudo-enviado",
+  "uses_map": false,
+  "claro": "M17-fila-de-sincronizacao/quadros/claro/png/02-momento-tudo-enviado.png",
+  "escuro": "M17-fila-de-sincronizacao/quadros/escuro/png/02-momento-tudo-enviado.png",
+  "antes": "M17-02",
+  "mudou_nesta_rodada": "igual",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ },
+ {
+  "ref": "M17-03",
+  "linha": "M17",
+  "tela": "M17",
+  "tela_nome": "Fila de sincronização",
+  "kind": "estado",
+  "desc": "um item falhou",
+  "file": "03-estado-um-item-falhou",
+  "uses_map": false,
+  "claro": "M17-fila-de-sincronizacao/quadros/claro/png/03-estado-um-item-falhou.png",
+  "escuro": "M17-fila-de-sincronizacao/quadros/escuro/png/03-estado-um-item-falhou.png",
+  "antes": "M17-03",
+  "mudou_nesta_rodada": "mudou o desenho",
+  "conferido": {
+   "contra_o_canvas_px": 0
+  }
+ }
+]

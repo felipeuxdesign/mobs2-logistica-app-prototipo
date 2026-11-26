@@ -1,0 +1,74 @@
+[
+ {
+  "ref": "M12-00",
+  "kind": "tela",
+  "desc": "rumo ao CD Barreiro",
+  "file": "00-tela-retorno-a-uo-rumo-ao-cd-barreiro",
+  "uses_map": false,
+  "tela": "M12",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M12-01",
+  "kind": "momento",
+  "desc": "chegada na cerca da UO",
+  "file": "01-momento-chegada-na-cerca-da-uo",
+  "uses_map": true,
+  "tela": "M12",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M12-02",
+  "kind": "tela",
+  "desc": "hodômetro e carga a conferir",
+  "file": "02-tela-chegada-na-uo-hodometro-e-carga-a-conferir",
+  "uses_map": false,
+  "tela": "M12-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M12-03",
+  "kind": "momento",
+  "desc": "carga conferida",
+  "file": "03-momento-carga-conferida",
+  "uses_map": false,
+  "tela": "M12-02",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M12-04",
+  "kind": "estado",
+  "desc": "sem rede, a fila no aparelho",
+  "file": "04-estado-sem-rede-a-fila-no-aparelho",
+  "uses_map": false,
+  "tela": "M12",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M12-05",
+  "kind": "estado",
+  "desc": "sem GPS",
+  "file": "05-estado-sem-gps",
+  "uses_map": false,
+  "tela": "M12",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M12-06",
+  "kind": "estado",
+  "desc": "chegada fora da janela",
+  "file": "06-estado-chegada-fora-da-janela",
+  "uses_map": true,
+  "tela": "M12",
+  "contra_o_canvas_px": 0
+ },
+ {
+  "ref": "M12-07",
+  "kind": "estado",
+  "desc": "nada a devolver",
+  "file": "07-estado-nada-a-devolver",
+  "uses_map": false,
+  "tela": "M12-02",
+  "contra_o_canvas_px": 0
+ }
+]
